@@ -1,0 +1,5616 @@
+{
+  "summary": {
+    "voice": "en-US-JennyNeural",
+    "rate": "-20%",
+    "model_count": 781,
+    "guide_count": 17,
+    "expected_audio_count": 798,
+    "valid_audio_count": 798,
+    "failed_count": 0,
+    "failed_paths": [],
+    "kind_counts": {
+      "word": 431,
+      "phrase": 350
+    },
+    "group_counts": {
+      "Everyday words": 58,
+      "Food and drink": 59,
+      "Around home": 70,
+      "People and places": 68,
+      "Actions": 93,
+      "Feelings and needs": 83,
+      "Everyday phrases": 170,
+      "Conversations": 180
+    },
+    "duration_seconds": 1885.368,
+    "bytes": 11312208
+  },
+  "files": [
+    {
+      "path": "audio/guide/intro.mp3",
+      "text": "Let’s practice speaking. Listen first. Then say it with me. Take your time. You can repeat as often as you like.",
+      "valid": true,
+      "bytes": 79488,
+      "duration_seconds": 13.248
+    },
+    {
+      "path": "audio/guide/listen.mp3",
+      "text": "Listen.",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/guide/together.mp3",
+      "text": "Say it with me.",
+      "valid": true,
+      "bytes": 13968,
+      "duration_seconds": 2.328
+    },
+    {
+      "path": "audio/guide/turn.mp3",
+      "text": "Now you try. Take your time. Tap Hear again to repeat, or Next for another word or phrase.",
+      "valid": true,
+      "bytes": 60048,
+      "duration_seconds": 10.008
+    },
+    {
+      "path": "audio/guide/help.mp3",
+      "text": "Listen first. Then say the word or phrase with me. After that, try it yourself. Take as much time as you need. Hear again repeats it. Next gives you another. Stop ends the sound. Choose practice lets you pick words or phrases. This is a practice tool, not a speech therapist.",
+      "valid": true,
+      "bytes": 174240,
+      "duration_seconds": 29.04
+    },
+    {
+      "path": "audio/guide/choose.mp3",
+      "text": "Choose words, phrases, or a topic. Tap a choice to hear it.",
+      "valid": true,
+      "bytes": 41616,
+      "duration_seconds": 6.936
+    },
+    {
+      "path": "audio/guide/all.mp3",
+      "text": "All words and phrases.",
+      "valid": true,
+      "bytes": 17424,
+      "duration_seconds": 2.904
+    },
+    {
+      "path": "audio/guide/words.mp3",
+      "text": "Words.",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/guide/phrases.mp3",
+      "text": "Phrases.",
+      "valid": true,
+      "bytes": 13104,
+      "duration_seconds": 2.184
+    },
+    {
+      "path": "audio/guide/group-everyday-words.mp3",
+      "text": "Everyday words",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/guide/group-food-and-drink.mp3",
+      "text": "Food and drink",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/guide/group-around-home.mp3",
+      "text": "Around home",
+      "valid": true,
+      "bytes": 13536,
+      "duration_seconds": 2.256
+    },
+    {
+      "path": "audio/guide/group-people-and-places.mp3",
+      "text": "People and places",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/guide/group-actions.mp3",
+      "text": "Actions",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/guide/group-feelings-and-needs.mp3",
+      "text": "Feelings and needs",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/guide/group-everyday-phrases.mp3",
+      "text": "Everyday phrases",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/guide/group-conversations.mp3",
+      "text": "Conversations",
+      "valid": true,
+      "bytes": 15264,
+      "duration_seconds": 2.544
+    },
+    {
+      "path": "audio/library/w001.mp3",
+      "text": "yes",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w002.mp3",
+      "text": "no",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w003.mp3",
+      "text": "please",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w004.mp3",
+      "text": "thanks",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w005.mp3",
+      "text": "hello",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w006.mp3",
+      "text": "goodbye",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w007.mp3",
+      "text": "okay",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w008.mp3",
+      "text": "more",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w009.mp3",
+      "text": "less",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w010.mp3",
+      "text": "all",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w011.mp3",
+      "text": "some",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w012.mp3",
+      "text": "one",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w013.mp3",
+      "text": "two",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w014.mp3",
+      "text": "three",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w015.mp3",
+      "text": "four",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w016.mp3",
+      "text": "five",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w017.mp3",
+      "text": "ten",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w018.mp3",
+      "text": "day",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w019.mp3",
+      "text": "night",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w020.mp3",
+      "text": "morning",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w021.mp3",
+      "text": "afternoon",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w022.mp3",
+      "text": "evening",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w023.mp3",
+      "text": "today",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w024.mp3",
+      "text": "tomorrow",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/w025.mp3",
+      "text": "yesterday",
+      "valid": true,
+      "bytes": 12816,
+      "duration_seconds": 2.136
+    },
+    {
+      "path": "audio/library/w026.mp3",
+      "text": "week",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w027.mp3",
+      "text": "month",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w028.mp3",
+      "text": "year",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w029.mp3",
+      "text": "time",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w030.mp3",
+      "text": "minute",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w031.mp3",
+      "text": "hour",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w032.mp3",
+      "text": "now",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w033.mp3",
+      "text": "later",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w034.mp3",
+      "text": "soon",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w035.mp3",
+      "text": "here",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w036.mp3",
+      "text": "there",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w037.mp3",
+      "text": "this",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w038.mp3",
+      "text": "that",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w039.mp3",
+      "text": "these",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w040.mp3",
+      "text": "those",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w041.mp3",
+      "text": "thing",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w042.mp3",
+      "text": "way",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w043.mp3",
+      "text": "part",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w044.mp3",
+      "text": "side",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w045.mp3",
+      "text": "top",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w046.mp3",
+      "text": "bottom",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w047.mp3",
+      "text": "middle",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w048.mp3",
+      "text": "left",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w049.mp3",
+      "text": "right",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w050.mp3",
+      "text": "front",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w051.mp3",
+      "text": "back",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w052.mp3",
+      "text": "first",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w053.mp3",
+      "text": "last",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w054.mp3",
+      "text": "next",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w055.mp3",
+      "text": "same",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w056.mp3",
+      "text": "different",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w057.mp3",
+      "text": "near",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w058.mp3",
+      "text": "far",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w059.mp3",
+      "text": "water",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w060.mp3",
+      "text": "tea",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w061.mp3",
+      "text": "coffee",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w062.mp3",
+      "text": "milk",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w063.mp3",
+      "text": "juice",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w064.mp3",
+      "text": "bread",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w065.mp3",
+      "text": "toast",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w066.mp3",
+      "text": "butter",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w067.mp3",
+      "text": "cheese",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w068.mp3",
+      "text": "egg",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w069.mp3",
+      "text": "rice",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w070.mp3",
+      "text": "pasta",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w071.mp3",
+      "text": "soup",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w072.mp3",
+      "text": "salad",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w073.mp3",
+      "text": "fish",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w074.mp3",
+      "text": "chicken",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w075.mp3",
+      "text": "beef",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w076.mp3",
+      "text": "beans",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w077.mp3",
+      "text": "peas",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w078.mp3",
+      "text": "corn",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w079.mp3",
+      "text": "potato",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w080.mp3",
+      "text": "carrot",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w081.mp3",
+      "text": "onion",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w082.mp3",
+      "text": "tomato",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/w083.mp3",
+      "text": "lettuce",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w084.mp3",
+      "text": "cucumber",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w085.mp3",
+      "text": "pepper",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w086.mp3",
+      "text": "garlic",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w087.mp3",
+      "text": "mushroom",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w088.mp3",
+      "text": "apple",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w089.mp3",
+      "text": "banana",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w090.mp3",
+      "text": "orange",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w091.mp3",
+      "text": "pear",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w092.mp3",
+      "text": "peach",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w093.mp3",
+      "text": "grape",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w094.mp3",
+      "text": "lemon",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w095.mp3",
+      "text": "melon",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w096.mp3",
+      "text": "berry",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w097.mp3",
+      "text": "nut",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w098.mp3",
+      "text": "yogurt",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w099.mp3",
+      "text": "cereal",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w100.mp3",
+      "text": "oatmeal",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w101.mp3",
+      "text": "honey",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w102.mp3",
+      "text": "sugar",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w103.mp3",
+      "text": "salt",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w104.mp3",
+      "text": "flour",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w105.mp3",
+      "text": "oil",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w106.mp3",
+      "text": "vinegar",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w107.mp3",
+      "text": "mustard",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w108.mp3",
+      "text": "sandwich",
+      "valid": true,
+      "bytes": 13248,
+      "duration_seconds": 2.208
+    },
+    {
+      "path": "audio/library/w109.mp3",
+      "text": "breakfast",
+      "valid": true,
+      "bytes": 12816,
+      "duration_seconds": 2.136
+    },
+    {
+      "path": "audio/library/w110.mp3",
+      "text": "lunch",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w111.mp3",
+      "text": "dinner",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w112.mp3",
+      "text": "snack",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/w113.mp3",
+      "text": "dessert",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w114.mp3",
+      "text": "fruit",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w115.mp3",
+      "text": "vegetable",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w116.mp3",
+      "text": "thirsty",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/w117.mp3",
+      "text": "hungry",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w118.mp3",
+      "text": "home",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w119.mp3",
+      "text": "room",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w120.mp3",
+      "text": "door",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w121.mp3",
+      "text": "window",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w122.mp3",
+      "text": "wall",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w123.mp3",
+      "text": "floor",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w124.mp3",
+      "text": "ceiling",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w125.mp3",
+      "text": "roof",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w126.mp3",
+      "text": "stairs",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w127.mp3",
+      "text": "kitchen",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w128.mp3",
+      "text": "bedroom",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w129.mp3",
+      "text": "bathroom",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w130.mp3",
+      "text": "hallway",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w131.mp3",
+      "text": "garage",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w132.mp3",
+      "text": "porch",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w133.mp3",
+      "text": "garden",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w134.mp3",
+      "text": "yard",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w135.mp3",
+      "text": "table",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w136.mp3",
+      "text": "chair",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w137.mp3",
+      "text": "sofa",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w138.mp3",
+      "text": "bed",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w139.mp3",
+      "text": "pillow",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w140.mp3",
+      "text": "blanket",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/w141.mp3",
+      "text": "sheet",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w142.mp3",
+      "text": "towel",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w143.mp3",
+      "text": "mirror",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w144.mp3",
+      "text": "sink",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w145.mp3",
+      "text": "shower",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w146.mp3",
+      "text": "bath",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w147.mp3",
+      "text": "toilet",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w148.mp3",
+      "text": "soap",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w149.mp3",
+      "text": "brush",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w150.mp3",
+      "text": "comb",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w151.mp3",
+      "text": "razor",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w152.mp3",
+      "text": "toothpaste",
+      "valid": true,
+      "bytes": 13104,
+      "duration_seconds": 2.184
+    },
+    {
+      "path": "audio/library/w153.mp3",
+      "text": "tissue",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w154.mp3",
+      "text": "basket",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w155.mp3",
+      "text": "drawer",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w156.mp3",
+      "text": "cupboard",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w157.mp3",
+      "text": "shelf",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w158.mp3",
+      "text": "closet",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w159.mp3",
+      "text": "lamp",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w160.mp3",
+      "text": "light",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w161.mp3",
+      "text": "switch",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w162.mp3",
+      "text": "socket",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w163.mp3",
+      "text": "clock",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w164.mp3",
+      "text": "phone",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w165.mp3",
+      "text": "charger",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/w166.mp3",
+      "text": "television",
+      "valid": true,
+      "bytes": 13104,
+      "duration_seconds": 2.184
+    },
+    {
+      "path": "audio/library/w167.mp3",
+      "text": "radio",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w168.mp3",
+      "text": "remote",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w169.mp3",
+      "text": "book",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w170.mp3",
+      "text": "newspaper",
+      "valid": true,
+      "bytes": 13104,
+      "duration_seconds": 2.184
+    },
+    {
+      "path": "audio/library/w171.mp3",
+      "text": "magazine",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w172.mp3",
+      "text": "pen",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w173.mp3",
+      "text": "paper",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w174.mp3",
+      "text": "envelope",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w175.mp3",
+      "text": "key",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w176.mp3",
+      "text": "lock",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w177.mp3",
+      "text": "wallet",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w178.mp3",
+      "text": "glasses",
+      "valid": true,
+      "bytes": 13248,
+      "duration_seconds": 2.208
+    },
+    {
+      "path": "audio/library/w179.mp3",
+      "text": "shoes",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w180.mp3",
+      "text": "coat",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w181.mp3",
+      "text": "shirt",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w182.mp3",
+      "text": "socks",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w183.mp3",
+      "text": "laundry",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w184.mp3",
+      "text": "vacuum",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w185.mp3",
+      "text": "broom",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w186.mp3",
+      "text": "bucket",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w187.mp3",
+      "text": "bin",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w188.mp3",
+      "text": "person",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w189.mp3",
+      "text": "people",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w190.mp3",
+      "text": "family",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w191.mp3",
+      "text": "friend",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w192.mp3",
+      "text": "neighbor",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w193.mp3",
+      "text": "partner",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w194.mp3",
+      "text": "husband",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w195.mp3",
+      "text": "wife",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w196.mp3",
+      "text": "parent",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w197.mp3",
+      "text": "mother",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w198.mp3",
+      "text": "father",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w199.mp3",
+      "text": "daughter",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w200.mp3",
+      "text": "son",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w201.mp3",
+      "text": "sister",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w202.mp3",
+      "text": "brother",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w203.mp3",
+      "text": "baby",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w204.mp3",
+      "text": "child",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w205.mp3",
+      "text": "adult",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w206.mp3",
+      "text": "guest",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w207.mp3",
+      "text": "visitor",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w208.mp3",
+      "text": "driver",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w209.mp3",
+      "text": "cashier",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w210.mp3",
+      "text": "server",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w211.mp3",
+      "text": "teacher",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w212.mp3",
+      "text": "dentist",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w213.mp3",
+      "text": "barber",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w214.mp3",
+      "text": "manager",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w215.mp3",
+      "text": "customer",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w216.mp3",
+      "text": "team",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w217.mp3",
+      "text": "crowd",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w218.mp3",
+      "text": "store",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w219.mp3",
+      "text": "shop",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w220.mp3",
+      "text": "market",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/w221.mp3",
+      "text": "bank",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w222.mp3",
+      "text": "library",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/w223.mp3",
+      "text": "park",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w224.mp3",
+      "text": "beach",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w225.mp3",
+      "text": "river",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w226.mp3",
+      "text": "lake",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w227.mp3",
+      "text": "road",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w228.mp3",
+      "text": "street",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w229.mp3",
+      "text": "bridge",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w230.mp3",
+      "text": "corner",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w231.mp3",
+      "text": "station",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w232.mp3",
+      "text": "airport",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w233.mp3",
+      "text": "office",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w234.mp3",
+      "text": "school",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w235.mp3",
+      "text": "church",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w236.mp3",
+      "text": "hotel",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/w237.mp3",
+      "text": "restaurant",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/w238.mp3",
+      "text": "cafe",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w239.mp3",
+      "text": "bakery",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w240.mp3",
+      "text": "pharmacy",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/w241.mp3",
+      "text": "hospital",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w242.mp3",
+      "text": "museum",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w243.mp3",
+      "text": "theater",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w244.mp3",
+      "text": "playground",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w245.mp3",
+      "text": "entrance",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w246.mp3",
+      "text": "exit",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w247.mp3",
+      "text": "elevator",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w248.mp3",
+      "text": "sidewalk",
+      "valid": true,
+      "bytes": 13248,
+      "duration_seconds": 2.208
+    },
+    {
+      "path": "audio/library/w249.mp3",
+      "text": "crossing",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w250.mp3",
+      "text": "bus",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w251.mp3",
+      "text": "train",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w252.mp3",
+      "text": "taxi",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w253.mp3",
+      "text": "bicycle",
+      "valid": true,
+      "bytes": 12816,
+      "duration_seconds": 2.136
+    },
+    {
+      "path": "audio/library/w254.mp3",
+      "text": "car",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w255.mp3",
+      "text": "truck",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w256.mp3",
+      "text": "go",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w257.mp3",
+      "text": "come",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w258.mp3",
+      "text": "stop",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w259.mp3",
+      "text": "wait",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w260.mp3",
+      "text": "sit",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w261.mp3",
+      "text": "stand",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w262.mp3",
+      "text": "walk",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w263.mp3",
+      "text": "rest",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w264.mp3",
+      "text": "sleep",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w265.mp3",
+      "text": "wake",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w266.mp3",
+      "text": "eat",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w267.mp3",
+      "text": "drink",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w268.mp3",
+      "text": "chew",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w269.mp3",
+      "text": "swallow",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w270.mp3",
+      "text": "cook",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w271.mp3",
+      "text": "bake",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w272.mp3",
+      "text": "boil",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w273.mp3",
+      "text": "cut",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w274.mp3",
+      "text": "peel",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w275.mp3",
+      "text": "wash",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w276.mp3",
+      "text": "dry",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w277.mp3",
+      "text": "clean",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w278.mp3",
+      "text": "open",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w279.mp3",
+      "text": "close",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w280.mp3",
+      "text": "push",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w281.mp3",
+      "text": "pull",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w282.mp3",
+      "text": "lift",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w283.mp3",
+      "text": "carry",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w284.mp3",
+      "text": "hold",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w285.mp3",
+      "text": "put",
+      "valid": true,
+      "bytes": 10800,
+      "duration_seconds": 1.8
+    },
+    {
+      "path": "audio/library/w286.mp3",
+      "text": "take",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w287.mp3",
+      "text": "give",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w288.mp3",
+      "text": "bring",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w289.mp3",
+      "text": "get",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w290.mp3",
+      "text": "make",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w291.mp3",
+      "text": "do",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w292.mp3",
+      "text": "try",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w293.mp3",
+      "text": "start",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w294.mp3",
+      "text": "finish",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w295.mp3",
+      "text": "turn",
+      "valid": true,
+      "bytes": 10368,
+      "duration_seconds": 1.728
+    },
+    {
+      "path": "audio/library/w296.mp3",
+      "text": "move",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w297.mp3",
+      "text": "reach",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w298.mp3",
+      "text": "touch",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w299.mp3",
+      "text": "point",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w300.mp3",
+      "text": "look",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w301.mp3",
+      "text": "see",
+      "valid": true,
+      "bytes": 10800,
+      "duration_seconds": 1.8
+    },
+    {
+      "path": "audio/library/w302.mp3",
+      "text": "watch",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w303.mp3",
+      "text": "hear",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w304.mp3",
+      "text": "listen",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w305.mp3",
+      "text": "speak",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w306.mp3",
+      "text": "say",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w307.mp3",
+      "text": "ask",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w308.mp3",
+      "text": "answer",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w309.mp3",
+      "text": "call",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w310.mp3",
+      "text": "read",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w311.mp3",
+      "text": "write",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w312.mp3",
+      "text": "draw",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w313.mp3",
+      "text": "count",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w314.mp3",
+      "text": "choose",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w315.mp3",
+      "text": "find",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w316.mp3",
+      "text": "lose",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w317.mp3",
+      "text": "keep",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w318.mp3",
+      "text": "leave",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w319.mp3",
+      "text": "stay",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w320.mp3",
+      "text": "help",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w321.mp3",
+      "text": "share",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w322.mp3",
+      "text": "pay",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w323.mp3",
+      "text": "buy",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w324.mp3",
+      "text": "sell",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w325.mp3",
+      "text": "send",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w326.mp3",
+      "text": "receive",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w327.mp3",
+      "text": "pack",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w328.mp3",
+      "text": "unpack",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w329.mp3",
+      "text": "fold",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w330.mp3",
+      "text": "hang",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w331.mp3",
+      "text": "wear",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w332.mp3",
+      "text": "drive",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w333.mp3",
+      "text": "ride",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w334.mp3",
+      "text": "travel",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w335.mp3",
+      "text": "meet",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w336.mp3",
+      "text": "visit",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w337.mp3",
+      "text": "work",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w338.mp3",
+      "text": "play",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w339.mp3",
+      "text": "laugh",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w340.mp3",
+      "text": "smile",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w341.mp3",
+      "text": "think",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w342.mp3",
+      "text": "remember",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w343.mp3",
+      "text": "plan",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w344.mp3",
+      "text": "check",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w345.mp3",
+      "text": "fix",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w346.mp3",
+      "text": "change",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w347.mp3",
+      "text": "save",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w348.mp3",
+      "text": "follow",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w349.mp3",
+      "text": "good",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w350.mp3",
+      "text": "bad",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w351.mp3",
+      "text": "fine",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w352.mp3",
+      "text": "well",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w353.mp3",
+      "text": "tired",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w354.mp3",
+      "text": "awake",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w355.mp3",
+      "text": "ready",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w356.mp3",
+      "text": "calm",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w357.mp3",
+      "text": "quiet",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w358.mp3",
+      "text": "loud",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w359.mp3",
+      "text": "happy",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w360.mp3",
+      "text": "sad",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w361.mp3",
+      "text": "glad",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w362.mp3",
+      "text": "upset",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w363.mp3",
+      "text": "worried",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w364.mp3",
+      "text": "afraid",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w365.mp3",
+      "text": "safe",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w366.mp3",
+      "text": "comfortable",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/w367.mp3",
+      "text": "uncomfortable",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/w368.mp3",
+      "text": "warm",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w369.mp3",
+      "text": "cool",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w370.mp3",
+      "text": "hot",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w371.mp3",
+      "text": "cold",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w372.mp3",
+      "text": "fresh",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w373.mp3",
+      "text": "stale",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w374.mp3",
+      "text": "soft",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w375.mp3",
+      "text": "hard",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w376.mp3",
+      "text": "smooth",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w377.mp3",
+      "text": "rough",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w378.mp3",
+      "text": "easy",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w379.mp3",
+      "text": "difficult",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w380.mp3",
+      "text": "simple",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w381.mp3",
+      "text": "clear",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w382.mp3",
+      "text": "confusing",
+      "valid": true,
+      "bytes": 13104,
+      "duration_seconds": 2.184
+    },
+    {
+      "path": "audio/library/w383.mp3",
+      "text": "slow",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w384.mp3",
+      "text": "fast",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w385.mp3",
+      "text": "busy",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w386.mp3",
+      "text": "free",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w387.mp3",
+      "text": "alone",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w388.mp3",
+      "text": "together",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w389.mp3",
+      "text": "patient",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w390.mp3",
+      "text": "proud",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w391.mp3",
+      "text": "curious",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/w392.mp3",
+      "text": "surprised",
+      "valid": true,
+      "bytes": 13392,
+      "duration_seconds": 2.232
+    },
+    {
+      "path": "audio/library/w393.mp3",
+      "text": "excited",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w394.mp3",
+      "text": "grateful",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w395.mp3",
+      "text": "hopeful",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w396.mp3",
+      "text": "unsure",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/w397.mp3",
+      "text": "certain",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w398.mp3",
+      "text": "important",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w399.mp3",
+      "text": "enough",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w400.mp3",
+      "text": "full",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w401.mp3",
+      "text": "empty",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w402.mp3",
+      "text": "heavy",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w403.mp3",
+      "text": "lightweight",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w404.mp3",
+      "text": "tight",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w405.mp3",
+      "text": "loose",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w406.mp3",
+      "text": "wet",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w407.mp3",
+      "text": "gentle",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w408.mp3",
+      "text": "private",
+      "valid": true,
+      "bytes": 11808,
+      "duration_seconds": 1.968
+    },
+    {
+      "path": "audio/library/w409.mp3",
+      "text": "urgent",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/w410.mp3",
+      "text": "willing",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w411.mp3",
+      "text": "able",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w412.mp3",
+      "text": "strong",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/w413.mp3",
+      "text": "kind",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w414.mp3",
+      "text": "fair",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w415.mp3",
+      "text": "true",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w416.mp3",
+      "text": "welcome",
+      "valid": true,
+      "bytes": 11664,
+      "duration_seconds": 1.944
+    },
+    {
+      "path": "audio/library/w417.mp3",
+      "text": "peaceful",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/w418.mp3",
+      "text": "sore",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/w419.mp3",
+      "text": "hurt",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w420.mp3",
+      "text": "better",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w421.mp3",
+      "text": "worse",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w422.mp3",
+      "text": "careful",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/w423.mp3",
+      "text": "respectful",
+      "valid": true,
+      "bytes": 13392,
+      "duration_seconds": 2.232
+    },
+    {
+      "path": "audio/library/w424.mp3",
+      "text": "relaxed",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/w425.mp3",
+      "text": "satisfied",
+      "valid": true,
+      "bytes": 13680,
+      "duration_seconds": 2.28
+    },
+    {
+      "path": "audio/library/w426.mp3",
+      "text": "disappointed",
+      "valid": true,
+      "bytes": 13536,
+      "duration_seconds": 2.256
+    },
+    {
+      "path": "audio/library/w427.mp3",
+      "text": "frustrated",
+      "valid": true,
+      "bytes": 12816,
+      "duration_seconds": 2.136
+    },
+    {
+      "path": "audio/library/w428.mp3",
+      "text": "interested",
+      "valid": true,
+      "bytes": 12816,
+      "duration_seconds": 2.136
+    },
+    {
+      "path": "audio/library/w429.mp3",
+      "text": "bored",
+      "valid": true,
+      "bytes": 11232,
+      "duration_seconds": 1.872
+    },
+    {
+      "path": "audio/library/w430.mp3",
+      "text": "embarrassed",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/w431.mp3",
+      "text": "relieved",
+      "valid": true,
+      "bytes": 11520,
+      "duration_seconds": 1.92
+    },
+    {
+      "path": "audio/library/p001.mp3",
+      "text": "Good morning.",
+      "valid": true,
+      "bytes": 12816,
+      "duration_seconds": 2.136
+    },
+    {
+      "path": "audio/library/p002.mp3",
+      "text": "Good afternoon.",
+      "valid": true,
+      "bytes": 13536,
+      "duration_seconds": 2.256
+    },
+    {
+      "path": "audio/library/p003.mp3",
+      "text": "Good evening.",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/p004.mp3",
+      "text": "Good night.",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/p005.mp3",
+      "text": "Hello there.",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/p006.mp3",
+      "text": "See you soon.",
+      "valid": true,
+      "bytes": 13536,
+      "duration_seconds": 2.256
+    },
+    {
+      "path": "audio/library/p007.mp3",
+      "text": "See you tomorrow.",
+      "valid": true,
+      "bytes": 14976,
+      "duration_seconds": 2.496
+    },
+    {
+      "path": "audio/library/p008.mp3",
+      "text": "Thank you.",
+      "valid": true,
+      "bytes": 11952,
+      "duration_seconds": 1.992
+    },
+    {
+      "path": "audio/library/p009.mp3",
+      "text": "Thanks a lot.",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/p010.mp3",
+      "text": "You're welcome.",
+      "valid": true,
+      "bytes": 13248,
+      "duration_seconds": 2.208
+    },
+    {
+      "path": "audio/library/p011.mp3",
+      "text": "Yes, please.",
+      "valid": true,
+      "bytes": 16560,
+      "duration_seconds": 2.76
+    },
+    {
+      "path": "audio/library/p012.mp3",
+      "text": "No, thank you.",
+      "valid": true,
+      "bytes": 15840,
+      "duration_seconds": 2.64
+    },
+    {
+      "path": "audio/library/p013.mp3",
+      "text": "All right.",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/p014.mp3",
+      "text": "That's okay.",
+      "valid": true,
+      "bytes": 13680,
+      "duration_seconds": 2.28
+    },
+    {
+      "path": "audio/library/p015.mp3",
+      "text": "Not yet.",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/p016.mp3",
+      "text": "Right now.",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/p017.mp3",
+      "text": "Just a moment.",
+      "valid": true,
+      "bytes": 14256,
+      "duration_seconds": 2.376
+    },
+    {
+      "path": "audio/library/p018.mp3",
+      "text": "One more time.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p019.mp3",
+      "text": "A little more.",
+      "valid": true,
+      "bytes": 13680,
+      "duration_seconds": 2.28
+    },
+    {
+      "path": "audio/library/p020.mp3",
+      "text": "That's enough.",
+      "valid": true,
+      "bytes": 13536,
+      "duration_seconds": 2.256
+    },
+    {
+      "path": "audio/library/p021.mp3",
+      "text": "Over here.",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/p022.mp3",
+      "text": "Over there.",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/p023.mp3",
+      "text": "This one.",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/p024.mp3",
+      "text": "That one.",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/p025.mp3",
+      "text": "My turn.",
+      "valid": true,
+      "bytes": 12240,
+      "duration_seconds": 2.04
+    },
+    {
+      "path": "audio/library/p026.mp3",
+      "text": "Your turn.",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/p027.mp3",
+      "text": "Come in.",
+      "valid": true,
+      "bytes": 11376,
+      "duration_seconds": 1.896
+    },
+    {
+      "path": "audio/library/p028.mp3",
+      "text": "Come here.",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/p029.mp3",
+      "text": "Sit down.",
+      "valid": true,
+      "bytes": 13104,
+      "duration_seconds": 2.184
+    },
+    {
+      "path": "audio/library/p030.mp3",
+      "text": "Stand up.",
+      "valid": true,
+      "bytes": 12672,
+      "duration_seconds": 2.112
+    },
+    {
+      "path": "audio/library/p031.mp3",
+      "text": "Let's go.",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/p032.mp3",
+      "text": "Let's wait.",
+      "valid": true,
+      "bytes": 13248,
+      "duration_seconds": 2.208
+    },
+    {
+      "path": "audio/library/p033.mp3",
+      "text": "Take care.",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/p034.mp3",
+      "text": "Excuse me.",
+      "valid": true,
+      "bytes": 13536,
+      "duration_seconds": 2.256
+    },
+    {
+      "path": "audio/library/p035.mp3",
+      "text": "I'm sorry.",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/p036.mp3",
+      "text": "I agree.",
+      "valid": true,
+      "bytes": 12528,
+      "duration_seconds": 2.088
+    },
+    {
+      "path": "audio/library/p037.mp3",
+      "text": "I don't know.",
+      "valid": true,
+      "bytes": 12816,
+      "duration_seconds": 2.136
+    },
+    {
+      "path": "audio/library/p038.mp3",
+      "text": "I understand.",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/p039.mp3",
+      "text": "I'm ready.",
+      "valid": true,
+      "bytes": 12096,
+      "duration_seconds": 2.016
+    },
+    {
+      "path": "audio/library/p040.mp3",
+      "text": "I'm not ready.",
+      "valid": true,
+      "bytes": 13536,
+      "duration_seconds": 2.256
+    },
+    {
+      "path": "audio/library/p041.mp3",
+      "text": "I need help.",
+      "valid": true,
+      "bytes": 13248,
+      "duration_seconds": 2.208
+    },
+    {
+      "path": "audio/library/p042.mp3",
+      "text": "Please wait.",
+      "valid": true,
+      "bytes": 13104,
+      "duration_seconds": 2.184
+    },
+    {
+      "path": "audio/library/p043.mp3",
+      "text": "Please stop.",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/p044.mp3",
+      "text": "Please listen.",
+      "valid": true,
+      "bytes": 13680,
+      "duration_seconds": 2.28
+    },
+    {
+      "path": "audio/library/p045.mp3",
+      "text": "Please come back.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p046.mp3",
+      "text": "Slow down, please.",
+      "valid": true,
+      "bytes": 18288,
+      "duration_seconds": 3.048
+    },
+    {
+      "path": "audio/library/p047.mp3",
+      "text": "Speak a little louder.",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p048.mp3",
+      "text": "Say that again.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p049.mp3",
+      "text": "Give me a moment.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p050.mp3",
+      "text": "Let me think.",
+      "valid": true,
+      "bytes": 13824,
+      "duration_seconds": 2.304
+    },
+    {
+      "path": "audio/library/p051.mp3",
+      "text": "I have a question.",
+      "valid": true,
+      "bytes": 14976,
+      "duration_seconds": 2.496
+    },
+    {
+      "path": "audio/library/p052.mp3",
+      "text": "I want to try.",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/p053.mp3",
+      "text": "Let me finish.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p054.mp3",
+      "text": "I can do it.",
+      "valid": true,
+      "bytes": 13392,
+      "duration_seconds": 2.232
+    },
+    {
+      "path": "audio/library/p055.mp3",
+      "text": "Let's try again.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p056.mp3",
+      "text": "I need a break.",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/p057.mp3",
+      "text": "I need some water.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p058.mp3",
+      "text": "I'd like some tea.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p059.mp3",
+      "text": "Coffee would be nice.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p060.mp3",
+      "text": "I'm hungry.",
+      "valid": true,
+      "bytes": 13248,
+      "duration_seconds": 2.208
+    },
+    {
+      "path": "audio/library/p061.mp3",
+      "text": "I'm thirsty.",
+      "valid": true,
+      "bytes": 13680,
+      "duration_seconds": 2.28
+    },
+    {
+      "path": "audio/library/p062.mp3",
+      "text": "I'm tired.",
+      "valid": true,
+      "bytes": 12960,
+      "duration_seconds": 2.16
+    },
+    {
+      "path": "audio/library/p063.mp3",
+      "text": "I'm cold.",
+      "valid": true,
+      "bytes": 12384,
+      "duration_seconds": 2.064
+    },
+    {
+      "path": "audio/library/p064.mp3",
+      "text": "I'm too warm.",
+      "valid": true,
+      "bytes": 13824,
+      "duration_seconds": 2.304
+    },
+    {
+      "path": "audio/library/p065.mp3",
+      "text": "I'm comfortable here.",
+      "valid": true,
+      "bytes": 15696,
+      "duration_seconds": 2.616
+    },
+    {
+      "path": "audio/library/p066.mp3",
+      "text": "That feels better.",
+      "valid": true,
+      "bytes": 14976,
+      "duration_seconds": 2.496
+    },
+    {
+      "path": "audio/library/p067.mp3",
+      "text": "I like this.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p068.mp3",
+      "text": "I don't like that.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p069.mp3",
+      "text": "That's the one.",
+      "valid": true,
+      "bytes": 13824,
+      "duration_seconds": 2.304
+    },
+    {
+      "path": "audio/library/p070.mp3",
+      "text": "It's on the table.",
+      "valid": true,
+      "bytes": 14832,
+      "duration_seconds": 2.472
+    },
+    {
+      "path": "audio/library/p071.mp3",
+      "text": "It's in my bag.",
+      "valid": true,
+      "bytes": 14256,
+      "duration_seconds": 2.376
+    },
+    {
+      "path": "audio/library/p072.mp3",
+      "text": "It's by the door.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p073.mp3",
+      "text": "My phone is ringing.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p074.mp3",
+      "text": "Where are my keys?",
+      "valid": true,
+      "bytes": 15696,
+      "duration_seconds": 2.616
+    },
+    {
+      "path": "audio/library/p075.mp3",
+      "text": "I can't find my glasses.",
+      "valid": true,
+      "bytes": 18864,
+      "duration_seconds": 3.144
+    },
+    {
+      "path": "audio/library/p076.mp3",
+      "text": "The door is open.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p077.mp3",
+      "text": "Please close the window.",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/library/p078.mp3",
+      "text": "Turn on the light.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p079.mp3",
+      "text": "Turn down the television.",
+      "valid": true,
+      "bytes": 16848,
+      "duration_seconds": 2.808
+    },
+    {
+      "path": "audio/library/p080.mp3",
+      "text": "The room is too noisy.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p081.mp3",
+      "text": "I'd like a quiet place.",
+      "valid": true,
+      "bytes": 18000,
+      "duration_seconds": 3.0
+    },
+    {
+      "path": "audio/library/p082.mp3",
+      "text": "Please bring my coat.",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p083.mp3",
+      "text": "I need my shoes.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p084.mp3",
+      "text": "The towel is wet.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p085.mp3",
+      "text": "There's a clean shirt upstairs.",
+      "valid": true,
+      "bytes": 19728,
+      "duration_seconds": 3.288
+    },
+    {
+      "path": "audio/library/p086.mp3",
+      "text": "The laundry is dry.",
+      "valid": true,
+      "bytes": 15840,
+      "duration_seconds": 2.64
+    },
+    {
+      "path": "audio/library/p087.mp3",
+      "text": "I left a note.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p088.mp3",
+      "text": "The trash needs to go out.",
+      "valid": true,
+      "bytes": 18720,
+      "duration_seconds": 3.12
+    },
+    {
+      "path": "audio/library/p089.mp3",
+      "text": "The kettle is boiling.",
+      "valid": true,
+      "bytes": 16560,
+      "duration_seconds": 2.76
+    },
+    {
+      "path": "audio/library/p090.mp3",
+      "text": "Dinner is ready.",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/p091.mp3",
+      "text": "The soup is hot.",
+      "valid": true,
+      "bytes": 14832,
+      "duration_seconds": 2.472
+    },
+    {
+      "path": "audio/library/p092.mp3",
+      "text": "Let it cool down.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p093.mp3",
+      "text": "Please pass the salt.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p094.mp3",
+      "text": "May I have a spoon?",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p095.mp3",
+      "text": "I'd like a smaller portion.",
+      "valid": true,
+      "bytes": 18288,
+      "duration_seconds": 3.048
+    },
+    {
+      "path": "audio/library/p096.mp3",
+      "text": "That tastes good.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p097.mp3",
+      "text": "I'm full now.",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/p098.mp3",
+      "text": "Save some for later.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p099.mp3",
+      "text": "Put it in the fridge.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p100.mp3",
+      "text": "We need more milk.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p101.mp3",
+      "text": "We're out of bread.",
+      "valid": true,
+      "bytes": 14256,
+      "duration_seconds": 2.376
+    },
+    {
+      "path": "audio/library/p102.mp3",
+      "text": "I'll make a shopping list.",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p103.mp3",
+      "text": "Don't forget the eggs.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p104.mp3",
+      "text": "The store is closed.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p105.mp3",
+      "text": "It opens at nine.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p106.mp3",
+      "text": "I'd like to pay.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p107.mp3",
+      "text": "Can I use my card?",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p108.mp3",
+      "text": "Do you have any change?",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p109.mp3",
+      "text": "Keep the receipt.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p110.mp3",
+      "text": "I brought my own bag.",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p111.mp3",
+      "text": "This costs too much.",
+      "valid": true,
+      "bytes": 17424,
+      "duration_seconds": 2.904
+    },
+    {
+      "path": "audio/library/p112.mp3",
+      "text": "Is this on sale?",
+      "valid": true,
+      "bytes": 14976,
+      "duration_seconds": 2.496
+    },
+    {
+      "path": "audio/library/p113.mp3",
+      "text": "I need a different size.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p114.mp3",
+      "text": "This fits well.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p115.mp3",
+      "text": "It's too tight.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p116.mp3",
+      "text": "The color is nice.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p117.mp3",
+      "text": "I'm looking for the exit.",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p118.mp3",
+      "text": "Where is the bathroom?",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p119.mp3",
+      "text": "The elevator is over there.",
+      "valid": true,
+      "bytes": 18000,
+      "duration_seconds": 3.0
+    },
+    {
+      "path": "audio/library/p120.mp3",
+      "text": "Let's take the stairs.",
+      "valid": true,
+      "bytes": 16560,
+      "duration_seconds": 2.76
+    },
+    {
+      "path": "audio/library/p121.mp3",
+      "text": "The bus is here.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p122.mp3",
+      "text": "We're getting off next.",
+      "valid": true,
+      "bytes": 16848,
+      "duration_seconds": 2.808
+    },
+    {
+      "path": "audio/library/p123.mp3",
+      "text": "Please wait for me.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p124.mp3",
+      "text": "I'll meet you outside.",
+      "valid": true,
+      "bytes": 15840,
+      "duration_seconds": 2.64
+    },
+    {
+      "path": "audio/library/p125.mp3",
+      "text": "It's raining again.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p126.mp3",
+      "text": "Take an umbrella.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p127.mp3",
+      "text": "The sun is out.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p128.mp3",
+      "text": "It's windy today.",
+      "valid": true,
+      "bytes": 14976,
+      "duration_seconds": 2.496
+    },
+    {
+      "path": "audio/library/p129.mp3",
+      "text": "The weather looks nice.",
+      "valid": true,
+      "bytes": 16848,
+      "duration_seconds": 2.808
+    },
+    {
+      "path": "audio/library/p130.mp3",
+      "text": "Let's sit in the shade.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p131.mp3",
+      "text": "I need some fresh air.",
+      "valid": true,
+      "bytes": 16848,
+      "duration_seconds": 2.808
+    },
+    {
+      "path": "audio/library/p132.mp3",
+      "text": "Let's go for a walk.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p133.mp3",
+      "text": "It's getting dark.",
+      "valid": true,
+      "bytes": 14832,
+      "duration_seconds": 2.472
+    },
+    {
+      "path": "audio/library/p134.mp3",
+      "text": "We should head home.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p135.mp3",
+      "text": "I'm going to bed.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p136.mp3",
+      "text": "Set the alarm, please.",
+      "valid": true,
+      "bytes": 19008,
+      "duration_seconds": 3.168
+    },
+    {
+      "path": "audio/library/p137.mp3",
+      "text": "I'll call you later.",
+      "valid": true,
+      "bytes": 14976,
+      "duration_seconds": 2.496
+    },
+    {
+      "path": "audio/library/p138.mp3",
+      "text": "Please send a message.",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/library/p139.mp3",
+      "text": "My battery is low.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p140.mp3",
+      "text": "I need to charge my phone.",
+      "valid": true,
+      "bytes": 17568,
+      "duration_seconds": 2.928
+    },
+    {
+      "path": "audio/library/p141.mp3",
+      "text": "I can't hear you clearly.",
+      "valid": true,
+      "bytes": 17712,
+      "duration_seconds": 2.952
+    },
+    {
+      "path": "audio/library/p142.mp3",
+      "text": "The signal is weak.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p143.mp3",
+      "text": "I missed your call.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p144.mp3",
+      "text": "Please leave a message.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p145.mp3",
+      "text": "I'll write it down.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p146.mp3",
+      "text": "Let me check the calendar.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p147.mp3",
+      "text": "Tomorrow works for me.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p148.mp3",
+      "text": "I have plans tonight.",
+      "valid": true,
+      "bytes": 16560,
+      "duration_seconds": 2.76
+    },
+    {
+      "path": "audio/library/p149.mp3",
+      "text": "Let's choose another day.",
+      "valid": true,
+      "bytes": 16848,
+      "duration_seconds": 2.808
+    },
+    {
+      "path": "audio/library/p150.mp3",
+      "text": "I'll be there soon.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p151.mp3",
+      "text": "We're running late.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p152.mp3",
+      "text": "There's plenty of time.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p153.mp3",
+      "text": "We made it on time.",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p154.mp3",
+      "text": "I forgot my wallet.",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/library/p155.mp3",
+      "text": "Please hold the door.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p156.mp3",
+      "text": "Watch your step.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p157.mp3",
+      "text": "The floor is slippery.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p158.mp3",
+      "text": "That belongs to me.",
+      "valid": true,
+      "bytes": 15696,
+      "duration_seconds": 2.616
+    },
+    {
+      "path": "audio/library/p159.mp3",
+      "text": "You can keep it.",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p160.mp3",
+      "text": "Put it back, please.",
+      "valid": true,
+      "bytes": 17712,
+      "duration_seconds": 2.952
+    },
+    {
+      "path": "audio/library/p161.mp3",
+      "text": "I'll take this with me.",
+      "valid": true,
+      "bytes": 15696,
+      "duration_seconds": 2.616
+    },
+    {
+      "path": "audio/library/p162.mp3",
+      "text": "I need a pen.",
+      "valid": true,
+      "bytes": 14256,
+      "duration_seconds": 2.376
+    },
+    {
+      "path": "audio/library/p163.mp3",
+      "text": "Write your name here.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p164.mp3",
+      "text": "The page is blank.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p165.mp3",
+      "text": "I found what I needed.",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p166.mp3",
+      "text": "Let's leave it there.",
+      "valid": true,
+      "bytes": 14544,
+      "duration_seconds": 2.424
+    },
+    {
+      "path": "audio/library/p167.mp3",
+      "text": "That can wait until tomorrow.",
+      "valid": true,
+      "bytes": 19440,
+      "duration_seconds": 3.24
+    },
+    {
+      "path": "audio/library/p168.mp3",
+      "text": "I'm happy to be home.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p169.mp3",
+      "text": "Please knock before coming in.",
+      "valid": true,
+      "bytes": 19152,
+      "duration_seconds": 3.192
+    },
+    {
+      "path": "audio/library/p170.mp3",
+      "text": "I'll answer the door.",
+      "valid": true,
+      "bytes": 15264,
+      "duration_seconds": 2.544
+    },
+    {
+      "path": "audio/library/p171.mp3",
+      "text": "How are you today?",
+      "valid": true,
+      "bytes": 14112,
+      "duration_seconds": 2.352
+    },
+    {
+      "path": "audio/library/p172.mp3",
+      "text": "It's good to see you.",
+      "valid": true,
+      "bytes": 14976,
+      "duration_seconds": 2.496
+    },
+    {
+      "path": "audio/library/p173.mp3",
+      "text": "How was your weekend?",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p174.mp3",
+      "text": "What have you been doing?",
+      "valid": true,
+      "bytes": 15264,
+      "duration_seconds": 2.544
+    },
+    {
+      "path": "audio/library/p175.mp3",
+      "text": "Tell me about your day.",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p176.mp3",
+      "text": "Did you have a good trip?",
+      "valid": true,
+      "bytes": 15840,
+      "duration_seconds": 2.64
+    },
+    {
+      "path": "audio/library/p177.mp3",
+      "text": "How is everyone at home?",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p178.mp3",
+      "text": "Thanks for coming over.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p179.mp3",
+      "text": "I'm glad you could make it.",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p180.mp3",
+      "text": "Would you like to sit down?",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p181.mp3",
+      "text": "Can I get you something to drink?",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p182.mp3",
+      "text": "Make yourself comfortable.",
+      "valid": true,
+      "bytes": 17424,
+      "duration_seconds": 2.904
+    },
+    {
+      "path": "audio/library/p183.mp3",
+      "text": "There's room beside me.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p184.mp3",
+      "text": "I haven't seen you in a while.",
+      "valid": true,
+      "bytes": 17568,
+      "duration_seconds": 2.928
+    },
+    {
+      "path": "audio/library/p185.mp3",
+      "text": "It's been a busy week.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p186.mp3",
+      "text": "I had a quiet morning.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p187.mp3",
+      "text": "I enjoyed our visit.",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p188.mp3",
+      "text": "Let's get together again soon.",
+      "valid": true,
+      "bytes": 19728,
+      "duration_seconds": 3.288
+    },
+    {
+      "path": "audio/library/p189.mp3",
+      "text": "Please say hello to everyone.",
+      "valid": true,
+      "bytes": 18432,
+      "duration_seconds": 3.072
+    },
+    {
+      "path": "audio/library/p190.mp3",
+      "text": "Have a safe trip home.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p191.mp3",
+      "text": "What would you like for lunch?",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p192.mp3",
+      "text": "Do you feel like eating out?",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p193.mp3",
+      "text": "I'd rather stay home tonight.",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p194.mp3",
+      "text": "We could make something simple.",
+      "valid": true,
+      "bytes": 18288,
+      "duration_seconds": 3.048
+    },
+    {
+      "path": "audio/library/p195.mp3",
+      "text": "There's some soup in the fridge.",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p196.mp3",
+      "text": "Would you like bread with that?",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p197.mp3",
+      "text": "I'll have water without ice.",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p198.mp3",
+      "text": "Could I see the menu, please?",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p199.mp3",
+      "text": "I'd like a table for two.",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p200.mp3",
+      "text": "Can we sit near the window?",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/library/p201.mp3",
+      "text": "What do you recommend?",
+      "valid": true,
+      "bytes": 15696,
+      "duration_seconds": 2.616
+    },
+    {
+      "path": "audio/library/p202.mp3",
+      "text": "I'll have the same as you.",
+      "valid": true,
+      "bytes": 16560,
+      "duration_seconds": 2.76
+    },
+    {
+      "path": "audio/library/p203.mp3",
+      "text": "Could you leave out the onions?",
+      "valid": true,
+      "bytes": 17424,
+      "duration_seconds": 2.904
+    },
+    {
+      "path": "audio/library/p204.mp3",
+      "text": "I'd like the sauce on the side.",
+      "valid": true,
+      "bytes": 19440,
+      "duration_seconds": 3.24
+    },
+    {
+      "path": "audio/library/p205.mp3",
+      "text": "We haven't ordered yet.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p206.mp3",
+      "text": "I think this is someone else's order.",
+      "valid": true,
+      "bytes": 20880,
+      "duration_seconds": 3.48
+    },
+    {
+      "path": "audio/library/p207.mp3",
+      "text": "Could we have the check, please?",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p208.mp3",
+      "text": "Can we pay separately?",
+      "valid": true,
+      "bytes": 15840,
+      "duration_seconds": 2.64
+    },
+    {
+      "path": "audio/library/p209.mp3",
+      "text": "I'd like to take the rest home.",
+      "valid": true,
+      "bytes": 18864,
+      "duration_seconds": 3.144
+    },
+    {
+      "path": "audio/library/p210.mp3",
+      "text": "That was a lovely meal.",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p211.mp3",
+      "text": "What time should we leave?",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/library/p212.mp3",
+      "text": "How long will it take to get there?",
+      "valid": true,
+      "bytes": 19152,
+      "duration_seconds": 3.192
+    },
+    {
+      "path": "audio/library/p213.mp3",
+      "text": "Which way do we go?",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p214.mp3",
+      "text": "Is it within walking distance?",
+      "valid": true,
+      "bytes": 18864,
+      "duration_seconds": 3.144
+    },
+    {
+      "path": "audio/library/p215.mp3",
+      "text": "Could you show me on the map?",
+      "valid": true,
+      "bytes": 16560,
+      "duration_seconds": 2.76
+    },
+    {
+      "path": "audio/library/p216.mp3",
+      "text": "Take the next street on the left.",
+      "valid": true,
+      "bytes": 19872,
+      "duration_seconds": 3.312
+    },
+    {
+      "path": "audio/library/p217.mp3",
+      "text": "Go straight past the bank.",
+      "valid": true,
+      "bytes": 18000,
+      "duration_seconds": 3.0
+    },
+    {
+      "path": "audio/library/p218.mp3",
+      "text": "The entrance is around the corner.",
+      "valid": true,
+      "bytes": 19440,
+      "duration_seconds": 3.24
+    },
+    {
+      "path": "audio/library/p219.mp3",
+      "text": "I think we missed our turn.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p220.mp3",
+      "text": "Let's stop and check the directions.",
+      "valid": true,
+      "bytes": 21024,
+      "duration_seconds": 3.504
+    },
+    {
+      "path": "audio/library/p221.mp3",
+      "text": "Is this the right bus?",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p222.mp3",
+      "text": "Does this train stop downtown?",
+      "valid": true,
+      "bytes": 18432,
+      "duration_seconds": 3.072
+    },
+    {
+      "path": "audio/library/p223.mp3",
+      "text": "Where can I buy a ticket?",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p224.mp3",
+      "text": "I need a ride to the station.",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p225.mp3",
+      "text": "Could you pick me up at the door?",
+      "valid": true,
+      "bytes": 17568,
+      "duration_seconds": 2.928
+    },
+    {
+      "path": "audio/library/p226.mp3",
+      "text": "I'll wait under the awning.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p227.mp3",
+      "text": "There's a parking space over there.",
+      "valid": true,
+      "bytes": 19728,
+      "duration_seconds": 3.288
+    },
+    {
+      "path": "audio/library/p228.mp3",
+      "text": "The traffic is moving slowly.",
+      "valid": true,
+      "bytes": 19728,
+      "duration_seconds": 3.288
+    },
+    {
+      "path": "audio/library/p229.mp3",
+      "text": "We don't need to rush.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p230.mp3",
+      "text": "Let me know when you arrive.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p231.mp3",
+      "text": "Can you help me find something?",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p232.mp3",
+      "text": "I'm looking for a light jacket.",
+      "valid": true,
+      "bytes": 19440,
+      "duration_seconds": 3.24
+    },
+    {
+      "path": "audio/library/p233.mp3",
+      "text": "Do you have this in blue?",
+      "valid": true,
+      "bytes": 15552,
+      "duration_seconds": 2.592
+    },
+    {
+      "path": "audio/library/p234.mp3",
+      "text": "May I try this on?",
+      "valid": true,
+      "bytes": 15408,
+      "duration_seconds": 2.568
+    },
+    {
+      "path": "audio/library/p235.mp3",
+      "text": "Where are the changing rooms?",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p236.mp3",
+      "text": "This is a little too large.",
+      "valid": true,
+      "bytes": 18432,
+      "duration_seconds": 3.072
+    },
+    {
+      "path": "audio/library/p237.mp3",
+      "text": "Could I see another style?",
+      "valid": true,
+      "bytes": 16848,
+      "duration_seconds": 2.808
+    },
+    {
+      "path": "audio/library/p238.mp3",
+      "text": "I'm just looking today, thank you.",
+      "valid": true,
+      "bytes": 20736,
+      "duration_seconds": 3.456
+    },
+    {
+      "path": "audio/library/p239.mp3",
+      "text": "I'll think about it.",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p240.mp3",
+      "text": "Do you have a smaller package?",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p241.mp3",
+      "text": "Where do you keep the coffee?",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p242.mp3",
+      "text": "How much is this altogether?",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p243.mp3",
+      "text": "I think the price is wrong.",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p244.mp3",
+      "text": "Could you check that for me?",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p245.mp3",
+      "text": "I need to return this item.",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p246.mp3",
+      "text": "I have the receipt with me.",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/library/p247.mp3",
+      "text": "Could you put that in a separate bag?",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p248.mp3",
+      "text": "Please don't make the bag too heavy.",
+      "valid": true,
+      "bytes": 20160,
+      "duration_seconds": 3.36
+    },
+    {
+      "path": "audio/library/p249.mp3",
+      "text": "Would you help me carry this outside?",
+      "valid": true,
+      "bytes": 19728,
+      "duration_seconds": 3.288
+    },
+    {
+      "path": "audio/library/p250.mp3",
+      "text": "Thanks for your patience.",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p251.mp3",
+      "text": "Would you mind speaking more slowly?",
+      "valid": true,
+      "bytes": 20016,
+      "duration_seconds": 3.336
+    },
+    {
+      "path": "audio/library/p252.mp3",
+      "text": "I need a little more time to answer.",
+      "valid": true,
+      "bytes": 20736,
+      "duration_seconds": 3.456
+    },
+    {
+      "path": "audio/library/p253.mp3",
+      "text": "Please ask one question at a time.",
+      "valid": true,
+      "bytes": 21168,
+      "duration_seconds": 3.528
+    },
+    {
+      "path": "audio/library/p254.mp3",
+      "text": "I know what I want to say.",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p255.mp3",
+      "text": "The word isn't coming to me yet.",
+      "valid": true,
+      "bytes": 19728,
+      "duration_seconds": 3.288
+    },
+    {
+      "path": "audio/library/p256.mp3",
+      "text": "Let me try saying it another way.",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p257.mp3",
+      "text": "Could you write that down for me?",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p258.mp3",
+      "text": "I want to make sure I understood.",
+      "valid": true,
+      "bytes": 18864,
+      "duration_seconds": 3.144
+    },
+    {
+      "path": "audio/library/p259.mp3",
+      "text": "Do you mean today or tomorrow?",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p260.mp3",
+      "text": "That's not what I meant.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p261.mp3",
+      "text": "Let me start again.",
+      "valid": true,
+      "bytes": 15264,
+      "duration_seconds": 2.544
+    },
+    {
+      "path": "audio/library/p262.mp3",
+      "text": "I was talking about the other one.",
+      "valid": true,
+      "bytes": 19728,
+      "duration_seconds": 3.288
+    },
+    {
+      "path": "audio/library/p263.mp3",
+      "text": "Please let me say it myself.",
+      "valid": true,
+      "bytes": 19152,
+      "duration_seconds": 3.192
+    },
+    {
+      "path": "audio/library/p264.mp3",
+      "text": "I'll ask if I need help.",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p265.mp3",
+      "text": "It's easier when the room is quiet.",
+      "valid": true,
+      "bytes": 20592,
+      "duration_seconds": 3.432
+    },
+    {
+      "path": "audio/library/p266.mp3",
+      "text": "Could we turn off the background music?",
+      "valid": true,
+      "bytes": 20304,
+      "duration_seconds": 3.384
+    },
+    {
+      "path": "audio/library/p267.mp3",
+      "text": "I'd like to take a short break.",
+      "valid": true,
+      "bytes": 19008,
+      "duration_seconds": 3.168
+    },
+    {
+      "path": "audio/library/p268.mp3",
+      "text": "I'm ready to continue now.",
+      "valid": true,
+      "bytes": 17568,
+      "duration_seconds": 2.928
+    },
+    {
+      "path": "audio/library/p269.mp3",
+      "text": "Thank you for listening to me.",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p270.mp3",
+      "text": "I have something else to add.",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p271.mp3",
+      "text": "Are you free on Saturday?",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p272.mp3",
+      "text": "Would you like to come for dinner?",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p273.mp3",
+      "text": "What time works best for you?",
+      "valid": true,
+      "bytes": 18432,
+      "duration_seconds": 3.072
+    },
+    {
+      "path": "audio/library/p274.mp3",
+      "text": "Let's meet after lunch.",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p275.mp3",
+      "text": "Could we make it a little earlier?",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p276.mp3",
+      "text": "I need to change our plans.",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p277.mp3",
+      "text": "Something has come up.",
+      "valid": true,
+      "bytes": 15552,
+      "duration_seconds": 2.592
+    },
+    {
+      "path": "audio/library/p278.mp3",
+      "text": "Can we move it to next week?",
+      "valid": true,
+      "bytes": 18288,
+      "duration_seconds": 3.048
+    },
+    {
+      "path": "audio/library/p279.mp3",
+      "text": "I'll check and get back to you.",
+      "valid": true,
+      "bytes": 18000,
+      "duration_seconds": 3.0
+    },
+    {
+      "path": "audio/library/p280.mp3",
+      "text": "Please remind me the day before.",
+      "valid": true,
+      "bytes": 20160,
+      "duration_seconds": 3.36
+    },
+    {
+      "path": "audio/library/p281.mp3",
+      "text": "Do I need to bring anything?",
+      "valid": true,
+      "bytes": 17424,
+      "duration_seconds": 2.904
+    },
+    {
+      "path": "audio/library/p282.mp3",
+      "text": "I'll bring something to share.",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p283.mp3",
+      "text": "I'm looking forward to it.",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p284.mp3",
+      "text": "I may be a few minutes late.",
+      "valid": true,
+      "bytes": 18864,
+      "duration_seconds": 3.144
+    },
+    {
+      "path": "audio/library/p285.mp3",
+      "text": "Please start without me.",
+      "valid": true,
+      "bytes": 15984,
+      "duration_seconds": 2.664
+    },
+    {
+      "path": "audio/library/p286.mp3",
+      "text": "I'll let you know if anything changes.",
+      "valid": true,
+      "bytes": 21744,
+      "duration_seconds": 3.624
+    },
+    {
+      "path": "audio/library/p287.mp3",
+      "text": "We can decide when we get there.",
+      "valid": true,
+      "bytes": 19296,
+      "duration_seconds": 3.216
+    },
+    {
+      "path": "audio/library/p288.mp3",
+      "text": "Let's keep the afternoon free.",
+      "valid": true,
+      "bytes": 18720,
+      "duration_seconds": 3.12
+    },
+    {
+      "path": "audio/library/p289.mp3",
+      "text": "I don't have anything planned yet.",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p290.mp3",
+      "text": "That sounds like a good idea.",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p291.mp3",
+      "text": "Who was that on the phone?",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p292.mp3",
+      "text": "Could you ask them to call back?",
+      "valid": true,
+      "bytes": 18432,
+      "duration_seconds": 3.072
+    },
+    {
+      "path": "audio/library/p293.mp3",
+      "text": "You have the wrong number.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p294.mp3",
+      "text": "Is now a good time to talk?",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p295.mp3",
+      "text": "I can only talk for a few minutes.",
+      "valid": true,
+      "bytes": 21312,
+      "duration_seconds": 3.552
+    },
+    {
+      "path": "audio/library/p296.mp3",
+      "text": "Can you hear me now?",
+      "valid": true,
+      "bytes": 14400,
+      "duration_seconds": 2.4
+    },
+    {
+      "path": "audio/library/p297.mp3",
+      "text": "I'll move somewhere quieter.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p298.mp3",
+      "text": "The call keeps cutting out.",
+      "valid": true,
+      "bytes": 18144,
+      "duration_seconds": 3.024
+    },
+    {
+      "path": "audio/library/p299.mp3",
+      "text": "Could you send me the address?",
+      "valid": true,
+      "bytes": 17712,
+      "duration_seconds": 2.952
+    },
+    {
+      "path": "audio/library/p300.mp3",
+      "text": "I didn't receive your message.",
+      "valid": true,
+      "bytes": 18288,
+      "duration_seconds": 3.048
+    },
+    {
+      "path": "audio/library/p301.mp3",
+      "text": "Let me read it back to you.",
+      "valid": true,
+      "bytes": 17136,
+      "duration_seconds": 2.856
+    },
+    {
+      "path": "audio/library/p302.mp3",
+      "text": "I'll save that in my phone.",
+      "valid": true,
+      "bytes": 17712,
+      "duration_seconds": 2.952
+    },
+    {
+      "path": "audio/library/p303.mp3",
+      "text": "The screen is hard to read.",
+      "valid": true,
+      "bytes": 17568,
+      "duration_seconds": 2.928
+    },
+    {
+      "path": "audio/library/p304.mp3",
+      "text": "Could you make the text larger?",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p305.mp3",
+      "text": "I pressed the wrong button.",
+      "valid": true,
+      "bytes": 16848,
+      "duration_seconds": 2.808
+    },
+    {
+      "path": "audio/library/p306.mp3",
+      "text": "I can't remember where I saved it.",
+      "valid": true,
+      "bytes": 20016,
+      "duration_seconds": 3.336
+    },
+    {
+      "path": "audio/library/p307.mp3",
+      "text": "Please show me how to do that.",
+      "valid": true,
+      "bytes": 18000,
+      "duration_seconds": 3.0
+    },
+    {
+      "path": "audio/library/p308.mp3",
+      "text": "Let's take a photo together.",
+      "valid": true,
+      "bytes": 18720,
+      "duration_seconds": 3.12
+    },
+    {
+      "path": "audio/library/p309.mp3",
+      "text": "Could you send me that picture?",
+      "valid": true,
+      "bytes": 17424,
+      "duration_seconds": 2.904
+    },
+    {
+      "path": "audio/library/p310.mp3",
+      "text": "I'll call again tomorrow morning.",
+      "valid": true,
+      "bytes": 19008,
+      "duration_seconds": 3.168
+    },
+    {
+      "path": "audio/library/p311.mp3",
+      "text": "What are you watching?",
+      "valid": true,
+      "bytes": 14688,
+      "duration_seconds": 2.448
+    },
+    {
+      "path": "audio/library/p312.mp3",
+      "text": "I've seen this before.",
+      "valid": true,
+      "bytes": 16704,
+      "duration_seconds": 2.784
+    },
+    {
+      "path": "audio/library/p313.mp3",
+      "text": "I really enjoyed that film.",
+      "valid": true,
+      "bytes": 19440,
+      "duration_seconds": 3.24
+    },
+    {
+      "path": "audio/library/p314.mp3",
+      "text": "The ending surprised me.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p315.mp3",
+      "text": "What kind of music do you like?",
+      "valid": true,
+      "bytes": 19296,
+      "duration_seconds": 3.216
+    },
+    {
+      "path": "audio/library/p316.mp3",
+      "text": "This song brings back memories.",
+      "valid": true,
+      "bytes": 20592,
+      "duration_seconds": 3.432
+    },
+    {
+      "path": "audio/library/p317.mp3",
+      "text": "Could you turn it up a little?",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p318.mp3",
+      "text": "Do you want to change the channel?",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p319.mp3",
+      "text": "I haven't finished reading it yet.",
+      "valid": true,
+      "bytes": 19872,
+      "duration_seconds": 3.312
+    },
+    {
+      "path": "audio/library/p320.mp3",
+      "text": "You can borrow it when I'm done.",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p321.mp3",
+      "text": "The garden looks lovely.",
+      "valid": true,
+      "bytes": 16992,
+      "duration_seconds": 2.832
+    },
+    {
+      "path": "audio/library/p322.mp3",
+      "text": "Have you planted anything new?",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p323.mp3",
+      "text": "The flowers need some water.",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p324.mp3",
+      "text": "Let's open the curtains.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p325.mp3",
+      "text": "Would you help me move this chair?",
+      "valid": true,
+      "bytes": 17712,
+      "duration_seconds": 2.952
+    },
+    {
+      "path": "audio/library/p326.mp3",
+      "text": "I think it looks better over here.",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p327.mp3",
+      "text": "We should measure the space first.",
+      "valid": true,
+      "bytes": 20016,
+      "duration_seconds": 3.336
+    },
+    {
+      "path": "audio/library/p328.mp3",
+      "text": "There's no need to fix it today.",
+      "valid": true,
+      "bytes": 18720,
+      "duration_seconds": 3.12
+    },
+    {
+      "path": "audio/library/p329.mp3",
+      "text": "I'll put the tools away.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p330.mp3",
+      "text": "Let's clear the table together.",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p331.mp3",
+      "text": "I'm glad we talked about it.",
+      "valid": true,
+      "bytes": 18000,
+      "duration_seconds": 3.0
+    },
+    {
+      "path": "audio/library/p332.mp3",
+      "text": "I see what you mean.",
+      "valid": true,
+      "bytes": 15120,
+      "duration_seconds": 2.52
+    },
+    {
+      "path": "audio/library/p333.mp3",
+      "text": "I have a different opinion.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p334.mp3",
+      "text": "I'm not sure I agree with that.",
+      "valid": true,
+      "bytes": 18864,
+      "duration_seconds": 3.144
+    },
+    {
+      "path": "audio/library/p335.mp3",
+      "text": "Could you explain what you mean?",
+      "valid": true,
+      "bytes": 17856,
+      "duration_seconds": 2.976
+    },
+    {
+      "path": "audio/library/p336.mp3",
+      "text": "Let's think about the options.",
+      "valid": true,
+      "bytes": 19296,
+      "duration_seconds": 3.216
+    },
+    {
+      "path": "audio/library/p337.mp3",
+      "text": "We don't have to decide right away.",
+      "valid": true,
+      "bytes": 19584,
+      "duration_seconds": 3.264
+    },
+    {
+      "path": "audio/library/p338.mp3",
+      "text": "That matters to me.",
+      "valid": true,
+      "bytes": 15696,
+      "duration_seconds": 2.616
+    },
+    {
+      "path": "audio/library/p339.mp3",
+      "text": "I'd prefer to keep that private.",
+      "valid": true,
+      "bytes": 19440,
+      "duration_seconds": 3.24
+    },
+    {
+      "path": "audio/library/p340.mp3",
+      "text": "I appreciate your help.",
+      "valid": true,
+      "bytes": 16416,
+      "duration_seconds": 2.736
+    },
+    {
+      "path": "audio/library/p341.mp3",
+      "text": "I wasn't expecting that.",
+      "valid": true,
+      "bytes": 18432,
+      "duration_seconds": 3.072
+    },
+    {
+      "path": "audio/library/p342.mp3",
+      "text": "That made me laugh.",
+      "valid": true,
+      "bytes": 15696,
+      "duration_seconds": 2.616
+    },
+    {
+      "path": "audio/library/p343.mp3",
+      "text": "I'm proud of what I finished.",
+      "valid": true,
+      "bytes": 17568,
+      "duration_seconds": 2.928
+    },
+    {
+      "path": "audio/library/p344.mp3",
+      "text": "It's been a difficult day.",
+      "valid": true,
+      "bytes": 17280,
+      "duration_seconds": 2.88
+    },
+    {
+      "path": "audio/library/p345.mp3",
+      "text": "I'd like some company.",
+      "valid": true,
+      "bytes": 16128,
+      "duration_seconds": 2.688
+    },
+    {
+      "path": "audio/library/p346.mp3",
+      "text": "I need a little time alone.",
+      "valid": true,
+      "bytes": 18000,
+      "duration_seconds": 3.0
+    },
+    {
+      "path": "audio/library/p347.mp3",
+      "text": "I'm feeling more relaxed now.",
+      "valid": true,
+      "bytes": 18576,
+      "duration_seconds": 3.096
+    },
+    {
+      "path": "audio/library/p348.mp3",
+      "text": "Let's talk about something else.",
+      "valid": true,
+      "bytes": 19440,
+      "duration_seconds": 3.24
+    },
+    {
+      "path": "audio/library/p349.mp3",
+      "text": "Thank you for being here.",
+      "valid": true,
+      "bytes": 16272,
+      "duration_seconds": 2.712
+    },
+    {
+      "path": "audio/library/p350.mp3",
+      "text": "I'm glad we spent this time together.",
+      "valid": true,
+      "bytes": 21168,
+      "duration_seconds": 3.528
+    }
+  ]
+}

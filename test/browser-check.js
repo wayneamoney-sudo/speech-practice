@@ -1,35 +1,61 @@
 async () => {
-  const check = (condition, message) => { if (!condition) throw new Error(message); };
-  const audio = document.getElementById('voice');
-  check(audio.ended && audio.currentTime > 0 && !audio.error, 'first audio did not complete');
-  check(document.getElementById('status').textContent === 'Your turn. Take your time.', 'turn status missing');
-  const { phrases } = await import('./practice.mjs');
-  const context = new AudioContext();
-  const decoded = [];
-  for (let i = 0; i < phrases.length; i++) {
-    const response = await fetch(`./audio/${String(i + 1).padStart(2, '0')}.mp3`);
-    check(response.ok, `audio HTTP ${i + 1}`);
-    const buffer = await context.decodeAudioData(await response.arrayBuffer());
-    const peak = buffer.getChannelData(0).reduce((max, v) => Math.max(max, Math.abs(v)), 0);
-    check(buffer.duration > .3 && peak > .01, `empty or silent audio ${i + 1}`);
-    decoded.push({text:phrases[i],duration:buffer.duration,peak});
-  }
-  await context.close();
-  const phrase = document.getElementById('phrase');
-  document.getElementById('hear').click();
-  check(phrase.textContent === phrases[0], 'Hear changed phrase');
-  const seen = [phrase.textContent];
-  for (let i = 1; i < phrases.length; i++) {
-    document.getElementById('next').click();
-    check(phrase.textContent === phrases[i], `Next skipped phrase ${i}`);
-    check(document.documentElement.scrollWidth <= innerWidth, `overflow: ${phrases[i]}`);
-    seen.push(phrase.textContent);
-  }
-  document.getElementById('next').click();
-  check(phrase.textContent === phrases[0], 'sequence did not wrap');
-  audio.pause();
-  document.querySelector('details').open = true;
-  check(document.documentElement.scrollWidth <= innerWidth, 'help overflow');
-  document.querySelector('details').open = false;
-  return {firstPlayback:'completed', audioFilesDecoded:decoded.length, phrasesVerified:seen.length, viewport:innerWidth, controls:[...document.querySelectorAll('button')].map(b=>({name:b.textContent,height:b.getBoundingClientRect().height})), decoded};
+ const check=(value,message)=>{if(!value)throw new Error(message);};
+ const audio=document.getElementById('voice');
+ check(audio.ended&&audio.currentTime>0&&!audio.error,'the real full guided playback did not complete');
+ check(document.getElementById('status').textContent==='Now you try. Take your time.','spoken round did not finish');
+ const data=await (await fetch('./library.json?v=2')).json();
+ const cues=await (await fetch('./guided.json?v=2')).json();
+ const {prepareLibrary}=await import('./load-library.mjs?v=2');
+ const items=prepareLibrary(data,cues);
+ check(items.length>=600,'too few practice examples');
+ const wordCount=items.filter(i=>i.kind==='word').length;
+ const phraseCount=items.filter(i=>i.kind==='phrase').length;
+ const context=new AudioContext();
+ const decoded=[];
+ const samples=[items[0],items.at(-1),...Array.from(new Set(items.map(i=>i.group)),group=>items.find(i=>i.group===group))];
+ for(const item of new Map(samples.map(i=>[i.id,i])).values()){
+   const response=await fetch(item.guided);
+   check(response.ok,`missing recording ${item.id}`);
+   const buffer=await context.decodeAudioData(await response.arrayBuffer());
+   const wave=buffer.getChannelData(0);
+   let peak=0;for(const value of wave)peak=Math.max(peak,Math.abs(value));
+   check(buffer.duration>item.turnAt&&peak>.01,`incomplete or silent recording ${item.id}`);
+   decoded.push({id:item.id,duration:buffer.duration,peak});
+ }
+ await context.close();
+ document.getElementById('hear').click();
+ document.getElementById('stop').click();
+ check(audio.paused,'Stop did not stop sound');
+ const before=document.getElementById('phrase').textContent;
+ document.getElementById('hear').click();
+ check(document.getElementById('phrase').textContent===before,'Hear again advanced the phrase');
+ document.getElementById('stop').click();
+ document.getElementById('choose').click();
+ check(!document.getElementById('choices').hidden,'choices did not open');
+ check(audio.src.endsWith('/audio/guide/choose.mp3'),'choice guidance was not spoken');
+ const buttons=[...document.querySelectorAll('#choice-list button')];
+ const results=[];
+ for(const button of buttons){
+   button.click();
+   check(document.getElementById('choices').hidden,'choice did not close');
+   check(document.getElementById('position').textContent.includes('of '),'selection missing');
+   check(document.documentElement.scrollWidth<=innerWidth,'horizontal overflow');
+   results.push({choice:button.textContent,position:document.getElementById('position').textContent,src:audio.src});
+   document.getElementById('stop').click();
+ }
+ document.querySelector('[data-filter="all"]').click();
+ document.getElementById('hear').click();
+ const unique=new Set([document.getElementById('phrase').textContent]);
+ for(let i=1;i<items.length;i++){
+   document.getElementById('next').click();
+   unique.add(document.getElementById('phrase').textContent);
+   check(document.documentElement.scrollWidth<=innerWidth,'a phrase overflows');
+ }
+ check(unique.size===items.length,'not all library entries are reachable');
+ document.getElementById('next').click();
+ document.getElementById('stop').click();
+ document.getElementById('help').click();
+ check(audio.src.endsWith('/audio/guide/help.mp3'),'Help is not spoken');
+ document.getElementById('stop').click();
+ return {completePlayback:true,wordCount,phraseCount,total:items.length,allReachable:unique.size,viewport:innerWidth,decoded,choices:results};
 }

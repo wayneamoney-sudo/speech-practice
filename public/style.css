@@ -1,23 +1,30 @@
-/* One column: available width minus two equal 20px gutters; no timed motion. */
-:root { color-scheme: light; --ground:#f5f7f6; --surface:#fff; --text:#172d29; --muted:#4c605b; --accent:#16594e; --control:#d4dfdb; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--ground); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:20px; line-height:1.5; }
-main { max-width:600px; margin:auto; padding: max(24px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left)); }
-h1 { margin:0; font-size:26px; font-weight:650; }
-header p { margin:4px 0 24px; color:var(--muted); }
-section { background:var(--surface); border-radius:20px; padding:24px; }
-.position { color:var(--muted); font-size:17px; margin:0 0 16px; font-variant-numeric:tabular-nums; }
-.phrase { font-size:clamp(36px,8vw,48px); line-height:1.2; font-weight:600; margin:0; min-height:116px; overflow-wrap:break-word; }
-.status { color:var(--muted); font-size:20px; min-height:60px; margin:20px 0; }
-.controls { display:grid; gap:16px; }
-button { width:100%; min-height:76px; padding:16px; border:2px solid transparent; border-radius:14px; font:600 25px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--accent); color:white; cursor:pointer; touch-action:manipulation; }
-button.secondary { background:var(--surface); border-color:var(--control); color:var(--text); }
-button:active { filter:brightness(.9); }
-button:disabled { background:var(--control); color:var(--muted); cursor:wait; }
-:focus-visible { outline:4px solid var(--accent); outline-offset:5px; }
-details { margin-top:24px; font-size:18px; }
-summary { padding:12px 0; min-height:48px; cursor:pointer; text-decoration:underline; text-underline-offset:4px; }
-details p,details li { margin-bottom:14px; }
-h2 { font-size:22px; }
-ol { padding-left:26px; }
-@media (max-width:350px) { main {padding-left:16px;padding-right:16px;} section {padding:20px;} .phrase {font-size:34px;} }
+/* One-handed phone layout; no timed advancement or motion. */
+:root{color-scheme:light;--ground:#f5f7f6;--surface:#fff;--text:#172d29;--muted:#4c605b;--accent:#16594e;--control:#d4dfdb}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:20px;line-height:1.5}
+main{max-width:600px;margin:auto;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+h1{margin:0;font-size:26px;font-weight:650}
+header p{margin:4px 0 16px;color:var(--muted);font-size:18px}
+section{background:var(--surface);border-radius:20px;padding:20px}
+.position{color:var(--muted);font-size:17px;margin:0 0 12px;font-variant-numeric:tabular-nums}
+.phrase{font-size:clamp(32px,8vw,44px);line-height:1.2;font-weight:600;margin:0;min-height:108px;overflow-wrap:break-word}
+.status{color:var(--muted);font-size:19px;min-height:57px;margin:16px 0}
+.controls,.choice-list,.tools{display:grid;gap:12px}
+.action-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tools{margin-top:16px}
+button{width:100%;min-height:68px;padding:14px 12px;border:2px solid transparent;border-radius:14px;font:600 23px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--accent);color:white;cursor:pointer;touch-action:manipulation}
+button.secondary{background:var(--surface);border-color:var(--control);color:var(--text)}
+.tools button,.choice-list button{font-size:20px;min-height:60px}
+button[aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:white}
+button:active{filter:brightness(.9)}
+button:disabled{background:var(--control);color:var(--muted);cursor:default}
+:focus-visible{outline:4px solid var(--accent);outline-offset:4px}
+#choices{margin-top:16px}
+details{margin-top:20px;font-size:18px}
+summary{padding:12px 0;min-height:48px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+details p,details li{margin-bottom:14px}
+h2{font-size:22px;margin:0 0 16px}
+ol{padding-left:26px}
+a{color:var(--accent)}
+@media(max-width:350px){section{padding:16px}.phrase{font-size:32px}}

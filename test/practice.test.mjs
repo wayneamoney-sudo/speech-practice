@@ -1,69 +1,81 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
-
-const moduleURL = new URL('../public/practice.mjs', import.meta.url);
-
-test('Next advances and speaks; replay stays put; the full sequence wraps', async () => {
-  const { createPractice, phrases } = await import(moduleURL);
-  let state; let plays = 0;
-  const player = { pause() {}, play() { plays++; return Promise.resolve(); } };
-  const app = createPractice(player, s => { state = s; });
-  assert.equal(typeof app.next, 'function');
-  await app.next();
-  assert.equal(state.text, phrases[1]);
-  assert.equal(plays, 1);
-  await app.hear();
-  assert.equal(state.text, phrases[1]);
-  assert.equal(plays, 2);
-  for (let i = 1; i < phrases.length; i++) await app.next();
-  assert.equal(state.index, 0);
-  assert.equal(state.text, phrases[0]);
-});
-test('failed audio is actionable and can be retried without advancing', async () => {
-  const { createPractice } = await import(moduleURL);
+import { createPractice } from '../public/practice.mjs';
+const items = [
+  {id:'w1',text:'Water.',kind:'word',group:'Needs',guided:'./audio/guided/w1.mp3',togetherAt:4,turnAt:8},
+  {id:'w2',text:'Coffee.',kind:'word',group:'Food',guided:'./audio/guided/w2.mp3',togetherAt:4,turnAt:8},
+  {id:'p1',text:'I need water.',kind:'phrase',group:'Needs',guided:'./audio/guided/p1.mp3',togetherAt:4,turnAt:8}
+];
+function setup() {
   let state;
-  const player = { pause() {}, play() { return Promise.reject(new Error('blocked')); } };
-  const app = createPractice(player, s => { state = s; });
-  await app.hear();
-  assert.equal(state.status, 'No sound? Turn up volume, then tap Hear again.');
-  assert.equal(state.index, 0);
-  player.play = () => Promise.resolve();
-  await app.hear();
-  assert.equal(state.status, 'Listen…');
-  player.onerror();
-  assert.equal(state.status, 'Audio could not load. Reconnect, then tap Hear again.');
+  const player={pause(){},play(){return Promise.resolve();},currentTime:0};
+  const app=createPractice(player,s=>{state=s;},items);
+  return {app,player,get state(){return state;}};
+}
+test('Next mixes words and phrases instead of hiding phrases behind hundreds of words', async()=>{
+  const c=setup();
+  await c.app.next();
+  assert.equal(c.state.text,'I need water.');
+  await c.app.hear();
+  assert.equal(c.state.text,'I need water.');
+  await c.app.next();
+  assert.equal(c.state.text,'Coffee.');
+  await c.app.next();
+  assert.equal(c.state.text,'Water.');
+});
+test('Stop cancels immediately and stale callbacks cannot restart or overwrite a later lesson', async()=>{
+  const c=setup(); let pauses=0; c.player.pause=()=>{pauses++;};
+  await c.app.hear(); const staleEnd=c.player.onended; const staleTime=c.player.ontimeupdate;
+  c.app.stop();
+  assert.equal(c.state.active,false);
+  assert.equal(c.state.status,'Stopped. Tap Hear again when you are ready.');
+  assert.ok(pauses>=2);
+  staleEnd(); staleTime();
+  assert.equal(c.state.status,'Stopped. Tap Hear again when you are ready.');
+  await c.app.next(); staleEnd();
+  assert.equal(c.state.text,'I need water.');
+  assert.equal(c.state.status,'Listen first.');
 });
 
-test('a superseded playback failure cannot overwrite the new phrase', async () => {
-  const { createPractice } = await import(moduleURL);
-  let state; let rejectOld;
-  const player = { pause() {}, play() { return new Promise((_, reject) => { rejectOld = reject; }); } };
-  const app = createPractice(player, s => { state = s; });
-  const old = app.hear();
-  const oldEnd = player.onended;
-  player.play = () => Promise.resolve();
-  await app.next();
-  rejectOld(new Error('interrupted'));
-  await old;
-  oldEnd();
-  assert.equal(state.text, 'Yes.');
-  assert.equal(state.status, 'Listen…');
+test('a rejected or failed audio load remains retryable without advancing', async()=>{
+  const c=setup(); c.player.play=()=>Promise.reject(new Error('blocked'));
+  await c.app.hear();
+  assert.equal(c.state.status,'No sound? Turn up volume, then tap Hear again.');
+  assert.equal(c.state.index,0);
+  c.player.play=()=>Promise.resolve(); await c.app.hear(); c.player.onerror();
+  assert.equal(c.state.status,'Audio could not load. Reconnect, then tap Hear again.');
 });
 
-test('practice starts with one word, silently, until Hear is pressed', async () => {
-  assert.ok(existsSync(moduleURL), 'practice module must exist');
-  const { createPractice } = await import(moduleURL);
-  let state; let plays = 0;
-  const player = { pause() {}, play() { plays++; return Promise.resolve(); }, currentTime: 0 };
-  const app = createPractice(player, s => { state = s; });
-  assert.equal(state.text, 'Hello.');
-  assert.equal(state.status, 'Tap Hear it to begin.');
-  assert.equal(plays, 0);
-  await app.hear();
-  assert.equal(plays, 1);
-  assert.match(player.src, /audio\/01\.mp3$/);
-  player.onended();
-  assert.equal(state.status, 'Your turn. Take your time.');
-  assert.equal(state.text, 'Hello.');
+test('an old rejected play cannot overwrite a newer lesson', async()=>{
+  const c=setup(); let rejectOld;
+  c.player.play=()=>new Promise((_,reject)=>{rejectOld=reject;});
+  const old=c.app.hear(); c.player.play=()=>Promise.resolve();
+  await c.app.next(); rejectOld(new Error('interrupted')); await old;
+  assert.equal(c.state.text,'I need water.'); assert.equal(c.state.status,'Listen first.');
+});
+test('choosing words, phrases, or a topic speaks the choice and filters the library', async()=>{
+ const c=setup();
+ assert.equal(await c.app.choose('phrase'),true);
+ assert.equal(c.state.total,1); assert.equal(c.state.text,'I need water.');
+ assert.equal(c.player.src,'./audio/guide/phrases.mp3');
+ c.player.onended(); assert.equal(c.state.active,false);
+ await c.app.hear(); assert.equal(c.player.src,'./audio/guided/p1.mp3');
+ await c.app.choose('group:Needs'); assert.equal(c.state.total,2);
+ assert.equal(c.player.src,'./audio/guide/group-needs.mp3');
+ assert.equal(await c.app.choose('group:missing'),false); assert.equal(c.state.total,2);
+ await c.app.choose('word'); assert.equal(c.state.total,2);
+ await c.app.choose('all'); assert.equal(c.state.total,3);
+});
+test('spoken Help and Choose practice stop any current model', async()=>{
+ const c=setup(); await c.app.hear(); const old=c.player.onended;
+ await c.app.help(); assert.equal(c.player.src,'./audio/guide/help.mp3');
+ old(); assert.equal(c.state.status,'Listen to the instructions.');
+ await c.app.explainChoice(); assert.equal(c.player.src,'./audio/guide/choose.mp3');
+});
+test('restores the selected practice and position without autoplay, and ignores stale saved state',()=>{
+ let state; let plays=0; const player={pause(){},play(){plays++;return Promise.resolve();}};
+ createPractice(player,s=>{state=s;},items,{filter:'word',id:'w2'});
+ assert.equal(state.text,'Coffee.'); assert.equal(state.filter,'word'); assert.equal(plays,0);
+ createPractice(player,s=>{state=s;},items,{filter:'group:removed',id:'bad'});
+ assert.equal(state.text,'Water.'); assert.equal(state.filter,'all');
 });

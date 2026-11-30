@@ -1,24 +1,32 @@
-# Verification
+# Speech Practice v2 verification
 
-## Scope and design
+## Scope
 
-A new standalone app only. No other application, user settings, keys, or data modified. Generic practice phrases, no microphone, no scoring, no account, no AI diagnostic claims. Fixed recorded audio avoids dependence on iPhone speech synthesis voices.
+Corrected the rejected 24-example app: a broad recorded library plus fully spoken practice instructions, topic choices and help. Same static site and icons. No microphone, scoring, diagnoses, account, cloud user database or unrelated changes.
 
-Design sheet: Editorial greeting, seed 2102946458. Adapted to a single-purpose accessible phone app: no sidebar, metrics or multi-column cards; larger-than-dashboard phrase and controls; system font. The defining element is a single large phrase above two stacked 76px-high controls. One question: what can I say next?
+## Content and audio
 
-## Checks performed locally
+Parent independently counted the actual JSON: **781 unique examples, 431 individual words and 350 phrases/sentences**, in eight groups. Parent reviewed all phrase text. The content includes everyday needs, conversation, choosing, asking for time, and communication-repair phrases. These are general examples, not a clinician-selected therapy prescription.
 
-- Node test runner: 6 passing tests. Verified initial silence, Hear playback, Next, replay, full sequence wrapping, retry after playback errors, stale playback callbacks, app entry metadata and audio assets. Missing-feature failures were observed before implementation.
-- Chromium: a real button click started the first MP3 and completed at nonzero current time; status changed to Your turn. Take your time. Playback was muted during automated testing, not presented as a speaker listening test.
-- Chromium decoded all 24 MP3s, with nonzero audio peak and durations over 0.3 seconds. Every displayed phrase and wraparound verified; replay did not advance.
-- Design source lint: 0 FAIL, 0 WARN.
-- Real-browser inspector: 0 FAIL, 0 WARN at 1440, 768, and 390 pixels. All six emitted screenshots visually reviewed.
-- No framework, build pipeline or runtime dependency. Static assets served from public only.
+- Source recordings: 781 models plus 17 guides. Every required file passed the actual ffprobe validation in the Node suite.
+- Full rounds: 781 single-file MP3s assembled from Listen → model → Say it with me → model → Now you try, including spoken repeat/next instructions. Each decoded with ffmpeg without stderr errors; cues and output durations checked.
+- An initial stream-copy concatenation produced timestamp errors. It was replaced with decoded/re-encoded MP3 and reset timestamps. The replacement build completed cleanly, not with suppressed errors.
+- Complete guided recording bytes: 103533625. These are fetched one at a time, not preloaded as a whole library.
 
-## Visual critique
+## Tests actually executed
 
-The phrase is the dominant text and answers the primary question. Edges align, both controls remain visible on the phone screenshot, and the teal accent marks only the Hear action. Reserved phrase height prevents controls jumping when longer phrases wrap. The narrow desktop column is intentional: the actual target is a one-handed phone, not a data dashboard. No graphs, fabricated clinical outcomes or gamified metrics. Typography, contrast and focus state are usable; longest phrases and real-device installation still need device-specific verification.
+- Node: **14 passing**, no failures: content count/uniqueness/kinds, all source/guide MP3s, all guided assets, runtime library validation, full spoken-round states, default word/phrase alternation, replay, wrapping, immediate Stop, stale callbacks/rejected play, failed playback retry, all/word/phrase/topic selection with spoken announcements, spoken Help, and silent resume from saved position.
+- Python: **1 passing** assembly-plan test, checking two model repetitions and cue timings.
+- TDD missing-feature failures were observed before implementation. The original v1-only tests and audio-generation caller were updated rather than left importing a removed fixed phrase list.
+- Real Chromium, 320×568 touch/mobile emulation: genuine Start click played the full first recording to completion, at nonzero current time; correct final Your turn state. Playback muted for testing; no claim of a human hearing or understanding the speaker output.
+- Same browser: every one of the 781 examples reachable; no horizontal overflow through the full sequence. Replay preserves the selected example. Stop pauses. All eleven choices (mixed, words, phrases, eight topics) update the library and trigger the right recorded announcement. Help triggers recorded instructions.
+- Browser decoded nine guided examples spanning all eight groups, plus the last item; all had nonzero waveform and complete duration beyond the final cue.
+- Source design lint: 0 FAIL, 0 WARN. Render inspector: 0 FAIL, 1 WARN at 1440, 768, 390 pixels. All six final screenshots reviewed. The single warning is deliberate reserved phrase space: it reduces button movement between short words and longer sentences, useful for motor-access needs.
 
-## Limits
+## Design critique
 
-An internet connection is required. There is no service worker or offline promise. No actual iPhone is connected to this test environment; real iPhone speaker output and Home Screen installation have not been verified. Browser mobile emulation is not an iPhone test. This supports practice and is not a clinician-approved treatment plan.
+Same Editorial greeting direction (seed 2102946458), native font and teal action. One dominant word/phrase, large Start/Hear again, Next, immediate Stop. Spoken-help and topic-choice controls sit directly below. Phone text is readable with no clipped controls. No animation, performance score or decorative illustrations. The first screen communicates spoken guidance and the real library breadth. Reserved blank space is intentional; do not trade stable touch targets for cosmetic density.
+
+## Still not verified
+
+No real iPhone is connected. Home Screen installation, actual iPhone speaker sound, and Safari behavior on that physical device have not been verified. Browser emulation is not that test. Individual pronunciations were not all auditioned by a human or clinician. Internet is required. This is a practice aid, not a speech therapist or an individualized treatment plan.

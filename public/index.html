@@ -4,39 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#16594e">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Speech Practice">
-<meta name="description" content="One word or phrase at a time. Listen, repeat, and practice at your own pace.">
+<meta name="description" content="Spoken guidance and a large library of everyday words and phrases. Listen, say it together, and try at your own pace.">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-180.png">
 <link rel="icon" type="image/png" href="./icon-192.png">
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./style.css?v=2">
 <title>Speech Practice</title>
 </head>
 <body>
 <main>
-  <header><h1>Speech Practice</h1><p>One phrase. Your pace.</p></header>
-  <section aria-label="Practice">
-    <p id="position" class="position">Word 1 of 24</p>
-    <p id="phrase" class="phrase">Hello.</p>
-    <p id="status" class="status" role="status" aria-live="polite">Tap Hear it to begin.</p>
+  <header><h1>Speech Practice</h1><p id="library-count">Spoken guidance. Your pace.</p></header>
+  <section aria-label="Speaking practice">
+    <p id="position" class="position">Getting your practice ready…</p>
+    <p id="phrase" class="phrase">Welcome.</p>
+    <p id="status" class="status" role="status" aria-live="polite">Loading the spoken practice…</p>
     <div class="controls">
-      <button id="hear" type="button" disabled>Hear it</button>
-      <button id="next" class="secondary" type="button" disabled>Next</button>
+      <button id="hear" type="button" disabled>Start</button>
+      <div class="action-pair">
+        <button id="next" class="secondary" type="button" disabled>Next</button>
+        <button id="stop" class="secondary" type="button" disabled>Stop</button>
+      </div>
+      <button id="retry" type="button" hidden>Try loading again</button>
     </div>
   </section>
+  <div class="tools">
+    <button id="help" class="secondary" type="button" disabled>Hear instructions</button>
+    <button id="choose" class="secondary" type="button" aria-expanded="false" aria-controls="choices" disabled>Choose practice</button>
+  </div>
+  <section id="choices" aria-label="Choose practice" hidden>
+    <h2>Choose practice</h2>
+    <div id="choice-list" class="choice-list"></div>
+  </section>
   <audio id="voice" playsinline preload="none"></audio>
-  <noscript><p>JavaScript is needed to play the words. Open this page in Safari with JavaScript enabled.</p></noscript>
+  <noscript><p>Open this page in Safari with JavaScript enabled to hear the practice.</p></noscript>
   <details>
-    <summary>Help &amp; add to iPhone</summary>
-    <p>Hear the word. Say it aloud. Repeat as often as you like. Tap Next when you are ready. Take a break whenever you want.</p>
+    <summary>Add to iPhone &amp; about</summary>
     <h2>Add to your iPhone</h2>
-    <ol><li>Open this page in Safari.</li><li>Tap Share. It may be inside the More menu.</li><li>Choose Add to Home Screen, then Add. If shown, keep Open as Web App on.</li></ol>
-    <p>No sound? Turn up your media volume and check whether Bluetooth headphones are connected.</p>
-    <p>This version needs an internet connection. It does not record you, listen to you, or judge your speech. No account is needed.</p>
-    <p>This is a practice aid, not a speech therapist or a treatment plan. A speech-language therapist can help choose suitable words and techniques for you.</p>
+    <ol><li>Open this page in Safari.</li><li>Tap Share. It may be inside the Page Menu.</li><li>Choose Add to Home Screen, then Add. Keep Open as Web App on if shown.</li></ol>
+    <p>Internet is needed. No account or subscription. Your place is saved only on this device.</p>
+    <p>No sound? Turn up media volume and check Bluetooth headphones.</p>
+    <p>This app never records or scores your speech. The spoken examples are practice support, not a speech therapist or an individualized treatment plan. You choose when to repeat, move on, or stop.</p>
+    <p><a href="https://www.asha.org/public/speech/disorders/apraxia-of-speech-in-adults/" target="_blank" rel="noopener noreferrer">About adult apraxia of speech — ASHA</a></p>
   </details>
 </main>
-<script type="module" src="./app.mjs"></script>
+<script type="module" src="./app.mjs?v=2"></script>
 </body>
 </html>

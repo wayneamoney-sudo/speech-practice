@@ -1,0 +1,5469 @@
+[
+  {
+    "id": "w001",
+    "text": "yes",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w001.mp3"
+  },
+  {
+    "id": "w002",
+    "text": "no",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w002.mp3"
+  },
+  {
+    "id": "w003",
+    "text": "please",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w003.mp3"
+  },
+  {
+    "id": "w004",
+    "text": "thanks",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w004.mp3"
+  },
+  {
+    "id": "w005",
+    "text": "hello",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w005.mp3"
+  },
+  {
+    "id": "w006",
+    "text": "goodbye",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w006.mp3"
+  },
+  {
+    "id": "w007",
+    "text": "okay",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w007.mp3"
+  },
+  {
+    "id": "w008",
+    "text": "more",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w008.mp3"
+  },
+  {
+    "id": "w009",
+    "text": "less",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w009.mp3"
+  },
+  {
+    "id": "w010",
+    "text": "all",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w010.mp3"
+  },
+  {
+    "id": "w011",
+    "text": "some",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w011.mp3"
+  },
+  {
+    "id": "w012",
+    "text": "one",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w012.mp3"
+  },
+  {
+    "id": "w013",
+    "text": "two",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w013.mp3"
+  },
+  {
+    "id": "w014",
+    "text": "three",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w014.mp3"
+  },
+  {
+    "id": "w015",
+    "text": "four",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w015.mp3"
+  },
+  {
+    "id": "w016",
+    "text": "five",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w016.mp3"
+  },
+  {
+    "id": "w017",
+    "text": "ten",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w017.mp3"
+  },
+  {
+    "id": "w018",
+    "text": "day",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w018.mp3"
+  },
+  {
+    "id": "w019",
+    "text": "night",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w019.mp3"
+  },
+  {
+    "id": "w020",
+    "text": "morning",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w020.mp3"
+  },
+  {
+    "id": "w021",
+    "text": "afternoon",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w021.mp3"
+  },
+  {
+    "id": "w022",
+    "text": "evening",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w022.mp3"
+  },
+  {
+    "id": "w023",
+    "text": "today",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w023.mp3"
+  },
+  {
+    "id": "w024",
+    "text": "tomorrow",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w024.mp3"
+  },
+  {
+    "id": "w025",
+    "text": "yesterday",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w025.mp3"
+  },
+  {
+    "id": "w026",
+    "text": "week",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w026.mp3"
+  },
+  {
+    "id": "w027",
+    "text": "month",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w027.mp3"
+  },
+  {
+    "id": "w028",
+    "text": "year",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w028.mp3"
+  },
+  {
+    "id": "w029",
+    "text": "time",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w029.mp3"
+  },
+  {
+    "id": "w030",
+    "text": "minute",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w030.mp3"
+  },
+  {
+    "id": "w031",
+    "text": "hour",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w031.mp3"
+  },
+  {
+    "id": "w032",
+    "text": "now",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w032.mp3"
+  },
+  {
+    "id": "w033",
+    "text": "later",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w033.mp3"
+  },
+  {
+    "id": "w034",
+    "text": "soon",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w034.mp3"
+  },
+  {
+    "id": "w035",
+    "text": "here",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w035.mp3"
+  },
+  {
+    "id": "w036",
+    "text": "there",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w036.mp3"
+  },
+  {
+    "id": "w037",
+    "text": "this",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w037.mp3"
+  },
+  {
+    "id": "w038",
+    "text": "that",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w038.mp3"
+  },
+  {
+    "id": "w039",
+    "text": "these",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w039.mp3"
+  },
+  {
+    "id": "w040",
+    "text": "those",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w040.mp3"
+  },
+  {
+    "id": "w041",
+    "text": "thing",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w041.mp3"
+  },
+  {
+    "id": "w042",
+    "text": "way",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w042.mp3"
+  },
+  {
+    "id": "w043",
+    "text": "part",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w043.mp3"
+  },
+  {
+    "id": "w044",
+    "text": "side",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w044.mp3"
+  },
+  {
+    "id": "w045",
+    "text": "top",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w045.mp3"
+  },
+  {
+    "id": "w046",
+    "text": "bottom",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w046.mp3"
+  },
+  {
+    "id": "w047",
+    "text": "middle",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w047.mp3"
+  },
+  {
+    "id": "w048",
+    "text": "left",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w048.mp3"
+  },
+  {
+    "id": "w049",
+    "text": "right",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w049.mp3"
+  },
+  {
+    "id": "w050",
+    "text": "front",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w050.mp3"
+  },
+  {
+    "id": "w051",
+    "text": "back",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w051.mp3"
+  },
+  {
+    "id": "w052",
+    "text": "first",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w052.mp3"
+  },
+  {
+    "id": "w053",
+    "text": "last",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w053.mp3"
+  },
+  {
+    "id": "w054",
+    "text": "next",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w054.mp3"
+  },
+  {
+    "id": "w055",
+    "text": "same",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w055.mp3"
+  },
+  {
+    "id": "w056",
+    "text": "different",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w056.mp3"
+  },
+  {
+    "id": "w057",
+    "text": "near",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w057.mp3"
+  },
+  {
+    "id": "w058",
+    "text": "far",
+    "group": "Everyday words",
+    "kind": "word",
+    "audio": "./audio/library/w058.mp3"
+  },
+  {
+    "id": "w059",
+    "text": "water",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w059.mp3"
+  },
+  {
+    "id": "w060",
+    "text": "tea",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w060.mp3"
+  },
+  {
+    "id": "w061",
+    "text": "coffee",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w061.mp3"
+  },
+  {
+    "id": "w062",
+    "text": "milk",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w062.mp3"
+  },
+  {
+    "id": "w063",
+    "text": "juice",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w063.mp3"
+  },
+  {
+    "id": "w064",
+    "text": "bread",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w064.mp3"
+  },
+  {
+    "id": "w065",
+    "text": "toast",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w065.mp3"
+  },
+  {
+    "id": "w066",
+    "text": "butter",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w066.mp3"
+  },
+  {
+    "id": "w067",
+    "text": "cheese",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w067.mp3"
+  },
+  {
+    "id": "w068",
+    "text": "egg",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w068.mp3"
+  },
+  {
+    "id": "w069",
+    "text": "rice",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w069.mp3"
+  },
+  {
+    "id": "w070",
+    "text": "pasta",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w070.mp3"
+  },
+  {
+    "id": "w071",
+    "text": "soup",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w071.mp3"
+  },
+  {
+    "id": "w072",
+    "text": "salad",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w072.mp3"
+  },
+  {
+    "id": "w073",
+    "text": "fish",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w073.mp3"
+  },
+  {
+    "id": "w074",
+    "text": "chicken",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w074.mp3"
+  },
+  {
+    "id": "w075",
+    "text": "beef",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w075.mp3"
+  },
+  {
+    "id": "w076",
+    "text": "beans",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w076.mp3"
+  },
+  {
+    "id": "w077",
+    "text": "peas",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w077.mp3"
+  },
+  {
+    "id": "w078",
+    "text": "corn",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w078.mp3"
+  },
+  {
+    "id": "w079",
+    "text": "potato",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w079.mp3"
+  },
+  {
+    "id": "w080",
+    "text": "carrot",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w080.mp3"
+  },
+  {
+    "id": "w081",
+    "text": "onion",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w081.mp3"
+  },
+  {
+    "id": "w082",
+    "text": "tomato",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w082.mp3"
+  },
+  {
+    "id": "w083",
+    "text": "lettuce",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w083.mp3"
+  },
+  {
+    "id": "w084",
+    "text": "cucumber",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w084.mp3"
+  },
+  {
+    "id": "w085",
+    "text": "pepper",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w085.mp3"
+  },
+  {
+    "id": "w086",
+    "text": "garlic",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w086.mp3"
+  },
+  {
+    "id": "w087",
+    "text": "mushroom",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w087.mp3"
+  },
+  {
+    "id": "w088",
+    "text": "apple",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w088.mp3"
+  },
+  {
+    "id": "w089",
+    "text": "banana",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w089.mp3"
+  },
+  {
+    "id": "w090",
+    "text": "orange",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w090.mp3"
+  },
+  {
+    "id": "w091",
+    "text": "pear",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w091.mp3"
+  },
+  {
+    "id": "w092",
+    "text": "peach",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w092.mp3"
+  },
+  {
+    "id": "w093",
+    "text": "grape",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w093.mp3"
+  },
+  {
+    "id": "w094",
+    "text": "lemon",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w094.mp3"
+  },
+  {
+    "id": "w095",
+    "text": "melon",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w095.mp3"
+  },
+  {
+    "id": "w096",
+    "text": "berry",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w096.mp3"
+  },
+  {
+    "id": "w097",
+    "text": "nut",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w097.mp3"
+  },
+  {
+    "id": "w098",
+    "text": "yogurt",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w098.mp3"
+  },
+  {
+    "id": "w099",
+    "text": "cereal",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w099.mp3"
+  },
+  {
+    "id": "w100",
+    "text": "oatmeal",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w100.mp3"
+  },
+  {
+    "id": "w101",
+    "text": "honey",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w101.mp3"
+  },
+  {
+    "id": "w102",
+    "text": "sugar",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w102.mp3"
+  },
+  {
+    "id": "w103",
+    "text": "salt",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w103.mp3"
+  },
+  {
+    "id": "w104",
+    "text": "flour",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w104.mp3"
+  },
+  {
+    "id": "w105",
+    "text": "oil",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w105.mp3"
+  },
+  {
+    "id": "w106",
+    "text": "vinegar",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w106.mp3"
+  },
+  {
+    "id": "w107",
+    "text": "mustard",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w107.mp3"
+  },
+  {
+    "id": "w108",
+    "text": "sandwich",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w108.mp3"
+  },
+  {
+    "id": "w109",
+    "text": "breakfast",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w109.mp3"
+  },
+  {
+    "id": "w110",
+    "text": "lunch",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w110.mp3"
+  },
+  {
+    "id": "w111",
+    "text": "dinner",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w111.mp3"
+  },
+  {
+    "id": "w112",
+    "text": "snack",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w112.mp3"
+  },
+  {
+    "id": "w113",
+    "text": "dessert",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w113.mp3"
+  },
+  {
+    "id": "w114",
+    "text": "fruit",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w114.mp3"
+  },
+  {
+    "id": "w115",
+    "text": "vegetable",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w115.mp3"
+  },
+  {
+    "id": "w116",
+    "text": "thirsty",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w116.mp3"
+  },
+  {
+    "id": "w117",
+    "text": "hungry",
+    "group": "Food and drink",
+    "kind": "word",
+    "audio": "./audio/library/w117.mp3"
+  },
+  {
+    "id": "w118",
+    "text": "home",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w118.mp3"
+  },
+  {
+    "id": "w119",
+    "text": "room",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w119.mp3"
+  },
+  {
+    "id": "w120",
+    "text": "door",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w120.mp3"
+  },
+  {
+    "id": "w121",
+    "text": "window",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w121.mp3"
+  },
+  {
+    "id": "w122",
+    "text": "wall",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w122.mp3"
+  },
+  {
+    "id": "w123",
+    "text": "floor",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w123.mp3"
+  },
+  {
+    "id": "w124",
+    "text": "ceiling",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w124.mp3"
+  },
+  {
+    "id": "w125",
+    "text": "roof",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w125.mp3"
+  },
+  {
+    "id": "w126",
+    "text": "stairs",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w126.mp3"
+  },
+  {
+    "id": "w127",
+    "text": "kitchen",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w127.mp3"
+  },
+  {
+    "id": "w128",
+    "text": "bedroom",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w128.mp3"
+  },
+  {
+    "id": "w129",
+    "text": "bathroom",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w129.mp3"
+  },
+  {
+    "id": "w130",
+    "text": "hallway",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w130.mp3"
+  },
+  {
+    "id": "w131",
+    "text": "garage",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w131.mp3"
+  },
+  {
+    "id": "w132",
+    "text": "porch",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w132.mp3"
+  },
+  {
+    "id": "w133",
+    "text": "garden",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w133.mp3"
+  },
+  {
+    "id": "w134",
+    "text": "yard",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w134.mp3"
+  },
+  {
+    "id": "w135",
+    "text": "table",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w135.mp3"
+  },
+  {
+    "id": "w136",
+    "text": "chair",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w136.mp3"
+  },
+  {
+    "id": "w137",
+    "text": "sofa",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w137.mp3"
+  },
+  {
+    "id": "w138",
+    "text": "bed",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w138.mp3"
+  },
+  {
+    "id": "w139",
+    "text": "pillow",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w139.mp3"
+  },
+  {
+    "id": "w140",
+    "text": "blanket",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w140.mp3"
+  },
+  {
+    "id": "w141",
+    "text": "sheet",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w141.mp3"
+  },
+  {
+    "id": "w142",
+    "text": "towel",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w142.mp3"
+  },
+  {
+    "id": "w143",
+    "text": "mirror",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w143.mp3"
+  },
+  {
+    "id": "w144",
+    "text": "sink",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w144.mp3"
+  },
+  {
+    "id": "w145",
+    "text": "shower",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w145.mp3"
+  },
+  {
+    "id": "w146",
+    "text": "bath",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w146.mp3"
+  },
+  {
+    "id": "w147",
+    "text": "toilet",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w147.mp3"
+  },
+  {
+    "id": "w148",
+    "text": "soap",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w148.mp3"
+  },
+  {
+    "id": "w149",
+    "text": "brush",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w149.mp3"
+  },
+  {
+    "id": "w150",
+    "text": "comb",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w150.mp3"
+  },
+  {
+    "id": "w151",
+    "text": "razor",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w151.mp3"
+  },
+  {
+    "id": "w152",
+    "text": "toothpaste",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w152.mp3"
+  },
+  {
+    "id": "w153",
+    "text": "tissue",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w153.mp3"
+  },
+  {
+    "id": "w154",
+    "text": "basket",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w154.mp3"
+  },
+  {
+    "id": "w155",
+    "text": "drawer",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w155.mp3"
+  },
+  {
+    "id": "w156",
+    "text": "cupboard",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w156.mp3"
+  },
+  {
+    "id": "w157",
+    "text": "shelf",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w157.mp3"
+  },
+  {
+    "id": "w158",
+    "text": "closet",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w158.mp3"
+  },
+  {
+    "id": "w159",
+    "text": "lamp",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w159.mp3"
+  },
+  {
+    "id": "w160",
+    "text": "light",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w160.mp3"
+  },
+  {
+    "id": "w161",
+    "text": "switch",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w161.mp3"
+  },
+  {
+    "id": "w162",
+    "text": "socket",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w162.mp3"
+  },
+  {
+    "id": "w163",
+    "text": "clock",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w163.mp3"
+  },
+  {
+    "id": "w164",
+    "text": "phone",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w164.mp3"
+  },
+  {
+    "id": "w165",
+    "text": "charger",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w165.mp3"
+  },
+  {
+    "id": "w166",
+    "text": "television",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w166.mp3"
+  },
+  {
+    "id": "w167",
+    "text": "radio",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w167.mp3"
+  },
+  {
+    "id": "w168",
+    "text": "remote",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w168.mp3"
+  },
+  {
+    "id": "w169",
+    "text": "book",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w169.mp3"
+  },
+  {
+    "id": "w170",
+    "text": "newspaper",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w170.mp3"
+  },
+  {
+    "id": "w171",
+    "text": "magazine",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w171.mp3"
+  },
+  {
+    "id": "w172",
+    "text": "pen",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w172.mp3"
+  },
+  {
+    "id": "w173",
+    "text": "paper",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w173.mp3"
+  },
+  {
+    "id": "w174",
+    "text": "envelope",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w174.mp3"
+  },
+  {
+    "id": "w175",
+    "text": "key",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w175.mp3"
+  },
+  {
+    "id": "w176",
+    "text": "lock",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w176.mp3"
+  },
+  {
+    "id": "w177",
+    "text": "wallet",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w177.mp3"
+  },
+  {
+    "id": "w178",
+    "text": "glasses",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w178.mp3"
+  },
+  {
+    "id": "w179",
+    "text": "shoes",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w179.mp3"
+  },
+  {
+    "id": "w180",
+    "text": "coat",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w180.mp3"
+  },
+  {
+    "id": "w181",
+    "text": "shirt",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w181.mp3"
+  },
+  {
+    "id": "w182",
+    "text": "socks",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w182.mp3"
+  },
+  {
+    "id": "w183",
+    "text": "laundry",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w183.mp3"
+  },
+  {
+    "id": "w184",
+    "text": "vacuum",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w184.mp3"
+  },
+  {
+    "id": "w185",
+    "text": "broom",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w185.mp3"
+  },
+  {
+    "id": "w186",
+    "text": "bucket",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w186.mp3"
+  },
+  {
+    "id": "w187",
+    "text": "bin",
+    "group": "Around home",
+    "kind": "word",
+    "audio": "./audio/library/w187.mp3"
+  },
+  {
+    "id": "w188",
+    "text": "person",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w188.mp3"
+  },
+  {
+    "id": "w189",
+    "text": "people",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w189.mp3"
+  },
+  {
+    "id": "w190",
+    "text": "family",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w190.mp3"
+  },
+  {
+    "id": "w191",
+    "text": "friend",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w191.mp3"
+  },
+  {
+    "id": "w192",
+    "text": "neighbor",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w192.mp3"
+  },
+  {
+    "id": "w193",
+    "text": "partner",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w193.mp3"
+  },
+  {
+    "id": "w194",
+    "text": "husband",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w194.mp3"
+  },
+  {
+    "id": "w195",
+    "text": "wife",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w195.mp3"
+  },
+  {
+    "id": "w196",
+    "text": "parent",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w196.mp3"
+  },
+  {
+    "id": "w197",
+    "text": "mother",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w197.mp3"
+  },
+  {
+    "id": "w198",
+    "text": "father",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w198.mp3"
+  },
+  {
+    "id": "w199",
+    "text": "daughter",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w199.mp3"
+  },
+  {
+    "id": "w200",
+    "text": "son",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w200.mp3"
+  },
+  {
+    "id": "w201",
+    "text": "sister",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w201.mp3"
+  },
+  {
+    "id": "w202",
+    "text": "brother",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w202.mp3"
+  },
+  {
+    "id": "w203",
+    "text": "baby",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w203.mp3"
+  },
+  {
+    "id": "w204",
+    "text": "child",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w204.mp3"
+  },
+  {
+    "id": "w205",
+    "text": "adult",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w205.mp3"
+  },
+  {
+    "id": "w206",
+    "text": "guest",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w206.mp3"
+  },
+  {
+    "id": "w207",
+    "text": "visitor",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w207.mp3"
+  },
+  {
+    "id": "w208",
+    "text": "driver",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w208.mp3"
+  },
+  {
+    "id": "w209",
+    "text": "cashier",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w209.mp3"
+  },
+  {
+    "id": "w210",
+    "text": "server",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w210.mp3"
+  },
+  {
+    "id": "w211",
+    "text": "teacher",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w211.mp3"
+  },
+  {
+    "id": "w212",
+    "text": "dentist",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w212.mp3"
+  },
+  {
+    "id": "w213",
+    "text": "barber",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w213.mp3"
+  },
+  {
+    "id": "w214",
+    "text": "manager",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w214.mp3"
+  },
+  {
+    "id": "w215",
+    "text": "customer",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w215.mp3"
+  },
+  {
+    "id": "w216",
+    "text": "team",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w216.mp3"
+  },
+  {
+    "id": "w217",
+    "text": "crowd",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w217.mp3"
+  },
+  {
+    "id": "w218",
+    "text": "store",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w218.mp3"
+  },
+  {
+    "id": "w219",
+    "text": "shop",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w219.mp3"
+  },
+  {
+    "id": "w220",
+    "text": "market",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w220.mp3"
+  },
+  {
+    "id": "w221",
+    "text": "bank",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w221.mp3"
+  },
+  {
+    "id": "w222",
+    "text": "library",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w222.mp3"
+  },
+  {
+    "id": "w223",
+    "text": "park",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w223.mp3"
+  },
+  {
+    "id": "w224",
+    "text": "beach",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w224.mp3"
+  },
+  {
+    "id": "w225",
+    "text": "river",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w225.mp3"
+  },
+  {
+    "id": "w226",
+    "text": "lake",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w226.mp3"
+  },
+  {
+    "id": "w227",
+    "text": "road",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w227.mp3"
+  },
+  {
+    "id": "w228",
+    "text": "street",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w228.mp3"
+  },
+  {
+    "id": "w229",
+    "text": "bridge",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w229.mp3"
+  },
+  {
+    "id": "w230",
+    "text": "corner",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w230.mp3"
+  },
+  {
+    "id": "w231",
+    "text": "station",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w231.mp3"
+  },
+  {
+    "id": "w232",
+    "text": "airport",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w232.mp3"
+  },
+  {
+    "id": "w233",
+    "text": "office",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w233.mp3"
+  },
+  {
+    "id": "w234",
+    "text": "school",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w234.mp3"
+  },
+  {
+    "id": "w235",
+    "text": "church",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w235.mp3"
+  },
+  {
+    "id": "w236",
+    "text": "hotel",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w236.mp3"
+  },
+  {
+    "id": "w237",
+    "text": "restaurant",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w237.mp3"
+  },
+  {
+    "id": "w238",
+    "text": "cafe",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w238.mp3"
+  },
+  {
+    "id": "w239",
+    "text": "bakery",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w239.mp3"
+  },
+  {
+    "id": "w240",
+    "text": "pharmacy",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w240.mp3"
+  },
+  {
+    "id": "w241",
+    "text": "hospital",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w241.mp3"
+  },
+  {
+    "id": "w242",
+    "text": "museum",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w242.mp3"
+  },
+  {
+    "id": "w243",
+    "text": "theater",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w243.mp3"
+  },
+  {
+    "id": "w244",
+    "text": "playground",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w244.mp3"
+  },
+  {
+    "id": "w245",
+    "text": "entrance",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w245.mp3"
+  },
+  {
+    "id": "w246",
+    "text": "exit",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w246.mp3"
+  },
+  {
+    "id": "w247",
+    "text": "elevator",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w247.mp3"
+  },
+  {
+    "id": "w248",
+    "text": "sidewalk",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w248.mp3"
+  },
+  {
+    "id": "w249",
+    "text": "crossing",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w249.mp3"
+  },
+  {
+    "id": "w250",
+    "text": "bus",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w250.mp3"
+  },
+  {
+    "id": "w251",
+    "text": "train",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w251.mp3"
+  },
+  {
+    "id": "w252",
+    "text": "taxi",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w252.mp3"
+  },
+  {
+    "id": "w253",
+    "text": "bicycle",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w253.mp3"
+  },
+  {
+    "id": "w254",
+    "text": "car",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w254.mp3"
+  },
+  {
+    "id": "w255",
+    "text": "truck",
+    "group": "People and places",
+    "kind": "word",
+    "audio": "./audio/library/w255.mp3"
+  },
+  {
+    "id": "w256",
+    "text": "go",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w256.mp3"
+  },
+  {
+    "id": "w257",
+    "text": "come",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w257.mp3"
+  },
+  {
+    "id": "w258",
+    "text": "stop",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w258.mp3"
+  },
+  {
+    "id": "w259",
+    "text": "wait",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w259.mp3"
+  },
+  {
+    "id": "w260",
+    "text": "sit",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w260.mp3"
+  },
+  {
+    "id": "w261",
+    "text": "stand",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w261.mp3"
+  },
+  {
+    "id": "w262",
+    "text": "walk",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w262.mp3"
+  },
+  {
+    "id": "w263",
+    "text": "rest",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w263.mp3"
+  },
+  {
+    "id": "w264",
+    "text": "sleep",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w264.mp3"
+  },
+  {
+    "id": "w265",
+    "text": "wake",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w265.mp3"
+  },
+  {
+    "id": "w266",
+    "text": "eat",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w266.mp3"
+  },
+  {
+    "id": "w267",
+    "text": "drink",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w267.mp3"
+  },
+  {
+    "id": "w268",
+    "text": "chew",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w268.mp3"
+  },
+  {
+    "id": "w269",
+    "text": "swallow",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w269.mp3"
+  },
+  {
+    "id": "w270",
+    "text": "cook",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w270.mp3"
+  },
+  {
+    "id": "w271",
+    "text": "bake",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w271.mp3"
+  },
+  {
+    "id": "w272",
+    "text": "boil",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w272.mp3"
+  },
+  {
+    "id": "w273",
+    "text": "cut",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w273.mp3"
+  },
+  {
+    "id": "w274",
+    "text": "peel",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w274.mp3"
+  },
+  {
+    "id": "w275",
+    "text": "wash",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w275.mp3"
+  },
+  {
+    "id": "w276",
+    "text": "dry",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w276.mp3"
+  },
+  {
+    "id": "w277",
+    "text": "clean",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w277.mp3"
+  },
+  {
+    "id": "w278",
+    "text": "open",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w278.mp3"
+  },
+  {
+    "id": "w279",
+    "text": "close",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w279.mp3"
+  },
+  {
+    "id": "w280",
+    "text": "push",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w280.mp3"
+  },
+  {
+    "id": "w281",
+    "text": "pull",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w281.mp3"
+  },
+  {
+    "id": "w282",
+    "text": "lift",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w282.mp3"
+  },
+  {
+    "id": "w283",
+    "text": "carry",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w283.mp3"
+  },
+  {
+    "id": "w284",
+    "text": "hold",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w284.mp3"
+  },
+  {
+    "id": "w285",
+    "text": "put",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w285.mp3"
+  },
+  {
+    "id": "w286",
+    "text": "take",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w286.mp3"
+  },
+  {
+    "id": "w287",
+    "text": "give",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w287.mp3"
+  },
+  {
+    "id": "w288",
+    "text": "bring",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w288.mp3"
+  },
+  {
+    "id": "w289",
+    "text": "get",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w289.mp3"
+  },
+  {
+    "id": "w290",
+    "text": "make",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w290.mp3"
+  },
+  {
+    "id": "w291",
+    "text": "do",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w291.mp3"
+  },
+  {
+    "id": "w292",
+    "text": "try",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w292.mp3"
+  },
+  {
+    "id": "w293",
+    "text": "start",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w293.mp3"
+  },
+  {
+    "id": "w294",
+    "text": "finish",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w294.mp3"
+  },
+  {
+    "id": "w295",
+    "text": "turn",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w295.mp3"
+  },
+  {
+    "id": "w296",
+    "text": "move",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w296.mp3"
+  },
+  {
+    "id": "w297",
+    "text": "reach",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w297.mp3"
+  },
+  {
+    "id": "w298",
+    "text": "touch",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w298.mp3"
+  },
+  {
+    "id": "w299",
+    "text": "point",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w299.mp3"
+  },
+  {
+    "id": "w300",
+    "text": "look",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w300.mp3"
+  },
+  {
+    "id": "w301",
+    "text": "see",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w301.mp3"
+  },
+  {
+    "id": "w302",
+    "text": "watch",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w302.mp3"
+  },
+  {
+    "id": "w303",
+    "text": "hear",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w303.mp3"
+  },
+  {
+    "id": "w304",
+    "text": "listen",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w304.mp3"
+  },
+  {
+    "id": "w305",
+    "text": "speak",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w305.mp3"
+  },
+  {
+    "id": "w306",
+    "text": "say",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w306.mp3"
+  },
+  {
+    "id": "w307",
+    "text": "ask",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w307.mp3"
+  },
+  {
+    "id": "w308",
+    "text": "answer",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w308.mp3"
+  },
+  {
+    "id": "w309",
+    "text": "call",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w309.mp3"
+  },
+  {
+    "id": "w310",
+    "text": "read",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w310.mp3"
+  },
+  {
+    "id": "w311",
+    "text": "write",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w311.mp3"
+  },
+  {
+    "id": "w312",
+    "text": "draw",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w312.mp3"
+  },
+  {
+    "id": "w313",
+    "text": "count",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w313.mp3"
+  },
+  {
+    "id": "w314",
+    "text": "choose",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w314.mp3"
+  },
+  {
+    "id": "w315",
+    "text": "find",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w315.mp3"
+  },
+  {
+    "id": "w316",
+    "text": "lose",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w316.mp3"
+  },
+  {
+    "id": "w317",
+    "text": "keep",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w317.mp3"
+  },
+  {
+    "id": "w318",
+    "text": "leave",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w318.mp3"
+  },
+  {
+    "id": "w319",
+    "text": "stay",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w319.mp3"
+  },
+  {
+    "id": "w320",
+    "text": "help",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w320.mp3"
+  },
+  {
+    "id": "w321",
+    "text": "share",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w321.mp3"
+  },
+  {
+    "id": "w322",
+    "text": "pay",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w322.mp3"
+  },
+  {
+    "id": "w323",
+    "text": "buy",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w323.mp3"
+  },
+  {
+    "id": "w324",
+    "text": "sell",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w324.mp3"
+  },
+  {
+    "id": "w325",
+    "text": "send",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w325.mp3"
+  },
+  {
+    "id": "w326",
+    "text": "receive",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w326.mp3"
+  },
+  {
+    "id": "w327",
+    "text": "pack",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w327.mp3"
+  },
+  {
+    "id": "w328",
+    "text": "unpack",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w328.mp3"
+  },
+  {
+    "id": "w329",
+    "text": "fold",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w329.mp3"
+  },
+  {
+    "id": "w330",
+    "text": "hang",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w330.mp3"
+  },
+  {
+    "id": "w331",
+    "text": "wear",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w331.mp3"
+  },
+  {
+    "id": "w332",
+    "text": "drive",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w332.mp3"
+  },
+  {
+    "id": "w333",
+    "text": "ride",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w333.mp3"
+  },
+  {
+    "id": "w334",
+    "text": "travel",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w334.mp3"
+  },
+  {
+    "id": "w335",
+    "text": "meet",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w335.mp3"
+  },
+  {
+    "id": "w336",
+    "text": "visit",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w336.mp3"
+  },
+  {
+    "id": "w337",
+    "text": "work",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w337.mp3"
+  },
+  {
+    "id": "w338",
+    "text": "play",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w338.mp3"
+  },
+  {
+    "id": "w339",
+    "text": "laugh",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w339.mp3"
+  },
+  {
+    "id": "w340",
+    "text": "smile",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w340.mp3"
+  },
+  {
+    "id": "w341",
+    "text": "think",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w341.mp3"
+  },
+  {
+    "id": "w342",
+    "text": "remember",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w342.mp3"
+  },
+  {
+    "id": "w343",
+    "text": "plan",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w343.mp3"
+  },
+  {
+    "id": "w344",
+    "text": "check",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w344.mp3"
+  },
+  {
+    "id": "w345",
+    "text": "fix",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w345.mp3"
+  },
+  {
+    "id": "w346",
+    "text": "change",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w346.mp3"
+  },
+  {
+    "id": "w347",
+    "text": "save",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w347.mp3"
+  },
+  {
+    "id": "w348",
+    "text": "follow",
+    "group": "Actions",
+    "kind": "word",
+    "audio": "./audio/library/w348.mp3"
+  },
+  {
+    "id": "w349",
+    "text": "good",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w349.mp3"
+  },
+  {
+    "id": "w350",
+    "text": "bad",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w350.mp3"
+  },
+  {
+    "id": "w351",
+    "text": "fine",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w351.mp3"
+  },
+  {
+    "id": "w352",
+    "text": "well",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w352.mp3"
+  },
+  {
+    "id": "w353",
+    "text": "tired",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w353.mp3"
+  },
+  {
+    "id": "w354",
+    "text": "awake",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w354.mp3"
+  },
+  {
+    "id": "w355",
+    "text": "ready",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w355.mp3"
+  },
+  {
+    "id": "w356",
+    "text": "calm",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w356.mp3"
+  },
+  {
+    "id": "w357",
+    "text": "quiet",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w357.mp3"
+  },
+  {
+    "id": "w358",
+    "text": "loud",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w358.mp3"
+  },
+  {
+    "id": "w359",
+    "text": "happy",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w359.mp3"
+  },
+  {
+    "id": "w360",
+    "text": "sad",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w360.mp3"
+  },
+  {
+    "id": "w361",
+    "text": "glad",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w361.mp3"
+  },
+  {
+    "id": "w362",
+    "text": "upset",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w362.mp3"
+  },
+  {
+    "id": "w363",
+    "text": "worried",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w363.mp3"
+  },
+  {
+    "id": "w364",
+    "text": "afraid",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w364.mp3"
+  },
+  {
+    "id": "w365",
+    "text": "safe",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w365.mp3"
+  },
+  {
+    "id": "w366",
+    "text": "comfortable",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w366.mp3"
+  },
+  {
+    "id": "w367",
+    "text": "uncomfortable",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w367.mp3"
+  },
+  {
+    "id": "w368",
+    "text": "warm",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w368.mp3"
+  },
+  {
+    "id": "w369",
+    "text": "cool",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w369.mp3"
+  },
+  {
+    "id": "w370",
+    "text": "hot",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w370.mp3"
+  },
+  {
+    "id": "w371",
+    "text": "cold",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w371.mp3"
+  },
+  {
+    "id": "w372",
+    "text": "fresh",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w372.mp3"
+  },
+  {
+    "id": "w373",
+    "text": "stale",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w373.mp3"
+  },
+  {
+    "id": "w374",
+    "text": "soft",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w374.mp3"
+  },
+  {
+    "id": "w375",
+    "text": "hard",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w375.mp3"
+  },
+  {
+    "id": "w376",
+    "text": "smooth",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w376.mp3"
+  },
+  {
+    "id": "w377",
+    "text": "rough",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w377.mp3"
+  },
+  {
+    "id": "w378",
+    "text": "easy",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w378.mp3"
+  },
+  {
+    "id": "w379",
+    "text": "difficult",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w379.mp3"
+  },
+  {
+    "id": "w380",
+    "text": "simple",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w380.mp3"
+  },
+  {
+    "id": "w381",
+    "text": "clear",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w381.mp3"
+  },
+  {
+    "id": "w382",
+    "text": "confusing",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w382.mp3"
+  },
+  {
+    "id": "w383",
+    "text": "slow",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w383.mp3"
+  },
+  {
+    "id": "w384",
+    "text": "fast",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w384.mp3"
+  },
+  {
+    "id": "w385",
+    "text": "busy",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w385.mp3"
+  },
+  {
+    "id": "w386",
+    "text": "free",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w386.mp3"
+  },
+  {
+    "id": "w387",
+    "text": "alone",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w387.mp3"
+  },
+  {
+    "id": "w388",
+    "text": "together",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w388.mp3"
+  },
+  {
+    "id": "w389",
+    "text": "patient",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w389.mp3"
+  },
+  {
+    "id": "w390",
+    "text": "proud",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w390.mp3"
+  },
+  {
+    "id": "w391",
+    "text": "curious",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w391.mp3"
+  },
+  {
+    "id": "w392",
+    "text": "surprised",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w392.mp3"
+  },
+  {
+    "id": "w393",
+    "text": "excited",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w393.mp3"
+  },
+  {
+    "id": "w394",
+    "text": "grateful",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w394.mp3"
+  },
+  {
+    "id": "w395",
+    "text": "hopeful",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w395.mp3"
+  },
+  {
+    "id": "w396",
+    "text": "unsure",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w396.mp3"
+  },
+  {
+    "id": "w397",
+    "text": "certain",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w397.mp3"
+  },
+  {
+    "id": "w398",
+    "text": "important",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w398.mp3"
+  },
+  {
+    "id": "w399",
+    "text": "enough",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w399.mp3"
+  },
+  {
+    "id": "w400",
+    "text": "full",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w400.mp3"
+  },
+  {
+    "id": "w401",
+    "text": "empty",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w401.mp3"
+  },
+  {
+    "id": "w402",
+    "text": "heavy",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w402.mp3"
+  },
+  {
+    "id": "w403",
+    "text": "lightweight",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w403.mp3"
+  },
+  {
+    "id": "w404",
+    "text": "tight",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w404.mp3"
+  },
+  {
+    "id": "w405",
+    "text": "loose",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w405.mp3"
+  },
+  {
+    "id": "w406",
+    "text": "wet",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w406.mp3"
+  },
+  {
+    "id": "w407",
+    "text": "gentle",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w407.mp3"
+  },
+  {
+    "id": "w408",
+    "text": "private",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w408.mp3"
+  },
+  {
+    "id": "w409",
+    "text": "urgent",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w409.mp3"
+  },
+  {
+    "id": "w410",
+    "text": "willing",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w410.mp3"
+  },
+  {
+    "id": "w411",
+    "text": "able",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w411.mp3"
+  },
+  {
+    "id": "w412",
+    "text": "strong",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w412.mp3"
+  },
+  {
+    "id": "w413",
+    "text": "kind",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w413.mp3"
+  },
+  {
+    "id": "w414",
+    "text": "fair",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w414.mp3"
+  },
+  {
+    "id": "w415",
+    "text": "true",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w415.mp3"
+  },
+  {
+    "id": "w416",
+    "text": "welcome",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w416.mp3"
+  },
+  {
+    "id": "w417",
+    "text": "peaceful",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w417.mp3"
+  },
+  {
+    "id": "w418",
+    "text": "sore",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w418.mp3"
+  },
+  {
+    "id": "w419",
+    "text": "hurt",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w419.mp3"
+  },
+  {
+    "id": "w420",
+    "text": "better",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w420.mp3"
+  },
+  {
+    "id": "w421",
+    "text": "worse",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w421.mp3"
+  },
+  {
+    "id": "w422",
+    "text": "careful",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w422.mp3"
+  },
+  {
+    "id": "w423",
+    "text": "respectful",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w423.mp3"
+  },
+  {
+    "id": "w424",
+    "text": "relaxed",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w424.mp3"
+  },
+  {
+    "id": "w425",
+    "text": "satisfied",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w425.mp3"
+  },
+  {
+    "id": "w426",
+    "text": "disappointed",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w426.mp3"
+  },
+  {
+    "id": "w427",
+    "text": "frustrated",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w427.mp3"
+  },
+  {
+    "id": "w428",
+    "text": "interested",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w428.mp3"
+  },
+  {
+    "id": "w429",
+    "text": "bored",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w429.mp3"
+  },
+  {
+    "id": "w430",
+    "text": "embarrassed",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w430.mp3"
+  },
+  {
+    "id": "w431",
+    "text": "relieved",
+    "group": "Feelings and needs",
+    "kind": "word",
+    "audio": "./audio/library/w431.mp3"
+  },
+  {
+    "id": "p001",
+    "text": "Good morning.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p001.mp3"
+  },
+  {
+    "id": "p002",
+    "text": "Good afternoon.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p002.mp3"
+  },
+  {
+    "id": "p003",
+    "text": "Good evening.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p003.mp3"
+  },
+  {
+    "id": "p004",
+    "text": "Good night.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p004.mp3"
+  },
+  {
+    "id": "p005",
+    "text": "Hello there.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p005.mp3"
+  },
+  {
+    "id": "p006",
+    "text": "See you soon.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p006.mp3"
+  },
+  {
+    "id": "p007",
+    "text": "See you tomorrow.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p007.mp3"
+  },
+  {
+    "id": "p008",
+    "text": "Thank you.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p008.mp3"
+  },
+  {
+    "id": "p009",
+    "text": "Thanks a lot.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p009.mp3"
+  },
+  {
+    "id": "p010",
+    "text": "You're welcome.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p010.mp3"
+  },
+  {
+    "id": "p011",
+    "text": "Yes, please.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p011.mp3"
+  },
+  {
+    "id": "p012",
+    "text": "No, thank you.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p012.mp3"
+  },
+  {
+    "id": "p013",
+    "text": "All right.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p013.mp3"
+  },
+  {
+    "id": "p014",
+    "text": "That's okay.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p014.mp3"
+  },
+  {
+    "id": "p015",
+    "text": "Not yet.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p015.mp3"
+  },
+  {
+    "id": "p016",
+    "text": "Right now.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p016.mp3"
+  },
+  {
+    "id": "p017",
+    "text": "Just a moment.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p017.mp3"
+  },
+  {
+    "id": "p018",
+    "text": "One more time.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p018.mp3"
+  },
+  {
+    "id": "p019",
+    "text": "A little more.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p019.mp3"
+  },
+  {
+    "id": "p020",
+    "text": "That's enough.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p020.mp3"
+  },
+  {
+    "id": "p021",
+    "text": "Over here.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p021.mp3"
+  },
+  {
+    "id": "p022",
+    "text": "Over there.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p022.mp3"
+  },
+  {
+    "id": "p023",
+    "text": "This one.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p023.mp3"
+  },
+  {
+    "id": "p024",
+    "text": "That one.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p024.mp3"
+  },
+  {
+    "id": "p025",
+    "text": "My turn.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p025.mp3"
+  },
+  {
+    "id": "p026",
+    "text": "Your turn.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p026.mp3"
+  },
+  {
+    "id": "p027",
+    "text": "Come in.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p027.mp3"
+  },
+  {
+    "id": "p028",
+    "text": "Come here.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p028.mp3"
+  },
+  {
+    "id": "p029",
+    "text": "Sit down.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p029.mp3"
+  },
+  {
+    "id": "p030",
+    "text": "Stand up.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p030.mp3"
+  },
+  {
+    "id": "p031",
+    "text": "Let's go.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p031.mp3"
+  },
+  {
+    "id": "p032",
+    "text": "Let's wait.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p032.mp3"
+  },
+  {
+    "id": "p033",
+    "text": "Take care.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p033.mp3"
+  },
+  {
+    "id": "p034",
+    "text": "Excuse me.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p034.mp3"
+  },
+  {
+    "id": "p035",
+    "text": "I'm sorry.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p035.mp3"
+  },
+  {
+    "id": "p036",
+    "text": "I agree.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p036.mp3"
+  },
+  {
+    "id": "p037",
+    "text": "I don't know.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p037.mp3"
+  },
+  {
+    "id": "p038",
+    "text": "I understand.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p038.mp3"
+  },
+  {
+    "id": "p039",
+    "text": "I'm ready.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p039.mp3"
+  },
+  {
+    "id": "p040",
+    "text": "I'm not ready.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p040.mp3"
+  },
+  {
+    "id": "p041",
+    "text": "I need help.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p041.mp3"
+  },
+  {
+    "id": "p042",
+    "text": "Please wait.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p042.mp3"
+  },
+  {
+    "id": "p043",
+    "text": "Please stop.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p043.mp3"
+  },
+  {
+    "id": "p044",
+    "text": "Please listen.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p044.mp3"
+  },
+  {
+    "id": "p045",
+    "text": "Please come back.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p045.mp3"
+  },
+  {
+    "id": "p046",
+    "text": "Slow down, please.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p046.mp3"
+  },
+  {
+    "id": "p047",
+    "text": "Speak a little louder.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p047.mp3"
+  },
+  {
+    "id": "p048",
+    "text": "Say that again.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p048.mp3"
+  },
+  {
+    "id": "p049",
+    "text": "Give me a moment.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p049.mp3"
+  },
+  {
+    "id": "p050",
+    "text": "Let me think.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p050.mp3"
+  },
+  {
+    "id": "p051",
+    "text": "I have a question.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p051.mp3"
+  },
+  {
+    "id": "p052",
+    "text": "I want to try.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p052.mp3"
+  },
+  {
+    "id": "p053",
+    "text": "Let me finish.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p053.mp3"
+  },
+  {
+    "id": "p054",
+    "text": "I can do it.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p054.mp3"
+  },
+  {
+    "id": "p055",
+    "text": "Let's try again.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p055.mp3"
+  },
+  {
+    "id": "p056",
+    "text": "I need a break.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p056.mp3"
+  },
+  {
+    "id": "p057",
+    "text": "I need some water.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p057.mp3"
+  },
+  {
+    "id": "p058",
+    "text": "I'd like some tea.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p058.mp3"
+  },
+  {
+    "id": "p059",
+    "text": "Coffee would be nice.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p059.mp3"
+  },
+  {
+    "id": "p060",
+    "text": "I'm hungry.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p060.mp3"
+  },
+  {
+    "id": "p061",
+    "text": "I'm thirsty.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p061.mp3"
+  },
+  {
+    "id": "p062",
+    "text": "I'm tired.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p062.mp3"
+  },
+  {
+    "id": "p063",
+    "text": "I'm cold.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p063.mp3"
+  },
+  {
+    "id": "p064",
+    "text": "I'm too warm.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p064.mp3"
+  },
+  {
+    "id": "p065",
+    "text": "I'm comfortable here.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p065.mp3"
+  },
+  {
+    "id": "p066",
+    "text": "That feels better.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p066.mp3"
+  },
+  {
+    "id": "p067",
+    "text": "I like this.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p067.mp3"
+  },
+  {
+    "id": "p068",
+    "text": "I don't like that.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p068.mp3"
+  },
+  {
+    "id": "p069",
+    "text": "That's the one.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p069.mp3"
+  },
+  {
+    "id": "p070",
+    "text": "It's on the table.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p070.mp3"
+  },
+  {
+    "id": "p071",
+    "text": "It's in my bag.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p071.mp3"
+  },
+  {
+    "id": "p072",
+    "text": "It's by the door.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p072.mp3"
+  },
+  {
+    "id": "p073",
+    "text": "My phone is ringing.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p073.mp3"
+  },
+  {
+    "id": "p074",
+    "text": "Where are my keys?",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p074.mp3"
+  },
+  {
+    "id": "p075",
+    "text": "I can't find my glasses.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p075.mp3"
+  },
+  {
+    "id": "p076",
+    "text": "The door is open.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p076.mp3"
+  },
+  {
+    "id": "p077",
+    "text": "Please close the window.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p077.mp3"
+  },
+  {
+    "id": "p078",
+    "text": "Turn on the light.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p078.mp3"
+  },
+  {
+    "id": "p079",
+    "text": "Turn down the television.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p079.mp3"
+  },
+  {
+    "id": "p080",
+    "text": "The room is too noisy.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p080.mp3"
+  },
+  {
+    "id": "p081",
+    "text": "I'd like a quiet place.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p081.mp3"
+  },
+  {
+    "id": "p082",
+    "text": "Please bring my coat.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p082.mp3"
+  },
+  {
+    "id": "p083",
+    "text": "I need my shoes.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p083.mp3"
+  },
+  {
+    "id": "p084",
+    "text": "The towel is wet.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p084.mp3"
+  },
+  {
+    "id": "p085",
+    "text": "There's a clean shirt upstairs.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p085.mp3"
+  },
+  {
+    "id": "p086",
+    "text": "The laundry is dry.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p086.mp3"
+  },
+  {
+    "id": "p087",
+    "text": "I left a note.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p087.mp3"
+  },
+  {
+    "id": "p088",
+    "text": "The trash needs to go out.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p088.mp3"
+  },
+  {
+    "id": "p089",
+    "text": "The kettle is boiling.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p089.mp3"
+  },
+  {
+    "id": "p090",
+    "text": "Dinner is ready.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p090.mp3"
+  },
+  {
+    "id": "p091",
+    "text": "The soup is hot.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p091.mp3"
+  },
+  {
+    "id": "p092",
+    "text": "Let it cool down.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p092.mp3"
+  },
+  {
+    "id": "p093",
+    "text": "Please pass the salt.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p093.mp3"
+  },
+  {
+    "id": "p094",
+    "text": "May I have a spoon?",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p094.mp3"
+  },
+  {
+    "id": "p095",
+    "text": "I'd like a smaller portion.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p095.mp3"
+  },
+  {
+    "id": "p096",
+    "text": "That tastes good.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p096.mp3"
+  },
+  {
+    "id": "p097",
+    "text": "I'm full now.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p097.mp3"
+  },
+  {
+    "id": "p098",
+    "text": "Save some for later.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p098.mp3"
+  },
+  {
+    "id": "p099",
+    "text": "Put it in the fridge.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p099.mp3"
+  },
+  {
+    "id": "p100",
+    "text": "We need more milk.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p100.mp3"
+  },
+  {
+    "id": "p101",
+    "text": "We're out of bread.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p101.mp3"
+  },
+  {
+    "id": "p102",
+    "text": "I'll make a shopping list.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p102.mp3"
+  },
+  {
+    "id": "p103",
+    "text": "Don't forget the eggs.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p103.mp3"
+  },
+  {
+    "id": "p104",
+    "text": "The store is closed.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p104.mp3"
+  },
+  {
+    "id": "p105",
+    "text": "It opens at nine.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p105.mp3"
+  },
+  {
+    "id": "p106",
+    "text": "I'd like to pay.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p106.mp3"
+  },
+  {
+    "id": "p107",
+    "text": "Can I use my card?",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p107.mp3"
+  },
+  {
+    "id": "p108",
+    "text": "Do you have any change?",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p108.mp3"
+  },
+  {
+    "id": "p109",
+    "text": "Keep the receipt.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p109.mp3"
+  },
+  {
+    "id": "p110",
+    "text": "I brought my own bag.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p110.mp3"
+  },
+  {
+    "id": "p111",
+    "text": "This costs too much.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p111.mp3"
+  },
+  {
+    "id": "p112",
+    "text": "Is this on sale?",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p112.mp3"
+  },
+  {
+    "id": "p113",
+    "text": "I need a different size.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p113.mp3"
+  },
+  {
+    "id": "p114",
+    "text": "This fits well.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p114.mp3"
+  },
+  {
+    "id": "p115",
+    "text": "It's too tight.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p115.mp3"
+  },
+  {
+    "id": "p116",
+    "text": "The color is nice.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p116.mp3"
+  },
+  {
+    "id": "p117",
+    "text": "I'm looking for the exit.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p117.mp3"
+  },
+  {
+    "id": "p118",
+    "text": "Where is the bathroom?",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p118.mp3"
+  },
+  {
+    "id": "p119",
+    "text": "The elevator is over there.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p119.mp3"
+  },
+  {
+    "id": "p120",
+    "text": "Let's take the stairs.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p120.mp3"
+  },
+  {
+    "id": "p121",
+    "text": "The bus is here.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p121.mp3"
+  },
+  {
+    "id": "p122",
+    "text": "We're getting off next.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p122.mp3"
+  },
+  {
+    "id": "p123",
+    "text": "Please wait for me.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p123.mp3"
+  },
+  {
+    "id": "p124",
+    "text": "I'll meet you outside.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p124.mp3"
+  },
+  {
+    "id": "p125",
+    "text": "It's raining again.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p125.mp3"
+  },
+  {
+    "id": "p126",
+    "text": "Take an umbrella.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p126.mp3"
+  },
+  {
+    "id": "p127",
+    "text": "The sun is out.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p127.mp3"
+  },
+  {
+    "id": "p128",
+    "text": "It's windy today.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p128.mp3"
+  },
+  {
+    "id": "p129",
+    "text": "The weather looks nice.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p129.mp3"
+  },
+  {
+    "id": "p130",
+    "text": "Let's sit in the shade.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p130.mp3"
+  },
+  {
+    "id": "p131",
+    "text": "I need some fresh air.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p131.mp3"
+  },
+  {
+    "id": "p132",
+    "text": "Let's go for a walk.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p132.mp3"
+  },
+  {
+    "id": "p133",
+    "text": "It's getting dark.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p133.mp3"
+  },
+  {
+    "id": "p134",
+    "text": "We should head home.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p134.mp3"
+  },
+  {
+    "id": "p135",
+    "text": "I'm going to bed.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p135.mp3"
+  },
+  {
+    "id": "p136",
+    "text": "Set the alarm, please.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p136.mp3"
+  },
+  {
+    "id": "p137",
+    "text": "I'll call you later.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p137.mp3"
+  },
+  {
+    "id": "p138",
+    "text": "Please send a message.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p138.mp3"
+  },
+  {
+    "id": "p139",
+    "text": "My battery is low.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p139.mp3"
+  },
+  {
+    "id": "p140",
+    "text": "I need to charge my phone.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p140.mp3"
+  },
+  {
+    "id": "p141",
+    "text": "I can't hear you clearly.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p141.mp3"
+  },
+  {
+    "id": "p142",
+    "text": "The signal is weak.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p142.mp3"
+  },
+  {
+    "id": "p143",
+    "text": "I missed your call.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p143.mp3"
+  },
+  {
+    "id": "p144",
+    "text": "Please leave a message.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p144.mp3"
+  },
+  {
+    "id": "p145",
+    "text": "I'll write it down.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p145.mp3"
+  },
+  {
+    "id": "p146",
+    "text": "Let me check the calendar.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p146.mp3"
+  },
+  {
+    "id": "p147",
+    "text": "Tomorrow works for me.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p147.mp3"
+  },
+  {
+    "id": "p148",
+    "text": "I have plans tonight.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p148.mp3"
+  },
+  {
+    "id": "p149",
+    "text": "Let's choose another day.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p149.mp3"
+  },
+  {
+    "id": "p150",
+    "text": "I'll be there soon.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p150.mp3"
+  },
+  {
+    "id": "p151",
+    "text": "We're running late.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p151.mp3"
+  },
+  {
+    "id": "p152",
+    "text": "There's plenty of time.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p152.mp3"
+  },
+  {
+    "id": "p153",
+    "text": "We made it on time.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p153.mp3"
+  },
+  {
+    "id": "p154",
+    "text": "I forgot my wallet.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p154.mp3"
+  },
+  {
+    "id": "p155",
+    "text": "Please hold the door.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p155.mp3"
+  },
+  {
+    "id": "p156",
+    "text": "Watch your step.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p156.mp3"
+  },
+  {
+    "id": "p157",
+    "text": "The floor is slippery.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p157.mp3"
+  },
+  {
+    "id": "p158",
+    "text": "That belongs to me.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p158.mp3"
+  },
+  {
+    "id": "p159",
+    "text": "You can keep it.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p159.mp3"
+  },
+  {
+    "id": "p160",
+    "text": "Put it back, please.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p160.mp3"
+  },
+  {
+    "id": "p161",
+    "text": "I'll take this with me.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p161.mp3"
+  },
+  {
+    "id": "p162",
+    "text": "I need a pen.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p162.mp3"
+  },
+  {
+    "id": "p163",
+    "text": "Write your name here.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p163.mp3"
+  },
+  {
+    "id": "p164",
+    "text": "The page is blank.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p164.mp3"
+  },
+  {
+    "id": "p165",
+    "text": "I found what I needed.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p165.mp3"
+  },
+  {
+    "id": "p166",
+    "text": "Let's leave it there.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p166.mp3"
+  },
+  {
+    "id": "p167",
+    "text": "That can wait until tomorrow.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p167.mp3"
+  },
+  {
+    "id": "p168",
+    "text": "I'm happy to be home.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p168.mp3"
+  },
+  {
+    "id": "p169",
+    "text": "Please knock before coming in.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p169.mp3"
+  },
+  {
+    "id": "p170",
+    "text": "I'll answer the door.",
+    "group": "Everyday phrases",
+    "kind": "phrase",
+    "audio": "./audio/library/p170.mp3"
+  },
+  {
+    "id": "p171",
+    "text": "How are you today?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p171.mp3"
+  },
+  {
+    "id": "p172",
+    "text": "It's good to see you.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p172.mp3"
+  },
+  {
+    "id": "p173",
+    "text": "How was your weekend?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p173.mp3"
+  },
+  {
+    "id": "p174",
+    "text": "What have you been doing?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p174.mp3"
+  },
+  {
+    "id": "p175",
+    "text": "Tell me about your day.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p175.mp3"
+  },
+  {
+    "id": "p176",
+    "text": "Did you have a good trip?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p176.mp3"
+  },
+  {
+    "id": "p177",
+    "text": "How is everyone at home?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p177.mp3"
+  },
+  {
+    "id": "p178",
+    "text": "Thanks for coming over.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p178.mp3"
+  },
+  {
+    "id": "p179",
+    "text": "I'm glad you could make it.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p179.mp3"
+  },
+  {
+    "id": "p180",
+    "text": "Would you like to sit down?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p180.mp3"
+  },
+  {
+    "id": "p181",
+    "text": "Can I get you something to drink?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p181.mp3"
+  },
+  {
+    "id": "p182",
+    "text": "Make yourself comfortable.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p182.mp3"
+  },
+  {
+    "id": "p183",
+    "text": "There's room beside me.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p183.mp3"
+  },
+  {
+    "id": "p184",
+    "text": "I haven't seen you in a while.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p184.mp3"
+  },
+  {
+    "id": "p185",
+    "text": "It's been a busy week.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p185.mp3"
+  },
+  {
+    "id": "p186",
+    "text": "I had a quiet morning.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p186.mp3"
+  },
+  {
+    "id": "p187",
+    "text": "I enjoyed our visit.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p187.mp3"
+  },
+  {
+    "id": "p188",
+    "text": "Let's get together again soon.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p188.mp3"
+  },
+  {
+    "id": "p189",
+    "text": "Please say hello to everyone.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p189.mp3"
+  },
+  {
+    "id": "p190",
+    "text": "Have a safe trip home.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p190.mp3"
+  },
+  {
+    "id": "p191",
+    "text": "What would you like for lunch?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p191.mp3"
+  },
+  {
+    "id": "p192",
+    "text": "Do you feel like eating out?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p192.mp3"
+  },
+  {
+    "id": "p193",
+    "text": "I'd rather stay home tonight.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p193.mp3"
+  },
+  {
+    "id": "p194",
+    "text": "We could make something simple.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p194.mp3"
+  },
+  {
+    "id": "p195",
+    "text": "There's some soup in the fridge.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p195.mp3"
+  },
+  {
+    "id": "p196",
+    "text": "Would you like bread with that?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p196.mp3"
+  },
+  {
+    "id": "p197",
+    "text": "I'll have water without ice.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p197.mp3"
+  },
+  {
+    "id": "p198",
+    "text": "Could I see the menu, please?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p198.mp3"
+  },
+  {
+    "id": "p199",
+    "text": "I'd like a table for two.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p199.mp3"
+  },
+  {
+    "id": "p200",
+    "text": "Can we sit near the window?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p200.mp3"
+  },
+  {
+    "id": "p201",
+    "text": "What do you recommend?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p201.mp3"
+  },
+  {
+    "id": "p202",
+    "text": "I'll have the same as you.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p202.mp3"
+  },
+  {
+    "id": "p203",
+    "text": "Could you leave out the onions?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p203.mp3"
+  },
+  {
+    "id": "p204",
+    "text": "I'd like the sauce on the side.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p204.mp3"
+  },
+  {
+    "id": "p205",
+    "text": "We haven't ordered yet.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p205.mp3"
+  },
+  {
+    "id": "p206",
+    "text": "I think this is someone else's order.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p206.mp3"
+  },
+  {
+    "id": "p207",
+    "text": "Could we have the check, please?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p207.mp3"
+  },
+  {
+    "id": "p208",
+    "text": "Can we pay separately?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p208.mp3"
+  },
+  {
+    "id": "p209",
+    "text": "I'd like to take the rest home.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p209.mp3"
+  },
+  {
+    "id": "p210",
+    "text": "That was a lovely meal.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p210.mp3"
+  },
+  {
+    "id": "p211",
+    "text": "What time should we leave?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p211.mp3"
+  },
+  {
+    "id": "p212",
+    "text": "How long will it take to get there?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p212.mp3"
+  },
+  {
+    "id": "p213",
+    "text": "Which way do we go?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p213.mp3"
+  },
+  {
+    "id": "p214",
+    "text": "Is it within walking distance?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p214.mp3"
+  },
+  {
+    "id": "p215",
+    "text": "Could you show me on the map?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p215.mp3"
+  },
+  {
+    "id": "p216",
+    "text": "Take the next street on the left.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p216.mp3"
+  },
+  {
+    "id": "p217",
+    "text": "Go straight past the bank.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p217.mp3"
+  },
+  {
+    "id": "p218",
+    "text": "The entrance is around the corner.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p218.mp3"
+  },
+  {
+    "id": "p219",
+    "text": "I think we missed our turn.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p219.mp3"
+  },
+  {
+    "id": "p220",
+    "text": "Let's stop and check the directions.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p220.mp3"
+  },
+  {
+    "id": "p221",
+    "text": "Is this the right bus?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p221.mp3"
+  },
+  {
+    "id": "p222",
+    "text": "Does this train stop downtown?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p222.mp3"
+  },
+  {
+    "id": "p223",
+    "text": "Where can I buy a ticket?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p223.mp3"
+  },
+  {
+    "id": "p224",
+    "text": "I need a ride to the station.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p224.mp3"
+  },
+  {
+    "id": "p225",
+    "text": "Could you pick me up at the door?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p225.mp3"
+  },
+  {
+    "id": "p226",
+    "text": "I'll wait under the awning.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p226.mp3"
+  },
+  {
+    "id": "p227",
+    "text": "There's a parking space over there.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p227.mp3"
+  },
+  {
+    "id": "p228",
+    "text": "The traffic is moving slowly.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p228.mp3"
+  },
+  {
+    "id": "p229",
+    "text": "We don't need to rush.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p229.mp3"
+  },
+  {
+    "id": "p230",
+    "text": "Let me know when you arrive.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p230.mp3"
+  },
+  {
+    "id": "p231",
+    "text": "Can you help me find something?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p231.mp3"
+  },
+  {
+    "id": "p232",
+    "text": "I'm looking for a light jacket.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p232.mp3"
+  },
+  {
+    "id": "p233",
+    "text": "Do you have this in blue?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p233.mp3"
+  },
+  {
+    "id": "p234",
+    "text": "May I try this on?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p234.mp3"
+  },
+  {
+    "id": "p235",
+    "text": "Where are the changing rooms?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p235.mp3"
+  },
+  {
+    "id": "p236",
+    "text": "This is a little too large.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p236.mp3"
+  },
+  {
+    "id": "p237",
+    "text": "Could I see another style?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p237.mp3"
+  },
+  {
+    "id": "p238",
+    "text": "I'm just looking today, thank you.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p238.mp3"
+  },
+  {
+    "id": "p239",
+    "text": "I'll think about it.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p239.mp3"
+  },
+  {
+    "id": "p240",
+    "text": "Do you have a smaller package?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p240.mp3"
+  },
+  {
+    "id": "p241",
+    "text": "Where do you keep the coffee?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p241.mp3"
+  },
+  {
+    "id": "p242",
+    "text": "How much is this altogether?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p242.mp3"
+  },
+  {
+    "id": "p243",
+    "text": "I think the price is wrong.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p243.mp3"
+  },
+  {
+    "id": "p244",
+    "text": "Could you check that for me?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p244.mp3"
+  },
+  {
+    "id": "p245",
+    "text": "I need to return this item.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p245.mp3"
+  },
+  {
+    "id": "p246",
+    "text": "I have the receipt with me.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p246.mp3"
+  },
+  {
+    "id": "p247",
+    "text": "Could you put that in a separate bag?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p247.mp3"
+  },
+  {
+    "id": "p248",
+    "text": "Please don't make the bag too heavy.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p248.mp3"
+  },
+  {
+    "id": "p249",
+    "text": "Would you help me carry this outside?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p249.mp3"
+  },
+  {
+    "id": "p250",
+    "text": "Thanks for your patience.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p250.mp3"
+  },
+  {
+    "id": "p251",
+    "text": "Would you mind speaking more slowly?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p251.mp3"
+  },
+  {
+    "id": "p252",
+    "text": "I need a little more time to answer.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p252.mp3"
+  },
+  {
+    "id": "p253",
+    "text": "Please ask one question at a time.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p253.mp3"
+  },
+  {
+    "id": "p254",
+    "text": "I know what I want to say.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p254.mp3"
+  },
+  {
+    "id": "p255",
+    "text": "The word isn't coming to me yet.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p255.mp3"
+  },
+  {
+    "id": "p256",
+    "text": "Let me try saying it another way.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p256.mp3"
+  },
+  {
+    "id": "p257",
+    "text": "Could you write that down for me?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p257.mp3"
+  },
+  {
+    "id": "p258",
+    "text": "I want to make sure I understood.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p258.mp3"
+  },
+  {
+    "id": "p259",
+    "text": "Do you mean today or tomorrow?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p259.mp3"
+  },
+  {
+    "id": "p260",
+    "text": "That's not what I meant.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p260.mp3"
+  },
+  {
+    "id": "p261",
+    "text": "Let me start again.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p261.mp3"
+  },
+  {
+    "id": "p262",
+    "text": "I was talking about the other one.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p262.mp3"
+  },
+  {
+    "id": "p263",
+    "text": "Please let me say it myself.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p263.mp3"
+  },
+  {
+    "id": "p264",
+    "text": "I'll ask if I need help.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p264.mp3"
+  },
+  {
+    "id": "p265",
+    "text": "It's easier when the room is quiet.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p265.mp3"
+  },
+  {
+    "id": "p266",
+    "text": "Could we turn off the background music?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p266.mp3"
+  },
+  {
+    "id": "p267",
+    "text": "I'd like to take a short break.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p267.mp3"
+  },
+  {
+    "id": "p268",
+    "text": "I'm ready to continue now.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p268.mp3"
+  },
+  {
+    "id": "p269",
+    "text": "Thank you for listening to me.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p269.mp3"
+  },
+  {
+    "id": "p270",
+    "text": "I have something else to add.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p270.mp3"
+  },
+  {
+    "id": "p271",
+    "text": "Are you free on Saturday?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p271.mp3"
+  },
+  {
+    "id": "p272",
+    "text": "Would you like to come for dinner?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p272.mp3"
+  },
+  {
+    "id": "p273",
+    "text": "What time works best for you?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p273.mp3"
+  },
+  {
+    "id": "p274",
+    "text": "Let's meet after lunch.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p274.mp3"
+  },
+  {
+    "id": "p275",
+    "text": "Could we make it a little earlier?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p275.mp3"
+  },
+  {
+    "id": "p276",
+    "text": "I need to change our plans.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p276.mp3"
+  },
+  {
+    "id": "p277",
+    "text": "Something has come up.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p277.mp3"
+  },
+  {
+    "id": "p278",
+    "text": "Can we move it to next week?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p278.mp3"
+  },
+  {
+    "id": "p279",
+    "text": "I'll check and get back to you.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p279.mp3"
+  },
+  {
+    "id": "p280",
+    "text": "Please remind me the day before.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p280.mp3"
+  },
+  {
+    "id": "p281",
+    "text": "Do I need to bring anything?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p281.mp3"
+  },
+  {
+    "id": "p282",
+    "text": "I'll bring something to share.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p282.mp3"
+  },
+  {
+    "id": "p283",
+    "text": "I'm looking forward to it.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p283.mp3"
+  },
+  {
+    "id": "p284",
+    "text": "I may be a few minutes late.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p284.mp3"
+  },
+  {
+    "id": "p285",
+    "text": "Please start without me.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p285.mp3"
+  },
+  {
+    "id": "p286",
+    "text": "I'll let you know if anything changes.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p286.mp3"
+  },
+  {
+    "id": "p287",
+    "text": "We can decide when we get there.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p287.mp3"
+  },
+  {
+    "id": "p288",
+    "text": "Let's keep the afternoon free.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p288.mp3"
+  },
+  {
+    "id": "p289",
+    "text": "I don't have anything planned yet.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p289.mp3"
+  },
+  {
+    "id": "p290",
+    "text": "That sounds like a good idea.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p290.mp3"
+  },
+  {
+    "id": "p291",
+    "text": "Who was that on the phone?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p291.mp3"
+  },
+  {
+    "id": "p292",
+    "text": "Could you ask them to call back?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p292.mp3"
+  },
+  {
+    "id": "p293",
+    "text": "You have the wrong number.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p293.mp3"
+  },
+  {
+    "id": "p294",
+    "text": "Is now a good time to talk?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p294.mp3"
+  },
+  {
+    "id": "p295",
+    "text": "I can only talk for a few minutes.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p295.mp3"
+  },
+  {
+    "id": "p296",
+    "text": "Can you hear me now?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p296.mp3"
+  },
+  {
+    "id": "p297",
+    "text": "I'll move somewhere quieter.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p297.mp3"
+  },
+  {
+    "id": "p298",
+    "text": "The call keeps cutting out.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p298.mp3"
+  },
+  {
+    "id": "p299",
+    "text": "Could you send me the address?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p299.mp3"
+  },
+  {
+    "id": "p300",
+    "text": "I didn't receive your message.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p300.mp3"
+  },
+  {
+    "id": "p301",
+    "text": "Let me read it back to you.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p301.mp3"
+  },
+  {
+    "id": "p302",
+    "text": "I'll save that in my phone.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p302.mp3"
+  },
+  {
+    "id": "p303",
+    "text": "The screen is hard to read.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p303.mp3"
+  },
+  {
+    "id": "p304",
+    "text": "Could you make the text larger?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p304.mp3"
+  },
+  {
+    "id": "p305",
+    "text": "I pressed the wrong button.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p305.mp3"
+  },
+  {
+    "id": "p306",
+    "text": "I can't remember where I saved it.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p306.mp3"
+  },
+  {
+    "id": "p307",
+    "text": "Please show me how to do that.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p307.mp3"
+  },
+  {
+    "id": "p308",
+    "text": "Let's take a photo together.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p308.mp3"
+  },
+  {
+    "id": "p309",
+    "text": "Could you send me that picture?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p309.mp3"
+  },
+  {
+    "id": "p310",
+    "text": "I'll call again tomorrow morning.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p310.mp3"
+  },
+  {
+    "id": "p311",
+    "text": "What are you watching?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p311.mp3"
+  },
+  {
+    "id": "p312",
+    "text": "I've seen this before.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p312.mp3"
+  },
+  {
+    "id": "p313",
+    "text": "I really enjoyed that film.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p313.mp3"
+  },
+  {
+    "id": "p314",
+    "text": "The ending surprised me.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p314.mp3"
+  },
+  {
+    "id": "p315",
+    "text": "What kind of music do you like?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p315.mp3"
+  },
+  {
+    "id": "p316",
+    "text": "This song brings back memories.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p316.mp3"
+  },
+  {
+    "id": "p317",
+    "text": "Could you turn it up a little?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p317.mp3"
+  },
+  {
+    "id": "p318",
+    "text": "Do you want to change the channel?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p318.mp3"
+  },
+  {
+    "id": "p319",
+    "text": "I haven't finished reading it yet.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p319.mp3"
+  },
+  {
+    "id": "p320",
+    "text": "You can borrow it when I'm done.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p320.mp3"
+  },
+  {
+    "id": "p321",
+    "text": "The garden looks lovely.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p321.mp3"
+  },
+  {
+    "id": "p322",
+    "text": "Have you planted anything new?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p322.mp3"
+  },
+  {
+    "id": "p323",
+    "text": "The flowers need some water.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p323.mp3"
+  },
+  {
+    "id": "p324",
+    "text": "Let's open the curtains.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p324.mp3"
+  },
+  {
+    "id": "p325",
+    "text": "Would you help me move this chair?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p325.mp3"
+  },
+  {
+    "id": "p326",
+    "text": "I think it looks better over here.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p326.mp3"
+  },
+  {
+    "id": "p327",
+    "text": "We should measure the space first.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p327.mp3"
+  },
+  {
+    "id": "p328",
+    "text": "There's no need to fix it today.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p328.mp3"
+  },
+  {
+    "id": "p329",
+    "text": "I'll put the tools away.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p329.mp3"
+  },
+  {
+    "id": "p330",
+    "text": "Let's clear the table together.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p330.mp3"
+  },
+  {
+    "id": "p331",
+    "text": "I'm glad we talked about it.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p331.mp3"
+  },
+  {
+    "id": "p332",
+    "text": "I see what you mean.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p332.mp3"
+  },
+  {
+    "id": "p333",
+    "text": "I have a different opinion.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p333.mp3"
+  },
+  {
+    "id": "p334",
+    "text": "I'm not sure I agree with that.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p334.mp3"
+  },
+  {
+    "id": "p335",
+    "text": "Could you explain what you mean?",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p335.mp3"
+  },
+  {
+    "id": "p336",
+    "text": "Let's think about the options.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p336.mp3"
+  },
+  {
+    "id": "p337",
+    "text": "We don't have to decide right away.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p337.mp3"
+  },
+  {
+    "id": "p338",
+    "text": "That matters to me.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p338.mp3"
+  },
+  {
+    "id": "p339",
+    "text": "I'd prefer to keep that private.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p339.mp3"
+  },
+  {
+    "id": "p340",
+    "text": "I appreciate your help.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p340.mp3"
+  },
+  {
+    "id": "p341",
+    "text": "I wasn't expecting that.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p341.mp3"
+  },
+  {
+    "id": "p342",
+    "text": "That made me laugh.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p342.mp3"
+  },
+  {
+    "id": "p343",
+    "text": "I'm proud of what I finished.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p343.mp3"
+  },
+  {
+    "id": "p344",
+    "text": "It's been a difficult day.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p344.mp3"
+  },
+  {
+    "id": "p345",
+    "text": "I'd like some company.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p345.mp3"
+  },
+  {
+    "id": "p346",
+    "text": "I need a little time alone.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p346.mp3"
+  },
+  {
+    "id": "p347",
+    "text": "I'm feeling more relaxed now.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p347.mp3"
+  },
+  {
+    "id": "p348",
+    "text": "Let's talk about something else.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p348.mp3"
+  },
+  {
+    "id": "p349",
+    "text": "Thank you for being here.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p349.mp3"
+  },
+  {
+    "id": "p350",
+    "text": "I'm glad we spent this time together.",
+    "group": "Conversations",
+    "kind": "phrase",
+    "audio": "./audio/library/p350.mp3"
+  }
+]
