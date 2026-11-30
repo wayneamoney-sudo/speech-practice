@@ -10,7 +10,7 @@ BASE='https://wayneamoney-sudo.github.io/speech-practice/'
 
 def request(path,partial=False):
     headers={'Range':'bytes=0-63'} if partial else {}
-    req=urllib.request.Request(BASE+path+'?verify=v2',headers=headers)
+    req=urllib.request.Request(BASE+path+'?verify=v3',headers=headers)
     with urllib.request.urlopen(req,timeout=30) as response:
         body=response.read(64) if partial else response.read()
         expected=(ROOT/path).read_bytes()
@@ -24,7 +24,7 @@ def request(path,partial=False):
     return path
 
 def main():
-    assets=['index.html','app.mjs','practice.mjs','load-library.mjs','library.json','guided.json',
+    assets=['index.html','app.mjs','conversation.mjs','practice.mjs','load-library.mjs','library.json','guided.json',
             'style.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png']
     for asset in assets:request(asset)
     cues=json.loads((ROOT/'guided.json').read_text())

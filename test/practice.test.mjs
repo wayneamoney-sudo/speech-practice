@@ -68,7 +68,7 @@ test('choosing words, phrases, or a topic speaks the choice and filters the libr
 });
 test('spoken Help and Choose practice stop any current model', async()=>{
  const c=setup(); await c.app.hear(); const old=c.player.onended;
- await c.app.help(); assert.equal(c.player.src,'./audio/guide/help.mp3');
+ await c.app.help(); assert.equal(c.player.src,'./audio/guide/help.mp3?v=3');
  old(); assert.equal(c.state.status,'Listen to the instructions.');
  await c.app.explainChoice(); assert.equal(c.player.src,'./audio/guide/choose.mp3');
 });

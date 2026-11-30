@@ -1,6 +1,6 @@
 # Speech Practice
 
-An iPhone home-screen web app with a large spoken library and spoken guidance. A practice round says “Listen,” models the word or phrase, says “Say it with me,” models it again, then says “Now you try.” It waits indefinitely for the person to repeat, advance, or stop. This is supportive practice, not a speech therapist, diagnosis, or individualized treatment plan.
+An iPhone home-screen web app with a large spoken library and spoken guidance. A practice round says “Listen,” models the word or phrase, says “Say it with me,” models it again, then says “Now you try.” With listening off it waits for the person. Optional listening mode transcribes a spoken attempt, speaks back what was heard, and accepts spoken repeat/next/slower/stop choices. It waits eight seconds after the latest recognition result before responding, or the person can tap I’m finished. This is supportive practice, not a speech therapist, diagnosis, or individualized treatment plan.
 
 ## Scope
 
@@ -9,9 +9,9 @@ The first version’s 24 fixed examples did not meet the requested breadth or ne
 - Words and phrases alternate by default. Words, phrases, and everyday topic groups can also be chosen directly.
 - Every example has a prerecorded model and a full spoken practice recording. Help and practice choices are also spoken.
 - A whole round is one MP3 started by a tap, avoiding chained autoplay assumptions on iPhone.
-- Stop cancels playback immediately. Nothing records, recognizes, grades, or diagnoses the user's speech.
+- Stop cancels playback, speech synthesis, and recognition immediately. No speech grading, diagnosis, or claims of pronunciation accuracy.
 - The selected example and topic stay in local device storage; there is no account or remote user database.
-- No forced timer, automatic advance, streak, pressure, or invented feedback.
+- No automatic advance without a Next choice, streak, score, or invented transcript. Recognition can miss apraxic speech; feedback explicitly allows for recognition errors.
 
 ## Build and test
 
@@ -25,7 +25,7 @@ python3 -m unittest discover -s test -p 'test_*.py' -v
 python3 -m http.server 8769 --bind 127.0.0.1 --directory public
 ```
 
-Audio generation uses installed Edge TTS; assembly and decoding checks use ffmpeg/ffprobe. Only generic examples are sent for generation, not recordings or health data. The app itself makes no text-to-speech service calls.
+Audio generation uses installed Edge TTS; assembly and decoding checks use ffmpeg/ffprobe. Only generic examples are sent for generation, not recordings or health data. Dynamic replies use the browser’s speech synthesis, preferring an English local voice. No paid AI API, API key, or ChatGPT account is connected.
 
 Deploy only after the full audio library, guided manifests, tests, and live-browser playback pass. Publish `public/` to the `gh-pages` branch. Main contains source, tests and this handoff. The app requires internet. Home Screen installation and speaker playback on a real iPhone require device verification; desktop emulation is not proof of either.
 
@@ -37,4 +37,12 @@ Reference: https://www.asha.org/practice-portal/clinical-topics/acquired-apraxia
 
 ## Privacy
 
-No microphone permissions, recordings, accounts, analytics, or user-entered health data. The web host may retain ordinary access logs. Local storage holds only practice example IDs and the selected category.
+Listening is opt-in through Start with listening and native browser permission. Audio may be processed remotely by Apple or the browser provider under its own privacy terms; the app states this next to the listening action and in spoken Help. No app recording or transcript is saved or sent to an application backend. Transcripts remain in page memory only. Stop, page hiding, and leaving the page abort recognition. The web host may retain ordinary access logs. Local storage still holds only practice example IDs and the selected category.
+
+## Listening limitations
+
+This is structured voice practice, **not open-ended ChatGPT Voice or clinical speech evaluation**. Safari’s recognition needs Siri enabled and microphone permission; browser support and recognition quality vary. Without recognition support, every recorded example remains available. Real iPhone testing is still required. The app does not change phone settings, create a subscription, or store credentials.
+
+## v3 change scope
+
+Adds `public/conversation.mjs` and its tests; updates the existing app wiring, privacy text, status layout, spoken Help and final turn cue, derived guided MP3s/metadata, versioned asset URLs, verifier and documentation. Existing saved positions are retained. No unrelated app, account, personal data, or configuration is changed.

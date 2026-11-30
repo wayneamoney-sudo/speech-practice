@@ -3,9 +3,9 @@ async () => {
  const audio=document.getElementById('voice');
  check(audio.ended&&audio.currentTime>0&&!audio.error,'the real full guided playback did not complete');
  check(document.getElementById('status').textContent==='Now you try. Take your time.','spoken round did not finish');
- const data=await (await fetch('./library.json?v=2')).json();
- const cues=await (await fetch('./guided.json?v=2')).json();
- const {prepareLibrary}=await import('./load-library.mjs?v=2');
+ const data=await (await fetch('./library.json?v=3')).json();
+ const cues=await (await fetch('./guided.json?v=3')).json();
+ const {prepareLibrary}=await import('./load-library.mjs?v=3');
  const items=prepareLibrary(data,cues);
  check(items.length>=600,'too few practice examples');
  const wordCount=items.filter(i=>i.kind==='word').length;
@@ -55,7 +55,7 @@ async () => {
  document.getElementById('next').click();
  document.getElementById('stop').click();
  document.getElementById('help').click();
- check(audio.src.endsWith('/audio/guide/help.mp3'),'Help is not spoken');
+ check(audio.src.endsWith('/audio/guide/help.mp3?v=3'),'Help is not spoken');
  document.getElementById('stop').click();
  return {completePlayback:true,wordCount,phraseCount,total:items.length,allReachable:unique.size,viewport:innerWidth,decoded,choices:results};
 }

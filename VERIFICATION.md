@@ -1,4 +1,20 @@
-# Speech Practice v2 verification
+# Speech Practice v3 verification
+
+## Listening upgrade — verified locally
+
+- 24 Node tests and one Python assembly test passed. The suite covers speech-result feedback, spoken command routing, permission failure, empty recognition, stale callbacks, browser pauses, permission cancellation, the complete library, and existing controls.
+- Real Chrome speech recognition received prerecorded synthetic audio through an audio track (not a live microphone). It recognized “I need some water,” the app's native speech synthesis completed its corresponding spoken reply, and recognition of “next” advanced the actual UI to “I'd like some tea.” No recognition result was fabricated. Test playback was muted; this does not establish physical speaker output or recognition of a person's apraxic speech.
+- All 781 guided recordings were rebuilt with a short final turn cue and decoded cleanly. All 798 source recordings validated. Browser checks reached all 781 entries, exercised all 11 filters, and decoded nine representative guided recordings. A timed browser playback wait expired once; a subsequent read confirmed the complete recording had ended at 16.128 seconds without a media error. The following full browser regression check passed.
+- A 320×568 layout test initially found Stop below the viewport during a long reply. A fixed-height, scrollable status region corrected it; Stop bottom measured 540.671875 pixels. A permission-cancellation race was reproduced in the browser and fixed: switching to Hear example no longer stops the newly requested playback or leaves listening enabled.
+- Final design inspector: zero failures, one retained reserved-phrase-space warning across 1440, 768 and 390 pixel widths. The existing large controls and native typography remain. Reserved phrase space helps keep touch targets stable.
+
+## Scope and limits
+
+Optional listening uses the browser speech service and speech synthesis, not ChatGPT or a paid AI API. Provider-side audio processing is disclosed. The app saves no recordings or transcripts, does not grade pronunciation, and stops listening when stopped or hidden. The prior library and saved place are preserved. Real iPhone installation, microphone permission, speaker output, Safari timing, and recognition quality remain unverified. No claim of individualized treatment is made.
+
+Deployment verification for v3 is recorded separately after publication.
+
+# Historical v2 verification
 
 ## Scope
 
