@@ -12,7 +12,9 @@
 
 Optional listening uses the browser speech service and speech synthesis, not ChatGPT or a paid AI API. Provider-side audio processing is disclosed. The app saves no recordings or transcripts, does not grade pronunciation, and stops listening when stopped or hidden. The prior library and saved place are preserved. Real iPhone installation, microphone permission, speaker output, Safari timing, and recognition quality remain unverified. No claim of individualized treatment is made.
 
-Deployment verification for v3 is recorded separately after publication.
+## v3 publication verified
+
+GitHub Pages run `46527595767` completed successfully at site commit `aa486a57cf8296e98e74acaf4ff75a350a9f5458` (source commit `8cb7c2392a84bfbcd055cc4ad995235e14a73415`). The live verifier matched all 12 static assets byte-for-byte and confirmed HTTP byte-range responses, lengths, and initial content for all 781 guided lessons plus 17 guides: 798 checks passed. The published update is https://wayneamoney-sudo.github.io/speech-practice/?v=3 . All six final desktop/tablet/mobile screenshots were visually inspected; controls and text are readable without clipping.
 
 # Historical v2 verification
 
