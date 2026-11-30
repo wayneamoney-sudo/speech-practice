@@ -3,4686 +3,4686 @@
     "audio": "./audio/guided/w001.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w002": {
     "audio": "./audio/guided/w002.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w003": {
     "audio": "./audio/guided/w003.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w004": {
     "audio": "./audio/guided/w004.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w005": {
     "audio": "./audio/guided/w005.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w006": {
     "audio": "./audio/guided/w006.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w007": {
     "audio": "./audio/guided/w007.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w008": {
     "audio": "./audio/guided/w008.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w009": {
     "audio": "./audio/guided/w009.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w010": {
     "audio": "./audio/guided/w010.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w011": {
     "audio": "./audio/guided/w011.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w012": {
     "audio": "./audio/guided/w012.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w013": {
     "audio": "./audio/guided/w013.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w014": {
     "audio": "./audio/guided/w014.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w015": {
     "audio": "./audio/guided/w015.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w016": {
     "audio": "./audio/guided/w016.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w017": {
     "audio": "./audio/guided/w017.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w018": {
     "audio": "./audio/guided/w018.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w019": {
     "audio": "./audio/guided/w019.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w020": {
     "audio": "./audio/guided/w020.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w021": {
     "audio": "./audio/guided/w021.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w022": {
     "audio": "./audio/guided/w022.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w023": {
     "audio": "./audio/guided/w023.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w024": {
     "audio": "./audio/guided/w024.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "w025": {
     "audio": "./audio/guided/w025.mp3",
     "togetherAt": 5.327999999999999,
     "turnAt": 10.991999999999999,
-    "duration": 21.0
+    "duration": 13.632
   },
   "w026": {
     "audio": "./audio/guided/w026.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w027": {
     "audio": "./audio/guided/w027.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w028": {
     "audio": "./audio/guided/w028.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w029": {
     "audio": "./audio/guided/w029.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w030": {
     "audio": "./audio/guided/w030.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w031": {
     "audio": "./audio/guided/w031.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w032": {
     "audio": "./audio/guided/w032.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w033": {
     "audio": "./audio/guided/w033.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w034": {
     "audio": "./audio/guided/w034.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w035": {
     "audio": "./audio/guided/w035.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w036": {
     "audio": "./audio/guided/w036.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w037": {
     "audio": "./audio/guided/w037.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w038": {
     "audio": "./audio/guided/w038.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w039": {
     "audio": "./audio/guided/w039.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w040": {
     "audio": "./audio/guided/w040.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w041": {
     "audio": "./audio/guided/w041.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w042": {
     "audio": "./audio/guided/w042.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w043": {
     "audio": "./audio/guided/w043.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w044": {
     "audio": "./audio/guided/w044.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w045": {
     "audio": "./audio/guided/w045.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w046": {
     "audio": "./audio/guided/w046.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w047": {
     "audio": "./audio/guided/w047.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w048": {
     "audio": "./audio/guided/w048.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w049": {
     "audio": "./audio/guided/w049.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w050": {
     "audio": "./audio/guided/w050.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w051": {
     "audio": "./audio/guided/w051.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w052": {
     "audio": "./audio/guided/w052.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w053": {
     "audio": "./audio/guided/w053.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w054": {
     "audio": "./audio/guided/w054.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w055": {
     "audio": "./audio/guided/w055.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w056": {
     "audio": "./audio/guided/w056.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w057": {
     "audio": "./audio/guided/w057.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w058": {
     "audio": "./audio/guided/w058.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w059": {
     "audio": "./audio/guided/w059.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w060": {
     "audio": "./audio/guided/w060.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w061": {
     "audio": "./audio/guided/w061.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w062": {
     "audio": "./audio/guided/w062.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w063": {
     "audio": "./audio/guided/w063.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w064": {
     "audio": "./audio/guided/w064.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w065": {
     "audio": "./audio/guided/w065.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w066": {
     "audio": "./audio/guided/w066.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w067": {
     "audio": "./audio/guided/w067.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w068": {
     "audio": "./audio/guided/w068.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w069": {
     "audio": "./audio/guided/w069.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w070": {
     "audio": "./audio/guided/w070.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w071": {
     "audio": "./audio/guided/w071.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w072": {
     "audio": "./audio/guided/w072.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w073": {
     "audio": "./audio/guided/w073.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w074": {
     "audio": "./audio/guided/w074.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w075": {
     "audio": "./audio/guided/w075.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w076": {
     "audio": "./audio/guided/w076.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w077": {
     "audio": "./audio/guided/w077.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w078": {
     "audio": "./audio/guided/w078.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w079": {
     "audio": "./audio/guided/w079.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w080": {
     "audio": "./audio/guided/w080.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w081": {
     "audio": "./audio/guided/w081.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w082": {
     "audio": "./audio/guided/w082.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "w083": {
     "audio": "./audio/guided/w083.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w084": {
     "audio": "./audio/guided/w084.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w085": {
     "audio": "./audio/guided/w085.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w086": {
     "audio": "./audio/guided/w086.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w087": {
     "audio": "./audio/guided/w087.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w088": {
     "audio": "./audio/guided/w088.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w089": {
     "audio": "./audio/guided/w089.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w090": {
     "audio": "./audio/guided/w090.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w091": {
     "audio": "./audio/guided/w091.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w092": {
     "audio": "./audio/guided/w092.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w093": {
     "audio": "./audio/guided/w093.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w094": {
     "audio": "./audio/guided/w094.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w095": {
     "audio": "./audio/guided/w095.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w096": {
     "audio": "./audio/guided/w096.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w097": {
     "audio": "./audio/guided/w097.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w098": {
     "audio": "./audio/guided/w098.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w099": {
     "audio": "./audio/guided/w099.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w100": {
     "audio": "./audio/guided/w100.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w101": {
     "audio": "./audio/guided/w101.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w102": {
     "audio": "./audio/guided/w102.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w103": {
     "audio": "./audio/guided/w103.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w104": {
     "audio": "./audio/guided/w104.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w105": {
     "audio": "./audio/guided/w105.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w106": {
     "audio": "./audio/guided/w106.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w107": {
     "audio": "./audio/guided/w107.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w108": {
     "audio": "./audio/guided/w108.mp3",
     "togetherAt": 5.4,
     "turnAt": 11.136,
-    "duration": 21.144
+    "duration": 13.776
   },
   "w109": {
     "audio": "./audio/guided/w109.mp3",
     "togetherAt": 5.327999999999999,
     "turnAt": 10.991999999999999,
-    "duration": 21.0
+    "duration": 13.632
   },
   "w110": {
     "audio": "./audio/guided/w110.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w111": {
     "audio": "./audio/guided/w111.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w112": {
     "audio": "./audio/guided/w112.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "w113": {
     "audio": "./audio/guided/w113.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w114": {
     "audio": "./audio/guided/w114.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w115": {
     "audio": "./audio/guided/w115.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w116": {
     "audio": "./audio/guided/w116.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "w117": {
     "audio": "./audio/guided/w117.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w118": {
     "audio": "./audio/guided/w118.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w119": {
     "audio": "./audio/guided/w119.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w120": {
     "audio": "./audio/guided/w120.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w121": {
     "audio": "./audio/guided/w121.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w122": {
     "audio": "./audio/guided/w122.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w123": {
     "audio": "./audio/guided/w123.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w124": {
     "audio": "./audio/guided/w124.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w125": {
     "audio": "./audio/guided/w125.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w126": {
     "audio": "./audio/guided/w126.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w127": {
     "audio": "./audio/guided/w127.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w128": {
     "audio": "./audio/guided/w128.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w129": {
     "audio": "./audio/guided/w129.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w130": {
     "audio": "./audio/guided/w130.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w131": {
     "audio": "./audio/guided/w131.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w132": {
     "audio": "./audio/guided/w132.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w133": {
     "audio": "./audio/guided/w133.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w134": {
     "audio": "./audio/guided/w134.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w135": {
     "audio": "./audio/guided/w135.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w136": {
     "audio": "./audio/guided/w136.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w137": {
     "audio": "./audio/guided/w137.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w138": {
     "audio": "./audio/guided/w138.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w139": {
     "audio": "./audio/guided/w139.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w140": {
     "audio": "./audio/guided/w140.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "w141": {
     "audio": "./audio/guided/w141.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w142": {
     "audio": "./audio/guided/w142.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w143": {
     "audio": "./audio/guided/w143.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w144": {
     "audio": "./audio/guided/w144.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w145": {
     "audio": "./audio/guided/w145.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w146": {
     "audio": "./audio/guided/w146.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w147": {
     "audio": "./audio/guided/w147.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w148": {
     "audio": "./audio/guided/w148.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w149": {
     "audio": "./audio/guided/w149.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w150": {
     "audio": "./audio/guided/w150.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w151": {
     "audio": "./audio/guided/w151.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w152": {
     "audio": "./audio/guided/w152.mp3",
     "togetherAt": 5.3759999999999994,
     "turnAt": 11.088,
-    "duration": 21.096
+    "duration": 13.728
   },
   "w153": {
     "audio": "./audio/guided/w153.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w154": {
     "audio": "./audio/guided/w154.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w155": {
     "audio": "./audio/guided/w155.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w156": {
     "audio": "./audio/guided/w156.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w157": {
     "audio": "./audio/guided/w157.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w158": {
     "audio": "./audio/guided/w158.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w159": {
     "audio": "./audio/guided/w159.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w160": {
     "audio": "./audio/guided/w160.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w161": {
     "audio": "./audio/guided/w161.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w162": {
     "audio": "./audio/guided/w162.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w163": {
     "audio": "./audio/guided/w163.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w164": {
     "audio": "./audio/guided/w164.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w165": {
     "audio": "./audio/guided/w165.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "w166": {
     "audio": "./audio/guided/w166.mp3",
     "togetherAt": 5.3759999999999994,
     "turnAt": 11.088,
-    "duration": 21.096
+    "duration": 13.728
   },
   "w167": {
     "audio": "./audio/guided/w167.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w168": {
     "audio": "./audio/guided/w168.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w169": {
     "audio": "./audio/guided/w169.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w170": {
     "audio": "./audio/guided/w170.mp3",
     "togetherAt": 5.3759999999999994,
     "turnAt": 11.088,
-    "duration": 21.096
+    "duration": 13.728
   },
   "w171": {
     "audio": "./audio/guided/w171.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w172": {
     "audio": "./audio/guided/w172.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w173": {
     "audio": "./audio/guided/w173.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w174": {
     "audio": "./audio/guided/w174.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w175": {
     "audio": "./audio/guided/w175.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w176": {
     "audio": "./audio/guided/w176.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w177": {
     "audio": "./audio/guided/w177.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w178": {
     "audio": "./audio/guided/w178.mp3",
     "togetherAt": 5.4,
     "turnAt": 11.136,
-    "duration": 21.144
+    "duration": 13.776
   },
   "w179": {
     "audio": "./audio/guided/w179.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w180": {
     "audio": "./audio/guided/w180.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w181": {
     "audio": "./audio/guided/w181.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w182": {
     "audio": "./audio/guided/w182.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w183": {
     "audio": "./audio/guided/w183.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w184": {
     "audio": "./audio/guided/w184.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w185": {
     "audio": "./audio/guided/w185.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w186": {
     "audio": "./audio/guided/w186.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w187": {
     "audio": "./audio/guided/w187.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w188": {
     "audio": "./audio/guided/w188.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w189": {
     "audio": "./audio/guided/w189.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w190": {
     "audio": "./audio/guided/w190.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w191": {
     "audio": "./audio/guided/w191.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w192": {
     "audio": "./audio/guided/w192.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w193": {
     "audio": "./audio/guided/w193.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w194": {
     "audio": "./audio/guided/w194.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w195": {
     "audio": "./audio/guided/w195.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w196": {
     "audio": "./audio/guided/w196.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w197": {
     "audio": "./audio/guided/w197.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w198": {
     "audio": "./audio/guided/w198.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w199": {
     "audio": "./audio/guided/w199.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w200": {
     "audio": "./audio/guided/w200.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w201": {
     "audio": "./audio/guided/w201.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w202": {
     "audio": "./audio/guided/w202.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w203": {
     "audio": "./audio/guided/w203.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w204": {
     "audio": "./audio/guided/w204.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w205": {
     "audio": "./audio/guided/w205.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w206": {
     "audio": "./audio/guided/w206.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w207": {
     "audio": "./audio/guided/w207.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w208": {
     "audio": "./audio/guided/w208.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w209": {
     "audio": "./audio/guided/w209.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w210": {
     "audio": "./audio/guided/w210.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w211": {
     "audio": "./audio/guided/w211.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w212": {
     "audio": "./audio/guided/w212.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w213": {
     "audio": "./audio/guided/w213.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w214": {
     "audio": "./audio/guided/w214.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w215": {
     "audio": "./audio/guided/w215.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w216": {
     "audio": "./audio/guided/w216.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w217": {
     "audio": "./audio/guided/w217.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w218": {
     "audio": "./audio/guided/w218.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w219": {
     "audio": "./audio/guided/w219.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w220": {
     "audio": "./audio/guided/w220.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "w221": {
     "audio": "./audio/guided/w221.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w222": {
     "audio": "./audio/guided/w222.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "w223": {
     "audio": "./audio/guided/w223.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w224": {
     "audio": "./audio/guided/w224.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w225": {
     "audio": "./audio/guided/w225.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w226": {
     "audio": "./audio/guided/w226.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w227": {
     "audio": "./audio/guided/w227.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w228": {
     "audio": "./audio/guided/w228.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w229": {
     "audio": "./audio/guided/w229.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w230": {
     "audio": "./audio/guided/w230.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w231": {
     "audio": "./audio/guided/w231.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w232": {
     "audio": "./audio/guided/w232.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w233": {
     "audio": "./audio/guided/w233.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w234": {
     "audio": "./audio/guided/w234.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w235": {
     "audio": "./audio/guided/w235.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w236": {
     "audio": "./audio/guided/w236.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "w237": {
     "audio": "./audio/guided/w237.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "w238": {
     "audio": "./audio/guided/w238.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w239": {
     "audio": "./audio/guided/w239.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w240": {
     "audio": "./audio/guided/w240.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "w241": {
     "audio": "./audio/guided/w241.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w242": {
     "audio": "./audio/guided/w242.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w243": {
     "audio": "./audio/guided/w243.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w244": {
     "audio": "./audio/guided/w244.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w245": {
     "audio": "./audio/guided/w245.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w246": {
     "audio": "./audio/guided/w246.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w247": {
     "audio": "./audio/guided/w247.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w248": {
     "audio": "./audio/guided/w248.mp3",
     "togetherAt": 5.4,
     "turnAt": 11.136,
-    "duration": 21.144
+    "duration": 13.776
   },
   "w249": {
     "audio": "./audio/guided/w249.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w250": {
     "audio": "./audio/guided/w250.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w251": {
     "audio": "./audio/guided/w251.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w252": {
     "audio": "./audio/guided/w252.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w253": {
     "audio": "./audio/guided/w253.mp3",
     "togetherAt": 5.327999999999999,
     "turnAt": 10.991999999999999,
-    "duration": 21.0
+    "duration": 13.632
   },
   "w254": {
     "audio": "./audio/guided/w254.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w255": {
     "audio": "./audio/guided/w255.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w256": {
     "audio": "./audio/guided/w256.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w257": {
     "audio": "./audio/guided/w257.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w258": {
     "audio": "./audio/guided/w258.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w259": {
     "audio": "./audio/guided/w259.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w260": {
     "audio": "./audio/guided/w260.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w261": {
     "audio": "./audio/guided/w261.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w262": {
     "audio": "./audio/guided/w262.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w263": {
     "audio": "./audio/guided/w263.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w264": {
     "audio": "./audio/guided/w264.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w265": {
     "audio": "./audio/guided/w265.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w266": {
     "audio": "./audio/guided/w266.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w267": {
     "audio": "./audio/guided/w267.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w268": {
     "audio": "./audio/guided/w268.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w269": {
     "audio": "./audio/guided/w269.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w270": {
     "audio": "./audio/guided/w270.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w271": {
     "audio": "./audio/guided/w271.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w272": {
     "audio": "./audio/guided/w272.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w273": {
     "audio": "./audio/guided/w273.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w274": {
     "audio": "./audio/guided/w274.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w275": {
     "audio": "./audio/guided/w275.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w276": {
     "audio": "./audio/guided/w276.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w277": {
     "audio": "./audio/guided/w277.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w278": {
     "audio": "./audio/guided/w278.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w279": {
     "audio": "./audio/guided/w279.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w280": {
     "audio": "./audio/guided/w280.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w281": {
     "audio": "./audio/guided/w281.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w282": {
     "audio": "./audio/guided/w282.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w283": {
     "audio": "./audio/guided/w283.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w284": {
     "audio": "./audio/guided/w284.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w285": {
     "audio": "./audio/guided/w285.mp3",
     "togetherAt": 4.992,
     "turnAt": 10.32,
-    "duration": 20.328
+    "duration": 12.96
   },
   "w286": {
     "audio": "./audio/guided/w286.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w287": {
     "audio": "./audio/guided/w287.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w288": {
     "audio": "./audio/guided/w288.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w289": {
     "audio": "./audio/guided/w289.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w290": {
     "audio": "./audio/guided/w290.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w291": {
     "audio": "./audio/guided/w291.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w292": {
     "audio": "./audio/guided/w292.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w293": {
     "audio": "./audio/guided/w293.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w294": {
     "audio": "./audio/guided/w294.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w295": {
     "audio": "./audio/guided/w295.mp3",
     "togetherAt": 4.92,
     "turnAt": 10.175999999999998,
-    "duration": 20.184
+    "duration": 12.816
   },
   "w296": {
     "audio": "./audio/guided/w296.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w297": {
     "audio": "./audio/guided/w297.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w298": {
     "audio": "./audio/guided/w298.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w299": {
     "audio": "./audio/guided/w299.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w300": {
     "audio": "./audio/guided/w300.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w301": {
     "audio": "./audio/guided/w301.mp3",
     "togetherAt": 4.992,
     "turnAt": 10.32,
-    "duration": 20.328
+    "duration": 12.96
   },
   "w302": {
     "audio": "./audio/guided/w302.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w303": {
     "audio": "./audio/guided/w303.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w304": {
     "audio": "./audio/guided/w304.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w305": {
     "audio": "./audio/guided/w305.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w306": {
     "audio": "./audio/guided/w306.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w307": {
     "audio": "./audio/guided/w307.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w308": {
     "audio": "./audio/guided/w308.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w309": {
     "audio": "./audio/guided/w309.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w310": {
     "audio": "./audio/guided/w310.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w311": {
     "audio": "./audio/guided/w311.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w312": {
     "audio": "./audio/guided/w312.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w313": {
     "audio": "./audio/guided/w313.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w314": {
     "audio": "./audio/guided/w314.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w315": {
     "audio": "./audio/guided/w315.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w316": {
     "audio": "./audio/guided/w316.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w317": {
     "audio": "./audio/guided/w317.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w318": {
     "audio": "./audio/guided/w318.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w319": {
     "audio": "./audio/guided/w319.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w320": {
     "audio": "./audio/guided/w320.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w321": {
     "audio": "./audio/guided/w321.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w322": {
     "audio": "./audio/guided/w322.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w323": {
     "audio": "./audio/guided/w323.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w324": {
     "audio": "./audio/guided/w324.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w325": {
     "audio": "./audio/guided/w325.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w326": {
     "audio": "./audio/guided/w326.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w327": {
     "audio": "./audio/guided/w327.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w328": {
     "audio": "./audio/guided/w328.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w329": {
     "audio": "./audio/guided/w329.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w330": {
     "audio": "./audio/guided/w330.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w331": {
     "audio": "./audio/guided/w331.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w332": {
     "audio": "./audio/guided/w332.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w333": {
     "audio": "./audio/guided/w333.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w334": {
     "audio": "./audio/guided/w334.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w335": {
     "audio": "./audio/guided/w335.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w336": {
     "audio": "./audio/guided/w336.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w337": {
     "audio": "./audio/guided/w337.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w338": {
     "audio": "./audio/guided/w338.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w339": {
     "audio": "./audio/guided/w339.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w340": {
     "audio": "./audio/guided/w340.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w341": {
     "audio": "./audio/guided/w341.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w342": {
     "audio": "./audio/guided/w342.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w343": {
     "audio": "./audio/guided/w343.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w344": {
     "audio": "./audio/guided/w344.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w345": {
     "audio": "./audio/guided/w345.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w346": {
     "audio": "./audio/guided/w346.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w347": {
     "audio": "./audio/guided/w347.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w348": {
     "audio": "./audio/guided/w348.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w349": {
     "audio": "./audio/guided/w349.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w350": {
     "audio": "./audio/guided/w350.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w351": {
     "audio": "./audio/guided/w351.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w352": {
     "audio": "./audio/guided/w352.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w353": {
     "audio": "./audio/guided/w353.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w354": {
     "audio": "./audio/guided/w354.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w355": {
     "audio": "./audio/guided/w355.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w356": {
     "audio": "./audio/guided/w356.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w357": {
     "audio": "./audio/guided/w357.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w358": {
     "audio": "./audio/guided/w358.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w359": {
     "audio": "./audio/guided/w359.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w360": {
     "audio": "./audio/guided/w360.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w361": {
     "audio": "./audio/guided/w361.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w362": {
     "audio": "./audio/guided/w362.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w363": {
     "audio": "./audio/guided/w363.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w364": {
     "audio": "./audio/guided/w364.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w365": {
     "audio": "./audio/guided/w365.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w366": {
     "audio": "./audio/guided/w366.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "w367": {
     "audio": "./audio/guided/w367.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "w368": {
     "audio": "./audio/guided/w368.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w369": {
     "audio": "./audio/guided/w369.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w370": {
     "audio": "./audio/guided/w370.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w371": {
     "audio": "./audio/guided/w371.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w372": {
     "audio": "./audio/guided/w372.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w373": {
     "audio": "./audio/guided/w373.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w374": {
     "audio": "./audio/guided/w374.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w375": {
     "audio": "./audio/guided/w375.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w376": {
     "audio": "./audio/guided/w376.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w377": {
     "audio": "./audio/guided/w377.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w378": {
     "audio": "./audio/guided/w378.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w379": {
     "audio": "./audio/guided/w379.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w380": {
     "audio": "./audio/guided/w380.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w381": {
     "audio": "./audio/guided/w381.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w382": {
     "audio": "./audio/guided/w382.mp3",
     "togetherAt": 5.3759999999999994,
     "turnAt": 11.088,
-    "duration": 21.096
+    "duration": 13.728
   },
   "w383": {
     "audio": "./audio/guided/w383.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w384": {
     "audio": "./audio/guided/w384.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w385": {
     "audio": "./audio/guided/w385.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w386": {
     "audio": "./audio/guided/w386.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w387": {
     "audio": "./audio/guided/w387.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w388": {
     "audio": "./audio/guided/w388.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w389": {
     "audio": "./audio/guided/w389.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w390": {
     "audio": "./audio/guided/w390.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w391": {
     "audio": "./audio/guided/w391.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "w392": {
     "audio": "./audio/guided/w392.mp3",
     "togetherAt": 5.4239999999999995,
     "turnAt": 11.184,
-    "duration": 21.192
+    "duration": 13.824
   },
   "w393": {
     "audio": "./audio/guided/w393.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w394": {
     "audio": "./audio/guided/w394.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w395": {
     "audio": "./audio/guided/w395.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w396": {
     "audio": "./audio/guided/w396.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "w397": {
     "audio": "./audio/guided/w397.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w398": {
     "audio": "./audio/guided/w398.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w399": {
     "audio": "./audio/guided/w399.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w400": {
     "audio": "./audio/guided/w400.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w401": {
     "audio": "./audio/guided/w401.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w402": {
     "audio": "./audio/guided/w402.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w403": {
     "audio": "./audio/guided/w403.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w404": {
     "audio": "./audio/guided/w404.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w405": {
     "audio": "./audio/guided/w405.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w406": {
     "audio": "./audio/guided/w406.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w407": {
     "audio": "./audio/guided/w407.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w408": {
     "audio": "./audio/guided/w408.mp3",
     "togetherAt": 5.16,
     "turnAt": 10.655999999999999,
-    "duration": 20.664
+    "duration": 13.296
   },
   "w409": {
     "audio": "./audio/guided/w409.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "w410": {
     "audio": "./audio/guided/w410.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w411": {
     "audio": "./audio/guided/w411.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w412": {
     "audio": "./audio/guided/w412.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "w413": {
     "audio": "./audio/guided/w413.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w414": {
     "audio": "./audio/guided/w414.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w415": {
     "audio": "./audio/guided/w415.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w416": {
     "audio": "./audio/guided/w416.mp3",
     "togetherAt": 5.135999999999999,
     "turnAt": 10.607999999999999,
-    "duration": 20.616
+    "duration": 13.248
   },
   "w417": {
     "audio": "./audio/guided/w417.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "w418": {
     "audio": "./audio/guided/w418.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "w419": {
     "audio": "./audio/guided/w419.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w420": {
     "audio": "./audio/guided/w420.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w421": {
     "audio": "./audio/guided/w421.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w422": {
     "audio": "./audio/guided/w422.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "w423": {
     "audio": "./audio/guided/w423.mp3",
     "togetherAt": 5.4239999999999995,
     "turnAt": 11.184,
-    "duration": 21.192
+    "duration": 13.824
   },
   "w424": {
     "audio": "./audio/guided/w424.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "w425": {
     "audio": "./audio/guided/w425.mp3",
     "togetherAt": 5.4719999999999995,
     "turnAt": 11.279999999999998,
-    "duration": 21.288
+    "duration": 13.92
   },
   "w426": {
     "audio": "./audio/guided/w426.mp3",
     "togetherAt": 5.4479999999999995,
     "turnAt": 11.232,
-    "duration": 21.24
+    "duration": 13.872
   },
   "w427": {
     "audio": "./audio/guided/w427.mp3",
     "togetherAt": 5.327999999999999,
     "turnAt": 10.991999999999999,
-    "duration": 21.0
+    "duration": 13.632
   },
   "w428": {
     "audio": "./audio/guided/w428.mp3",
     "togetherAt": 5.327999999999999,
     "turnAt": 10.991999999999999,
-    "duration": 21.0
+    "duration": 13.632
   },
   "w429": {
     "audio": "./audio/guided/w429.mp3",
     "togetherAt": 5.064,
     "turnAt": 10.463999999999999,
-    "duration": 20.472
+    "duration": 13.104
   },
   "w430": {
     "audio": "./audio/guided/w430.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "w431": {
     "audio": "./audio/guided/w431.mp3",
     "togetherAt": 5.112,
     "turnAt": 10.559999999999999,
-    "duration": 20.568
+    "duration": 13.2
   },
   "p001": {
     "audio": "./audio/guided/p001.mp3",
     "togetherAt": 5.327999999999999,
     "turnAt": 10.991999999999999,
-    "duration": 21.0
+    "duration": 13.632
   },
   "p002": {
     "audio": "./audio/guided/p002.mp3",
     "togetherAt": 5.4479999999999995,
     "turnAt": 11.232,
-    "duration": 21.24
+    "duration": 13.872
   },
   "p003": {
     "audio": "./audio/guided/p003.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "p004": {
     "audio": "./audio/guided/p004.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "p005": {
     "audio": "./audio/guided/p005.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "p006": {
     "audio": "./audio/guided/p006.mp3",
     "togetherAt": 5.4479999999999995,
     "turnAt": 11.232,
-    "duration": 21.24
+    "duration": 13.872
   },
   "p007": {
     "audio": "./audio/guided/p007.mp3",
     "togetherAt": 5.688,
     "turnAt": 11.712,
-    "duration": 21.72
+    "duration": 14.352
   },
   "p008": {
     "audio": "./audio/guided/p008.mp3",
     "togetherAt": 5.183999999999999,
     "turnAt": 10.703999999999999,
-    "duration": 20.712
+    "duration": 13.344
   },
   "p009": {
     "audio": "./audio/guided/p009.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "p010": {
     "audio": "./audio/guided/p010.mp3",
     "togetherAt": 5.4,
     "turnAt": 11.136,
-    "duration": 21.144
+    "duration": 13.776
   },
   "p011": {
     "audio": "./audio/guided/p011.mp3",
     "togetherAt": 5.952,
     "turnAt": 12.239999999999998,
-    "duration": 22.248
+    "duration": 14.88
   },
   "p012": {
     "audio": "./audio/guided/p012.mp3",
     "togetherAt": 5.832,
     "turnAt": 12.0,
-    "duration": 22.008
+    "duration": 14.64
   },
   "p013": {
     "audio": "./audio/guided/p013.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "p014": {
     "audio": "./audio/guided/p014.mp3",
     "togetherAt": 5.4719999999999995,
     "turnAt": 11.279999999999998,
-    "duration": 21.288
+    "duration": 13.92
   },
   "p015": {
     "audio": "./audio/guided/p015.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "p016": {
     "audio": "./audio/guided/p016.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "p017": {
     "audio": "./audio/guided/p017.mp3",
     "togetherAt": 5.568,
     "turnAt": 11.471999999999998,
-    "duration": 21.48
+    "duration": 14.112
   },
   "p018": {
     "audio": "./audio/guided/p018.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p019": {
     "audio": "./audio/guided/p019.mp3",
     "togetherAt": 5.4719999999999995,
     "turnAt": 11.279999999999998,
-    "duration": 21.288
+    "duration": 13.92
   },
   "p020": {
     "audio": "./audio/guided/p020.mp3",
     "togetherAt": 5.4479999999999995,
     "turnAt": 11.232,
-    "duration": 21.24
+    "duration": 13.872
   },
   "p021": {
     "audio": "./audio/guided/p021.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "p022": {
     "audio": "./audio/guided/p022.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "p023": {
     "audio": "./audio/guided/p023.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "p024": {
     "audio": "./audio/guided/p024.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "p025": {
     "audio": "./audio/guided/p025.mp3",
     "togetherAt": 5.231999999999999,
     "turnAt": 10.799999999999999,
-    "duration": 20.808
+    "duration": 13.44
   },
   "p026": {
     "audio": "./audio/guided/p026.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "p027": {
     "audio": "./audio/guided/p027.mp3",
     "togetherAt": 5.087999999999999,
     "turnAt": 10.511999999999999,
-    "duration": 20.52
+    "duration": 13.152
   },
   "p028": {
     "audio": "./audio/guided/p028.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "p029": {
     "audio": "./audio/guided/p029.mp3",
     "togetherAt": 5.3759999999999994,
     "turnAt": 11.088,
-    "duration": 21.096
+    "duration": 13.728
   },
   "p030": {
     "audio": "./audio/guided/p030.mp3",
     "togetherAt": 5.304,
     "turnAt": 10.943999999999999,
-    "duration": 20.952
+    "duration": 13.584
   },
   "p031": {
     "audio": "./audio/guided/p031.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "p032": {
     "audio": "./audio/guided/p032.mp3",
     "togetherAt": 5.4,
     "turnAt": 11.136,
-    "duration": 21.144
+    "duration": 13.776
   },
   "p033": {
     "audio": "./audio/guided/p033.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "p034": {
     "audio": "./audio/guided/p034.mp3",
     "togetherAt": 5.4479999999999995,
     "turnAt": 11.232,
-    "duration": 21.24
+    "duration": 13.872
   },
   "p035": {
     "audio": "./audio/guided/p035.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "p036": {
     "audio": "./audio/guided/p036.mp3",
     "togetherAt": 5.279999999999999,
     "turnAt": 10.895999999999999,
-    "duration": 20.904
+    "duration": 13.536
   },
   "p037": {
     "audio": "./audio/guided/p037.mp3",
     "togetherAt": 5.327999999999999,
     "turnAt": 10.991999999999999,
-    "duration": 21.0
+    "duration": 13.632
   },
   "p038": {
     "audio": "./audio/guided/p038.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "p039": {
     "audio": "./audio/guided/p039.mp3",
     "togetherAt": 5.208,
     "turnAt": 10.751999999999999,
-    "duration": 20.76
+    "duration": 13.392
   },
   "p040": {
     "audio": "./audio/guided/p040.mp3",
     "togetherAt": 5.4479999999999995,
     "turnAt": 11.232,
-    "duration": 21.24
+    "duration": 13.872
   },
   "p041": {
     "audio": "./audio/guided/p041.mp3",
     "togetherAt": 5.4,
     "turnAt": 11.136,
-    "duration": 21.144
+    "duration": 13.776
   },
   "p042": {
     "audio": "./audio/guided/p042.mp3",
     "togetherAt": 5.3759999999999994,
     "turnAt": 11.088,
-    "duration": 21.096
+    "duration": 13.728
   },
   "p043": {
     "audio": "./audio/guided/p043.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "p044": {
     "audio": "./audio/guided/p044.mp3",
     "togetherAt": 5.4719999999999995,
     "turnAt": 11.279999999999998,
-    "duration": 21.288
+    "duration": 13.92
   },
   "p045": {
     "audio": "./audio/guided/p045.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p046": {
     "audio": "./audio/guided/p046.mp3",
     "togetherAt": 6.24,
     "turnAt": 12.815999999999999,
-    "duration": 22.824
+    "duration": 15.456
   },
   "p047": {
     "audio": "./audio/guided/p047.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p048": {
     "audio": "./audio/guided/p048.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p049": {
     "audio": "./audio/guided/p049.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p050": {
     "audio": "./audio/guided/p050.mp3",
     "togetherAt": 5.4959999999999996,
     "turnAt": 11.328,
-    "duration": 21.336
+    "duration": 13.968
   },
   "p051": {
     "audio": "./audio/guided/p051.mp3",
     "togetherAt": 5.688,
     "turnAt": 11.712,
-    "duration": 21.72
+    "duration": 14.352
   },
   "p052": {
     "audio": "./audio/guided/p052.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "p053": {
     "audio": "./audio/guided/p053.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p054": {
     "audio": "./audio/guided/p054.mp3",
     "togetherAt": 5.4239999999999995,
     "turnAt": 11.184,
-    "duration": 21.192
+    "duration": 13.824
   },
   "p055": {
     "audio": "./audio/guided/p055.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p056": {
     "audio": "./audio/guided/p056.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "p057": {
     "audio": "./audio/guided/p057.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p058": {
     "audio": "./audio/guided/p058.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p059": {
     "audio": "./audio/guided/p059.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p060": {
     "audio": "./audio/guided/p060.mp3",
     "togetherAt": 5.4,
     "turnAt": 11.136,
-    "duration": 21.144
+    "duration": 13.776
   },
   "p061": {
     "audio": "./audio/guided/p061.mp3",
     "togetherAt": 5.4719999999999995,
     "turnAt": 11.279999999999998,
-    "duration": 21.288
+    "duration": 13.92
   },
   "p062": {
     "audio": "./audio/guided/p062.mp3",
     "togetherAt": 5.352,
     "turnAt": 11.04,
-    "duration": 21.048
+    "duration": 13.68
   },
   "p063": {
     "audio": "./audio/guided/p063.mp3",
     "togetherAt": 5.256,
     "turnAt": 10.847999999999999,
-    "duration": 20.856
+    "duration": 13.488
   },
   "p064": {
     "audio": "./audio/guided/p064.mp3",
     "togetherAt": 5.4959999999999996,
     "turnAt": 11.328,
-    "duration": 21.336
+    "duration": 13.968
   },
   "p065": {
     "audio": "./audio/guided/p065.mp3",
     "togetherAt": 5.808,
     "turnAt": 11.951999999999998,
-    "duration": 21.96
+    "duration": 14.592
   },
   "p066": {
     "audio": "./audio/guided/p066.mp3",
     "togetherAt": 5.688,
     "turnAt": 11.712,
-    "duration": 21.72
+    "duration": 14.352
   },
   "p067": {
     "audio": "./audio/guided/p067.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p068": {
     "audio": "./audio/guided/p068.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p069": {
     "audio": "./audio/guided/p069.mp3",
     "togetherAt": 5.4959999999999996,
     "turnAt": 11.328,
-    "duration": 21.336
+    "duration": 13.968
   },
   "p070": {
     "audio": "./audio/guided/p070.mp3",
     "togetherAt": 5.664,
     "turnAt": 11.663999999999998,
-    "duration": 21.672
+    "duration": 14.304
   },
   "p071": {
     "audio": "./audio/guided/p071.mp3",
     "togetherAt": 5.568,
     "turnAt": 11.471999999999998,
-    "duration": 21.48
+    "duration": 14.112
   },
   "p072": {
     "audio": "./audio/guided/p072.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p073": {
     "audio": "./audio/guided/p073.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p074": {
     "audio": "./audio/guided/p074.mp3",
     "togetherAt": 5.808,
     "turnAt": 11.951999999999998,
-    "duration": 21.96
+    "duration": 14.592
   },
   "p075": {
     "audio": "./audio/guided/p075.mp3",
     "togetherAt": 6.336,
     "turnAt": 13.008,
-    "duration": 23.016
+    "duration": 15.648
   },
   "p076": {
     "audio": "./audio/guided/p076.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p077": {
     "audio": "./audio/guided/p077.mp3",
     "togetherAt": 5.975999999999999,
     "turnAt": 12.287999999999998,
-    "duration": 22.296
+    "duration": 14.928
   },
   "p078": {
     "audio": "./audio/guided/p078.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p079": {
     "audio": "./audio/guided/p079.mp3",
     "togetherAt": 6.0,
     "turnAt": 12.335999999999999,
-    "duration": 22.344
+    "duration": 14.976
   },
   "p080": {
     "audio": "./audio/guided/p080.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p081": {
     "audio": "./audio/guided/p081.mp3",
     "togetherAt": 6.192,
     "turnAt": 12.719999999999999,
-    "duration": 22.728
+    "duration": 15.36
   },
   "p082": {
     "audio": "./audio/guided/p082.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p083": {
     "audio": "./audio/guided/p083.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p084": {
     "audio": "./audio/guided/p084.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p085": {
     "audio": "./audio/guided/p085.mp3",
     "togetherAt": 6.4799999999999995,
     "turnAt": 13.296,
-    "duration": 23.304
+    "duration": 15.936
   },
   "p086": {
     "audio": "./audio/guided/p086.mp3",
     "togetherAt": 5.832,
     "turnAt": 12.0,
-    "duration": 22.008
+    "duration": 14.64
   },
   "p087": {
     "audio": "./audio/guided/p087.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p088": {
     "audio": "./audio/guided/p088.mp3",
     "togetherAt": 6.311999999999999,
     "turnAt": 12.959999999999999,
-    "duration": 22.968
+    "duration": 15.6
   },
   "p089": {
     "audio": "./audio/guided/p089.mp3",
     "togetherAt": 5.952,
     "turnAt": 12.239999999999998,
-    "duration": 22.248
+    "duration": 14.88
   },
   "p090": {
     "audio": "./audio/guided/p090.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "p091": {
     "audio": "./audio/guided/p091.mp3",
     "togetherAt": 5.664,
     "turnAt": 11.663999999999998,
-    "duration": 21.672
+    "duration": 14.304
   },
   "p092": {
     "audio": "./audio/guided/p092.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p093": {
     "audio": "./audio/guided/p093.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p094": {
     "audio": "./audio/guided/p094.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p095": {
     "audio": "./audio/guided/p095.mp3",
     "togetherAt": 6.24,
     "turnAt": 12.815999999999999,
-    "duration": 22.824
+    "duration": 15.456
   },
   "p096": {
     "audio": "./audio/guided/p096.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p097": {
     "audio": "./audio/guided/p097.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "p098": {
     "audio": "./audio/guided/p098.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p099": {
     "audio": "./audio/guided/p099.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p100": {
     "audio": "./audio/guided/p100.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p101": {
     "audio": "./audio/guided/p101.mp3",
     "togetherAt": 5.568,
     "turnAt": 11.471999999999998,
-    "duration": 21.48
+    "duration": 14.112
   },
   "p102": {
     "audio": "./audio/guided/p102.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p103": {
     "audio": "./audio/guided/p103.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p104": {
     "audio": "./audio/guided/p104.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p105": {
     "audio": "./audio/guided/p105.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p106": {
     "audio": "./audio/guided/p106.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p107": {
     "audio": "./audio/guided/p107.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p108": {
     "audio": "./audio/guided/p108.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p109": {
     "audio": "./audio/guided/p109.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p110": {
     "audio": "./audio/guided/p110.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p111": {
     "audio": "./audio/guided/p111.mp3",
     "togetherAt": 6.096,
     "turnAt": 12.527999999999999,
-    "duration": 22.536
+    "duration": 15.168
   },
   "p112": {
     "audio": "./audio/guided/p112.mp3",
     "togetherAt": 5.688,
     "turnAt": 11.712,
-    "duration": 21.72
+    "duration": 14.352
   },
   "p113": {
     "audio": "./audio/guided/p113.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p114": {
     "audio": "./audio/guided/p114.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p115": {
     "audio": "./audio/guided/p115.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p116": {
     "audio": "./audio/guided/p116.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p117": {
     "audio": "./audio/guided/p117.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p118": {
     "audio": "./audio/guided/p118.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p119": {
     "audio": "./audio/guided/p119.mp3",
     "togetherAt": 6.192,
     "turnAt": 12.719999999999999,
-    "duration": 22.728
+    "duration": 15.36
   },
   "p120": {
     "audio": "./audio/guided/p120.mp3",
     "togetherAt": 5.952,
     "turnAt": 12.239999999999998,
-    "duration": 22.248
+    "duration": 14.88
   },
   "p121": {
     "audio": "./audio/guided/p121.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p122": {
     "audio": "./audio/guided/p122.mp3",
     "togetherAt": 6.0,
     "turnAt": 12.335999999999999,
-    "duration": 22.344
+    "duration": 14.976
   },
   "p123": {
     "audio": "./audio/guided/p123.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p124": {
     "audio": "./audio/guided/p124.mp3",
     "togetherAt": 5.832,
     "turnAt": 12.0,
-    "duration": 22.008
+    "duration": 14.64
   },
   "p125": {
     "audio": "./audio/guided/p125.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p126": {
     "audio": "./audio/guided/p126.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p127": {
     "audio": "./audio/guided/p127.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p128": {
     "audio": "./audio/guided/p128.mp3",
     "togetherAt": 5.688,
     "turnAt": 11.712,
-    "duration": 21.72
+    "duration": 14.352
   },
   "p129": {
     "audio": "./audio/guided/p129.mp3",
     "togetherAt": 6.0,
     "turnAt": 12.335999999999999,
-    "duration": 22.344
+    "duration": 14.976
   },
   "p130": {
     "audio": "./audio/guided/p130.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p131": {
     "audio": "./audio/guided/p131.mp3",
     "togetherAt": 6.0,
     "turnAt": 12.335999999999999,
-    "duration": 22.344
+    "duration": 14.976
   },
   "p132": {
     "audio": "./audio/guided/p132.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p133": {
     "audio": "./audio/guided/p133.mp3",
     "togetherAt": 5.664,
     "turnAt": 11.663999999999998,
-    "duration": 21.672
+    "duration": 14.304
   },
   "p134": {
     "audio": "./audio/guided/p134.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p135": {
     "audio": "./audio/guided/p135.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p136": {
     "audio": "./audio/guided/p136.mp3",
     "togetherAt": 6.359999999999999,
     "turnAt": 13.056,
-    "duration": 23.064
+    "duration": 15.696
   },
   "p137": {
     "audio": "./audio/guided/p137.mp3",
     "togetherAt": 5.688,
     "turnAt": 11.712,
-    "duration": 21.72
+    "duration": 14.352
   },
   "p138": {
     "audio": "./audio/guided/p138.mp3",
     "togetherAt": 5.975999999999999,
     "turnAt": 12.287999999999998,
-    "duration": 22.296
+    "duration": 14.928
   },
   "p139": {
     "audio": "./audio/guided/p139.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p140": {
     "audio": "./audio/guided/p140.mp3",
     "togetherAt": 6.119999999999999,
     "turnAt": 12.575999999999999,
-    "duration": 22.584
+    "duration": 15.216
   },
   "p141": {
     "audio": "./audio/guided/p141.mp3",
     "togetherAt": 6.144,
     "turnAt": 12.623999999999999,
-    "duration": 22.632
+    "duration": 15.264
   },
   "p142": {
     "audio": "./audio/guided/p142.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p143": {
     "audio": "./audio/guided/p143.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p144": {
     "audio": "./audio/guided/p144.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p145": {
     "audio": "./audio/guided/p145.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p146": {
     "audio": "./audio/guided/p146.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p147": {
     "audio": "./audio/guided/p147.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p148": {
     "audio": "./audio/guided/p148.mp3",
     "togetherAt": 5.952,
     "turnAt": 12.239999999999998,
-    "duration": 22.248
+    "duration": 14.88
   },
   "p149": {
     "audio": "./audio/guided/p149.mp3",
     "togetherAt": 6.0,
     "turnAt": 12.335999999999999,
-    "duration": 22.344
+    "duration": 14.976
   },
   "p150": {
     "audio": "./audio/guided/p150.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p151": {
     "audio": "./audio/guided/p151.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p152": {
     "audio": "./audio/guided/p152.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p153": {
     "audio": "./audio/guided/p153.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p154": {
     "audio": "./audio/guided/p154.mp3",
     "togetherAt": 5.975999999999999,
     "turnAt": 12.287999999999998,
-    "duration": 22.296
+    "duration": 14.928
   },
   "p155": {
     "audio": "./audio/guided/p155.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p156": {
     "audio": "./audio/guided/p156.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p157": {
     "audio": "./audio/guided/p157.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p158": {
     "audio": "./audio/guided/p158.mp3",
     "togetherAt": 5.808,
     "turnAt": 11.951999999999998,
-    "duration": 21.96
+    "duration": 14.592
   },
   "p159": {
     "audio": "./audio/guided/p159.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p160": {
     "audio": "./audio/guided/p160.mp3",
     "togetherAt": 6.144,
     "turnAt": 12.623999999999999,
-    "duration": 22.632
+    "duration": 15.264
   },
   "p161": {
     "audio": "./audio/guided/p161.mp3",
     "togetherAt": 5.808,
     "turnAt": 11.951999999999998,
-    "duration": 21.96
+    "duration": 14.592
   },
   "p162": {
     "audio": "./audio/guided/p162.mp3",
     "togetherAt": 5.568,
     "turnAt": 11.471999999999998,
-    "duration": 21.48
+    "duration": 14.112
   },
   "p163": {
     "audio": "./audio/guided/p163.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p164": {
     "audio": "./audio/guided/p164.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p165": {
     "audio": "./audio/guided/p165.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p166": {
     "audio": "./audio/guided/p166.mp3",
     "togetherAt": 5.616,
     "turnAt": 11.567999999999998,
-    "duration": 21.576
+    "duration": 14.208
   },
   "p167": {
     "audio": "./audio/guided/p167.mp3",
     "togetherAt": 6.432,
     "turnAt": 13.2,
-    "duration": 23.208
+    "duration": 15.84
   },
   "p168": {
     "audio": "./audio/guided/p168.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p169": {
     "audio": "./audio/guided/p169.mp3",
     "togetherAt": 6.384,
     "turnAt": 13.104,
-    "duration": 23.112
+    "duration": 15.744
   },
   "p170": {
     "audio": "./audio/guided/p170.mp3",
     "togetherAt": 5.736,
     "turnAt": 11.808,
-    "duration": 21.816
+    "duration": 14.448
   },
   "p171": {
     "audio": "./audio/guided/p171.mp3",
     "togetherAt": 5.544,
     "turnAt": 11.424,
-    "duration": 21.432
+    "duration": 14.064
   },
   "p172": {
     "audio": "./audio/guided/p172.mp3",
     "togetherAt": 5.688,
     "turnAt": 11.712,
-    "duration": 21.72
+    "duration": 14.352
   },
   "p173": {
     "audio": "./audio/guided/p173.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p174": {
     "audio": "./audio/guided/p174.mp3",
     "togetherAt": 5.736,
     "turnAt": 11.808,
-    "duration": 21.816
+    "duration": 14.448
   },
   "p175": {
     "audio": "./audio/guided/p175.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p176": {
     "audio": "./audio/guided/p176.mp3",
     "togetherAt": 5.832,
     "turnAt": 12.0,
-    "duration": 22.008
+    "duration": 14.64
   },
   "p177": {
     "audio": "./audio/guided/p177.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p178": {
     "audio": "./audio/guided/p178.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p179": {
     "audio": "./audio/guided/p179.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p180": {
     "audio": "./audio/guided/p180.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p181": {
     "audio": "./audio/guided/p181.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p182": {
     "audio": "./audio/guided/p182.mp3",
     "togetherAt": 6.096,
     "turnAt": 12.527999999999999,
-    "duration": 22.536
+    "duration": 15.168
   },
   "p183": {
     "audio": "./audio/guided/p183.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p184": {
     "audio": "./audio/guided/p184.mp3",
     "togetherAt": 6.119999999999999,
     "turnAt": 12.575999999999999,
-    "duration": 22.584
+    "duration": 15.216
   },
   "p185": {
     "audio": "./audio/guided/p185.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p186": {
     "audio": "./audio/guided/p186.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p187": {
     "audio": "./audio/guided/p187.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p188": {
     "audio": "./audio/guided/p188.mp3",
     "togetherAt": 6.4799999999999995,
     "turnAt": 13.296,
-    "duration": 23.304
+    "duration": 15.936
   },
   "p189": {
     "audio": "./audio/guided/p189.mp3",
     "togetherAt": 6.263999999999999,
     "turnAt": 12.863999999999999,
-    "duration": 22.872
+    "duration": 15.504
   },
   "p190": {
     "audio": "./audio/guided/p190.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p191": {
     "audio": "./audio/guided/p191.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p192": {
     "audio": "./audio/guided/p192.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p193": {
     "audio": "./audio/guided/p193.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p194": {
     "audio": "./audio/guided/p194.mp3",
     "togetherAt": 6.24,
     "turnAt": 12.815999999999999,
-    "duration": 22.824
+    "duration": 15.456
   },
   "p195": {
     "audio": "./audio/guided/p195.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p196": {
     "audio": "./audio/guided/p196.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p197": {
     "audio": "./audio/guided/p197.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p198": {
     "audio": "./audio/guided/p198.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p199": {
     "audio": "./audio/guided/p199.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p200": {
     "audio": "./audio/guided/p200.mp3",
     "togetherAt": 5.975999999999999,
     "turnAt": 12.287999999999998,
-    "duration": 22.296
+    "duration": 14.928
   },
   "p201": {
     "audio": "./audio/guided/p201.mp3",
     "togetherAt": 5.808,
     "turnAt": 11.951999999999998,
-    "duration": 21.96
+    "duration": 14.592
   },
   "p202": {
     "audio": "./audio/guided/p202.mp3",
     "togetherAt": 5.952,
     "turnAt": 12.239999999999998,
-    "duration": 22.248
+    "duration": 14.88
   },
   "p203": {
     "audio": "./audio/guided/p203.mp3",
     "togetherAt": 6.096,
     "turnAt": 12.527999999999999,
-    "duration": 22.536
+    "duration": 15.168
   },
   "p204": {
     "audio": "./audio/guided/p204.mp3",
     "togetherAt": 6.432,
     "turnAt": 13.2,
-    "duration": 23.208
+    "duration": 15.84
   },
   "p205": {
     "audio": "./audio/guided/p205.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p206": {
     "audio": "./audio/guided/p206.mp3",
     "togetherAt": 6.672,
     "turnAt": 13.68,
-    "duration": 23.688
+    "duration": 16.32
   },
   "p207": {
     "audio": "./audio/guided/p207.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p208": {
     "audio": "./audio/guided/p208.mp3",
     "togetherAt": 5.832,
     "turnAt": 12.0,
-    "duration": 22.008
+    "duration": 14.64
   },
   "p209": {
     "audio": "./audio/guided/p209.mp3",
     "togetherAt": 6.336,
     "turnAt": 13.008,
-    "duration": 23.016
+    "duration": 15.648
   },
   "p210": {
     "audio": "./audio/guided/p210.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p211": {
     "audio": "./audio/guided/p211.mp3",
     "togetherAt": 5.975999999999999,
     "turnAt": 12.287999999999998,
-    "duration": 22.296
+    "duration": 14.928
   },
   "p212": {
     "audio": "./audio/guided/p212.mp3",
     "togetherAt": 6.384,
     "turnAt": 13.104,
-    "duration": 23.112
+    "duration": 15.744
   },
   "p213": {
     "audio": "./audio/guided/p213.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p214": {
     "audio": "./audio/guided/p214.mp3",
     "togetherAt": 6.336,
     "turnAt": 13.008,
-    "duration": 23.016
+    "duration": 15.648
   },
   "p215": {
     "audio": "./audio/guided/p215.mp3",
     "togetherAt": 5.952,
     "turnAt": 12.239999999999998,
-    "duration": 22.248
+    "duration": 14.88
   },
   "p216": {
     "audio": "./audio/guided/p216.mp3",
     "togetherAt": 6.504,
     "turnAt": 13.343999999999998,
-    "duration": 23.352
+    "duration": 15.984
   },
   "p217": {
     "audio": "./audio/guided/p217.mp3",
     "togetherAt": 6.192,
     "turnAt": 12.719999999999999,
-    "duration": 22.728
+    "duration": 15.36
   },
   "p218": {
     "audio": "./audio/guided/p218.mp3",
     "togetherAt": 6.432,
     "turnAt": 13.2,
-    "duration": 23.208
+    "duration": 15.84
   },
   "p219": {
     "audio": "./audio/guided/p219.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p220": {
     "audio": "./audio/guided/p220.mp3",
     "togetherAt": 6.696,
     "turnAt": 13.727999999999998,
-    "duration": 23.736
+    "duration": 16.368
   },
   "p221": {
     "audio": "./audio/guided/p221.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p222": {
     "audio": "./audio/guided/p222.mp3",
     "togetherAt": 6.263999999999999,
     "turnAt": 12.863999999999999,
-    "duration": 22.872
+    "duration": 15.504
   },
   "p223": {
     "audio": "./audio/guided/p223.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p224": {
     "audio": "./audio/guided/p224.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p225": {
     "audio": "./audio/guided/p225.mp3",
     "togetherAt": 6.119999999999999,
     "turnAt": 12.575999999999999,
-    "duration": 22.584
+    "duration": 15.216
   },
   "p226": {
     "audio": "./audio/guided/p226.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p227": {
     "audio": "./audio/guided/p227.mp3",
     "togetherAt": 6.4799999999999995,
     "turnAt": 13.296,
-    "duration": 23.304
+    "duration": 15.936
   },
   "p228": {
     "audio": "./audio/guided/p228.mp3",
     "togetherAt": 6.4799999999999995,
     "turnAt": 13.296,
-    "duration": 23.304
+    "duration": 15.936
   },
   "p229": {
     "audio": "./audio/guided/p229.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p230": {
     "audio": "./audio/guided/p230.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p231": {
     "audio": "./audio/guided/p231.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p232": {
     "audio": "./audio/guided/p232.mp3",
     "togetherAt": 6.432,
     "turnAt": 13.2,
-    "duration": 23.208
+    "duration": 15.84
   },
   "p233": {
     "audio": "./audio/guided/p233.mp3",
     "togetherAt": 5.784,
     "turnAt": 11.904,
-    "duration": 21.912
+    "duration": 14.544
   },
   "p234": {
     "audio": "./audio/guided/p234.mp3",
     "togetherAt": 5.76,
     "turnAt": 11.855999999999998,
-    "duration": 21.864
+    "duration": 14.496
   },
   "p235": {
     "audio": "./audio/guided/p235.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p236": {
     "audio": "./audio/guided/p236.mp3",
     "togetherAt": 6.263999999999999,
     "turnAt": 12.863999999999999,
-    "duration": 22.872
+    "duration": 15.504
   },
   "p237": {
     "audio": "./audio/guided/p237.mp3",
     "togetherAt": 6.0,
     "turnAt": 12.335999999999999,
-    "duration": 22.344
+    "duration": 14.976
   },
   "p238": {
     "audio": "./audio/guided/p238.mp3",
     "togetherAt": 6.648,
     "turnAt": 13.631999999999998,
-    "duration": 23.64
+    "duration": 16.272
   },
   "p239": {
     "audio": "./audio/guided/p239.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p240": {
     "audio": "./audio/guided/p240.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p241": {
     "audio": "./audio/guided/p241.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p242": {
     "audio": "./audio/guided/p242.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p243": {
     "audio": "./audio/guided/p243.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p244": {
     "audio": "./audio/guided/p244.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p245": {
     "audio": "./audio/guided/p245.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p246": {
     "audio": "./audio/guided/p246.mp3",
     "togetherAt": 5.975999999999999,
     "turnAt": 12.287999999999998,
-    "duration": 22.296
+    "duration": 14.928
   },
   "p247": {
     "audio": "./audio/guided/p247.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p248": {
     "audio": "./audio/guided/p248.mp3",
     "togetherAt": 6.552,
     "turnAt": 13.439999999999998,
-    "duration": 23.448
+    "duration": 16.08
   },
   "p249": {
     "audio": "./audio/guided/p249.mp3",
     "togetherAt": 6.4799999999999995,
     "turnAt": 13.296,
-    "duration": 23.304
+    "duration": 15.936
   },
   "p250": {
     "audio": "./audio/guided/p250.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p251": {
     "audio": "./audio/guided/p251.mp3",
     "togetherAt": 6.528,
     "turnAt": 13.392,
-    "duration": 23.4
+    "duration": 16.032
   },
   "p252": {
     "audio": "./audio/guided/p252.mp3",
     "togetherAt": 6.648,
     "turnAt": 13.631999999999998,
-    "duration": 23.64
+    "duration": 16.272
   },
   "p253": {
     "audio": "./audio/guided/p253.mp3",
     "togetherAt": 6.72,
     "turnAt": 13.776,
-    "duration": 23.784
+    "duration": 16.416
   },
   "p254": {
     "audio": "./audio/guided/p254.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p255": {
     "audio": "./audio/guided/p255.mp3",
     "togetherAt": 6.4799999999999995,
     "turnAt": 13.296,
-    "duration": 23.304
+    "duration": 15.936
   },
   "p256": {
     "audio": "./audio/guided/p256.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p257": {
     "audio": "./audio/guided/p257.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p258": {
     "audio": "./audio/guided/p258.mp3",
     "togetherAt": 6.336,
     "turnAt": 13.008,
-    "duration": 23.016
+    "duration": 15.648
   },
   "p259": {
     "audio": "./audio/guided/p259.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p260": {
     "audio": "./audio/guided/p260.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p261": {
     "audio": "./audio/guided/p261.mp3",
     "togetherAt": 5.736,
     "turnAt": 11.808,
-    "duration": 21.816
+    "duration": 14.448
   },
   "p262": {
     "audio": "./audio/guided/p262.mp3",
     "togetherAt": 6.4799999999999995,
     "turnAt": 13.296,
-    "duration": 23.304
+    "duration": 15.936
   },
   "p263": {
     "audio": "./audio/guided/p263.mp3",
     "togetherAt": 6.384,
     "turnAt": 13.104,
-    "duration": 23.112
+    "duration": 15.744
   },
   "p264": {
     "audio": "./audio/guided/p264.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p265": {
     "audio": "./audio/guided/p265.mp3",
     "togetherAt": 6.624,
     "turnAt": 13.584,
-    "duration": 23.592
+    "duration": 16.224
   },
   "p266": {
     "audio": "./audio/guided/p266.mp3",
     "togetherAt": 6.576,
     "turnAt": 13.488,
-    "duration": 23.496
+    "duration": 16.128
   },
   "p267": {
     "audio": "./audio/guided/p267.mp3",
     "togetherAt": 6.359999999999999,
     "turnAt": 13.056,
-    "duration": 23.064
+    "duration": 15.696
   },
   "p268": {
     "audio": "./audio/guided/p268.mp3",
     "togetherAt": 6.119999999999999,
     "turnAt": 12.575999999999999,
-    "duration": 22.584
+    "duration": 15.216
   },
   "p269": {
     "audio": "./audio/guided/p269.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p270": {
     "audio": "./audio/guided/p270.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p271": {
     "audio": "./audio/guided/p271.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p272": {
     "audio": "./audio/guided/p272.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p273": {
     "audio": "./audio/guided/p273.mp3",
     "togetherAt": 6.263999999999999,
     "turnAt": 12.863999999999999,
-    "duration": 22.872
+    "duration": 15.504
   },
   "p274": {
     "audio": "./audio/guided/p274.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p275": {
     "audio": "./audio/guided/p275.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p276": {
     "audio": "./audio/guided/p276.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p277": {
     "audio": "./audio/guided/p277.mp3",
     "togetherAt": 5.784,
     "turnAt": 11.904,
-    "duration": 21.912
+    "duration": 14.544
   },
   "p278": {
     "audio": "./audio/guided/p278.mp3",
     "togetherAt": 6.24,
     "turnAt": 12.815999999999999,
-    "duration": 22.824
+    "duration": 15.456
   },
   "p279": {
     "audio": "./audio/guided/p279.mp3",
     "togetherAt": 6.192,
     "turnAt": 12.719999999999999,
-    "duration": 22.728
+    "duration": 15.36
   },
   "p280": {
     "audio": "./audio/guided/p280.mp3",
     "togetherAt": 6.552,
     "turnAt": 13.439999999999998,
-    "duration": 23.448
+    "duration": 16.08
   },
   "p281": {
     "audio": "./audio/guided/p281.mp3",
     "togetherAt": 6.096,
     "turnAt": 12.527999999999999,
-    "duration": 22.536
+    "duration": 15.168
   },
   "p282": {
     "audio": "./audio/guided/p282.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p283": {
     "audio": "./audio/guided/p283.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p284": {
     "audio": "./audio/guided/p284.mp3",
     "togetherAt": 6.336,
     "turnAt": 13.008,
-    "duration": 23.016
+    "duration": 15.648
   },
   "p285": {
     "audio": "./audio/guided/p285.mp3",
     "togetherAt": 5.856,
     "turnAt": 12.047999999999998,
-    "duration": 22.056
+    "duration": 14.688
   },
   "p286": {
     "audio": "./audio/guided/p286.mp3",
     "togetherAt": 6.816,
     "turnAt": 13.968,
-    "duration": 23.976
+    "duration": 16.608
   },
   "p287": {
     "audio": "./audio/guided/p287.mp3",
     "togetherAt": 6.4079999999999995,
     "turnAt": 13.152,
-    "duration": 23.16
+    "duration": 15.792
   },
   "p288": {
     "audio": "./audio/guided/p288.mp3",
     "togetherAt": 6.311999999999999,
     "turnAt": 12.959999999999999,
-    "duration": 22.968
+    "duration": 15.6
   },
   "p289": {
     "audio": "./audio/guided/p289.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p290": {
     "audio": "./audio/guided/p290.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p291": {
     "audio": "./audio/guided/p291.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p292": {
     "audio": "./audio/guided/p292.mp3",
     "togetherAt": 6.263999999999999,
     "turnAt": 12.863999999999999,
-    "duration": 22.872
+    "duration": 15.504
   },
   "p293": {
     "audio": "./audio/guided/p293.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p294": {
     "audio": "./audio/guided/p294.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p295": {
     "audio": "./audio/guided/p295.mp3",
     "togetherAt": 6.744,
     "turnAt": 13.823999999999998,
-    "duration": 23.832
+    "duration": 16.464
   },
   "p296": {
     "audio": "./audio/guided/p296.mp3",
     "togetherAt": 5.592,
     "turnAt": 11.52,
-    "duration": 21.528
+    "duration": 14.16
   },
   "p297": {
     "audio": "./audio/guided/p297.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p298": {
     "audio": "./audio/guided/p298.mp3",
     "togetherAt": 6.215999999999999,
     "turnAt": 12.767999999999999,
-    "duration": 22.776
+    "duration": 15.408
   },
   "p299": {
     "audio": "./audio/guided/p299.mp3",
     "togetherAt": 6.144,
     "turnAt": 12.623999999999999,
-    "duration": 22.632
+    "duration": 15.264
   },
   "p300": {
     "audio": "./audio/guided/p300.mp3",
     "togetherAt": 6.24,
     "turnAt": 12.815999999999999,
-    "duration": 22.824
+    "duration": 15.456
   },
   "p301": {
     "audio": "./audio/guided/p301.mp3",
     "togetherAt": 6.048,
     "turnAt": 12.431999999999999,
-    "duration": 22.44
+    "duration": 15.072
   },
   "p302": {
     "audio": "./audio/guided/p302.mp3",
     "togetherAt": 6.144,
     "turnAt": 12.623999999999999,
-    "duration": 22.632
+    "duration": 15.264
   },
   "p303": {
     "audio": "./audio/guided/p303.mp3",
     "togetherAt": 6.119999999999999,
     "turnAt": 12.575999999999999,
-    "duration": 22.584
+    "duration": 15.216
   },
   "p304": {
     "audio": "./audio/guided/p304.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p305": {
     "audio": "./audio/guided/p305.mp3",
     "togetherAt": 6.0,
     "turnAt": 12.335999999999999,
-    "duration": 22.344
+    "duration": 14.976
   },
   "p306": {
     "audio": "./audio/guided/p306.mp3",
     "togetherAt": 6.528,
     "turnAt": 13.392,
-    "duration": 23.4
+    "duration": 16.032
   },
   "p307": {
     "audio": "./audio/guided/p307.mp3",
     "togetherAt": 6.192,
     "turnAt": 12.719999999999999,
-    "duration": 22.728
+    "duration": 15.36
   },
   "p308": {
     "audio": "./audio/guided/p308.mp3",
     "togetherAt": 6.311999999999999,
     "turnAt": 12.959999999999999,
-    "duration": 22.968
+    "duration": 15.6
   },
   "p309": {
     "audio": "./audio/guided/p309.mp3",
     "togetherAt": 6.096,
     "turnAt": 12.527999999999999,
-    "duration": 22.536
+    "duration": 15.168
   },
   "p310": {
     "audio": "./audio/guided/p310.mp3",
     "togetherAt": 6.359999999999999,
     "turnAt": 13.056,
-    "duration": 23.064
+    "duration": 15.696
   },
   "p311": {
     "audio": "./audio/guided/p311.mp3",
     "togetherAt": 5.64,
     "turnAt": 11.616,
-    "duration": 21.624
+    "duration": 14.256
   },
   "p312": {
     "audio": "./audio/guided/p312.mp3",
     "togetherAt": 5.975999999999999,
     "turnAt": 12.287999999999998,
-    "duration": 22.296
+    "duration": 14.928
   },
   "p313": {
     "audio": "./audio/guided/p313.mp3",
     "togetherAt": 6.432,
     "turnAt": 13.2,
-    "duration": 23.208
+    "duration": 15.84
   },
   "p314": {
     "audio": "./audio/guided/p314.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p315": {
     "audio": "./audio/guided/p315.mp3",
     "togetherAt": 6.4079999999999995,
     "turnAt": 13.152,
-    "duration": 23.16
+    "duration": 15.792
   },
   "p316": {
     "audio": "./audio/guided/p316.mp3",
     "togetherAt": 6.624,
     "turnAt": 13.584,
-    "duration": 23.592
+    "duration": 16.224
   },
   "p317": {
     "audio": "./audio/guided/p317.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p318": {
     "audio": "./audio/guided/p318.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p319": {
     "audio": "./audio/guided/p319.mp3",
     "togetherAt": 6.504,
     "turnAt": 13.343999999999998,
-    "duration": 23.352
+    "duration": 15.984
   },
   "p320": {
     "audio": "./audio/guided/p320.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p321": {
     "audio": "./audio/guided/p321.mp3",
     "togetherAt": 6.023999999999999,
     "turnAt": 12.383999999999999,
-    "duration": 22.392
+    "duration": 15.024
   },
   "p322": {
     "audio": "./audio/guided/p322.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p323": {
     "audio": "./audio/guided/p323.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p324": {
     "audio": "./audio/guided/p324.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p325": {
     "audio": "./audio/guided/p325.mp3",
     "togetherAt": 6.144,
     "turnAt": 12.623999999999999,
-    "duration": 22.632
+    "duration": 15.264
   },
   "p326": {
     "audio": "./audio/guided/p326.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p327": {
     "audio": "./audio/guided/p327.mp3",
     "togetherAt": 6.528,
     "turnAt": 13.392,
-    "duration": 23.4
+    "duration": 16.032
   },
   "p328": {
     "audio": "./audio/guided/p328.mp3",
     "togetherAt": 6.311999999999999,
     "turnAt": 12.959999999999999,
-    "duration": 22.968
+    "duration": 15.6
   },
   "p329": {
     "audio": "./audio/guided/p329.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p330": {
     "audio": "./audio/guided/p330.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p331": {
     "audio": "./audio/guided/p331.mp3",
     "togetherAt": 6.192,
     "turnAt": 12.719999999999999,
-    "duration": 22.728
+    "duration": 15.36
   },
   "p332": {
     "audio": "./audio/guided/p332.mp3",
     "togetherAt": 5.712,
     "turnAt": 11.759999999999998,
-    "duration": 21.768
+    "duration": 14.4
   },
   "p333": {
     "audio": "./audio/guided/p333.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p334": {
     "audio": "./audio/guided/p334.mp3",
     "togetherAt": 6.336,
     "turnAt": 13.008,
-    "duration": 23.016
+    "duration": 15.648
   },
   "p335": {
     "audio": "./audio/guided/p335.mp3",
     "togetherAt": 6.167999999999999,
     "turnAt": 12.671999999999999,
-    "duration": 22.68
+    "duration": 15.312
   },
   "p336": {
     "audio": "./audio/guided/p336.mp3",
     "togetherAt": 6.4079999999999995,
     "turnAt": 13.152,
-    "duration": 23.16
+    "duration": 15.792
   },
   "p337": {
     "audio": "./audio/guided/p337.mp3",
     "togetherAt": 6.4559999999999995,
     "turnAt": 13.247999999999998,
-    "duration": 23.256
+    "duration": 15.888
   },
   "p338": {
     "audio": "./audio/guided/p338.mp3",
     "togetherAt": 5.808,
     "turnAt": 11.951999999999998,
-    "duration": 21.96
+    "duration": 14.592
   },
   "p339": {
     "audio": "./audio/guided/p339.mp3",
     "togetherAt": 6.432,
     "turnAt": 13.2,
-    "duration": 23.208
+    "duration": 15.84
   },
   "p340": {
     "audio": "./audio/guided/p340.mp3",
     "togetherAt": 5.928,
     "turnAt": 12.192,
-    "duration": 22.2
+    "duration": 14.832
   },
   "p341": {
     "audio": "./audio/guided/p341.mp3",
     "togetherAt": 6.263999999999999,
     "turnAt": 12.863999999999999,
-    "duration": 22.872
+    "duration": 15.504
   },
   "p342": {
     "audio": "./audio/guided/p342.mp3",
     "togetherAt": 5.808,
     "turnAt": 11.951999999999998,
-    "duration": 21.96
+    "duration": 14.592
   },
   "p343": {
     "audio": "./audio/guided/p343.mp3",
     "togetherAt": 6.119999999999999,
     "turnAt": 12.575999999999999,
-    "duration": 22.584
+    "duration": 15.216
   },
   "p344": {
     "audio": "./audio/guided/p344.mp3",
     "togetherAt": 6.071999999999999,
     "turnAt": 12.479999999999999,
-    "duration": 22.488
+    "duration": 15.12
   },
   "p345": {
     "audio": "./audio/guided/p345.mp3",
     "togetherAt": 5.88,
     "turnAt": 12.096,
-    "duration": 22.104
+    "duration": 14.736
   },
   "p346": {
     "audio": "./audio/guided/p346.mp3",
     "togetherAt": 6.192,
     "turnAt": 12.719999999999999,
-    "duration": 22.728
+    "duration": 15.36
   },
   "p347": {
     "audio": "./audio/guided/p347.mp3",
     "togetherAt": 6.288,
     "turnAt": 12.911999999999999,
-    "duration": 22.92
+    "duration": 15.552
   },
   "p348": {
     "audio": "./audio/guided/p348.mp3",
     "togetherAt": 6.432,
     "turnAt": 13.2,
-    "duration": 23.208
+    "duration": 15.84
   },
   "p349": {
     "audio": "./audio/guided/p349.mp3",
     "togetherAt": 5.904,
     "turnAt": 12.143999999999998,
-    "duration": 22.152
+    "duration": 14.784
   },
   "p350": {
     "audio": "./audio/guided/p350.mp3",
     "togetherAt": 6.72,
     "turnAt": 13.776,
-    "duration": 23.784
+    "duration": 16.416
   }
 }

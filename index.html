@@ -11,7 +11,7 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-180.png">
 <link rel="icon" type="image/png" href="./icon-192.png">
-<link rel="stylesheet" href="./style.css?v=2">
+<link rel="stylesheet" href="./style.css?v=3">
 <title>Speech Practice</title>
 </head>
 <body>
@@ -22,14 +22,17 @@
     <p id="phrase" class="phrase">Welcome.</p>
     <p id="status" class="status" role="status" aria-live="polite">Loading the spoken practice…</p>
     <div class="controls">
-      <button id="hear" type="button" disabled>Start</button>
+      <button id="listen" type="button" aria-describedby="privacy" disabled>Start with listening</button>
+      <button id="hear" class="secondary" type="button" disabled>Hear example</button>
       <div class="action-pair">
         <button id="next" class="secondary" type="button" disabled>Next</button>
         <button id="stop" class="secondary" type="button" disabled>Stop</button>
       </div>
       <button id="retry" type="button" hidden>Try loading again</button>
     </div>
+    <p id="heard" class="heard" hidden></p>
   </section>
+  <p id="privacy" class="privacy">Listening uses your phone’s speech service, not ChatGPT. Apple or your browser provider may process your voice.</p>
   <div class="tools">
     <button id="help" class="secondary" type="button" disabled>Hear instructions</button>
     <button id="choose" class="secondary" type="button" aria-expanded="false" aria-controls="choices" disabled>Choose practice</button>
@@ -46,10 +49,11 @@
     <ol><li>Open this page in Safari.</li><li>Tap Share. It may be inside the Page Menu.</li><li>Choose Add to Home Screen, then Add. Keep Open as Web App on if shown.</li></ol>
     <p>Internet is needed. No account or subscription. Your place is saved only on this device.</p>
     <p>No sound? Turn up media volume and check Bluetooth headphones.</p>
-    <p>This app never records or scores your speech. The spoken examples are practice support, not a speech therapist or an individualized treatment plan. You choose when to repeat, move on, or stop.</p>
+    <p>With listening on, say the example after the guide finishes. I will wait for a pause before replying; tap I’m finished if you are ready sooner. Then say again, next, slower, or stop practice. You can always use the large buttons instead. On iPhone, speech recognition also needs Siri enabled.</p>
+    <p>Listening is optional and needs microphone permission. This app does not save recordings or transcripts. Your browser’s speech provider may process audio remotely under its own privacy terms. Speech recognition may mishear you, especially with apraxia; a transcript is not a judgment of your speech. This is guided practice with spoken replies, not open-ended ChatGPT conversation, a speech therapist, or an individualized treatment plan. Stop and leaving this page turn the microphone off.</p>
     <p><a href="https://www.asha.org/public/speech/disorders/apraxia-of-speech-in-adults/" target="_blank" rel="noopener noreferrer">About adult apraxia of speech — ASHA</a></p>
   </details>
 </main>
-<script type="module" src="./app.mjs?v=2"></script>
+<script type="module" src="./app.mjs?v=3"></script>
 </body>
 </html>

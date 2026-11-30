@@ -31,7 +31,7 @@ export function createPractice(player, render, library, saved={}) {
   show('Tap Start. I will guide you aloud.');
   return {
     hear(){return play(items[index].guided,items[index]);},
-    help(){return play('./audio/guide/help.mp3');},
+    help(){return play('./audio/guide/help.mp3?v=3');},
     explainChoice(){return play('./audio/guide/choose.mp3');},
     stop(){
       request++;
