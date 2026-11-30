@@ -1,0 +1,5 @@
+.DS_Store
+._*
+.taste-skill/
+*.log
+node_modules/
