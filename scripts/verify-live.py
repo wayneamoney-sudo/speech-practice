@@ -29,7 +29,7 @@ def main():
     for asset in assets:request(asset)
     cues=json.loads((ROOT/'guided.json').read_text())
     paths=[entry['audio'][2:] for entry in cues.values()]
-    paths += [str(path.relative_to(ROOT)) for path in (ROOT/'audio/guide').glob('*.mp3')]
+    paths += [str(path.relative_to(ROOT)) for path in (ROOT/'audio/guide').glob('*.mp3') if not path.name.startswith('.')]
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         verified=list(pool.map(lambda path:request(path,True),paths))
     result={'url':BASE,'exact_static_assets':len(assets),'live_guided_recordings':len(cues),

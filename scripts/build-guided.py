@@ -74,7 +74,7 @@ def main():
         raise ValueError('Not every practice item has a guided lesson')
     (ROOT/'public/guided.json').write_text(json.dumps(metadata,indent=2)+'\n')
     print(json.dumps({'guided_recordings':len(metadata),'all_decoded':True,
-                      'bytes':sum(p.stat().st_size for p in output.glob('*.mp3'))}))
+                      'bytes':sum((ROOT/'public'/entry['audio'][2:]).stat().st_size for entry in metadata.values())}))
 
 if __name__=='__main__':
     main()

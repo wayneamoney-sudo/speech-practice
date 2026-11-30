@@ -11,7 +11,7 @@ Parent independently counted the actual JSON: **781 unique examples, 431 individ
 - Source recordings: 781 models plus 17 guides. Every required file passed the actual ffprobe validation in the Node suite.
 - Full rounds: 781 single-file MP3s assembled from Listen → model → Say it with me → model → Now you try, including spoken repeat/next instructions. Each decoded with ffmpeg without stderr errors; cues and output durations checked.
 - An initial stream-copy concatenation produced timestamp errors. It was replaced with decoded/re-encoded MP3 and reset timestamps. The replacement build completed cleanly, not with suppressed errors.
-- Complete guided recording bytes: 103533625. These are fetched one at a time, not preloaded as a whole library.
+- Complete guided recording bytes (excluding macOS metadata sidecars): 100334649. These are fetched one at a time, not preloaded as a whole library.
 
 ## Tests actually executed
 
@@ -26,6 +26,14 @@ Parent independently counted the actual JSON: **781 unique examples, 431 individ
 ## Design critique
 
 Same Editorial greeting direction (seed 2102946458), native font and teal action. One dominant word/phrase, large Start/Hear again, Next, immediate Stop. Spoken-help and topic-choice controls sit directly below. Phone text is readable with no clipped controls. No animation, performance score or decorative illustrations. The first screen communicates spoken guidance and the real library breadth. Reserved blank space is intentional; do not trade stable touch targets for cosmetic density.
+
+## Live deployment
+
+The exact public build passed GitHub Pages deployment at gh-pages commit `a8b33f5c3e941442620a050ba50e66baf2f65ba4` (run 46519575884). The verifier read back all eleven static assets and matched their complete SHA-256 hashes against the local tested build. It then checked byte-range support, exact content length, and initial bytes for **all 781 guided recordings plus all 17 guides** on the real HTTPS site: 798 successful audio checks, zero failures. An initial verification failure came from accidentally enumerating macOS AppleDouble metadata files; these are now excluded, not published or counted as audio.
+
+The live URL is https://wayneamoney-sudo.github.io/speech-practice/?v=2 . The version query also avoids an old landing-page cache. Source scripts use matching versioned module URLs.
+
+Additional browser checks: the longest phrase restored correctly and silently after reload; no horizontal overflow at 320 pixels. A deliberately failed library download showed a visible Retry control with practice controls disabled; clicking Retry recovered the real full library. No browser console errors or warnings in the working local app.
 
 ## Still not verified
 
